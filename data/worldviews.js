@@ -680,6 +680,78 @@ Jewish people have endured centuries of persecution, some of it done in Jesus' n
 **Bridge to the gospel:** Jesus is the only way ([[John 14:6]]), and He offers rest to the weary ([[Matthew 11:28]]). ({{Way of the Master|paths/way-of-the-master/2}})`,
   },
 
+  // --- Jesus, not religion ---
+  {
+    id: "jesus-not-religion",
+    title: "“Jesus, Not Religion”",
+    sources: ["Ray Comfort", "Greg Koukl"],
+    summary: `Usually means “I love Jesus but distrust the church.” Agree where they're right about religious hypocrisy, then show what Jesus taught about Himself and about salvation.`,
+    lead: "Some people admire Jesus and want to follow His teaching while rejecting the church, doctrine and the label “Christian.” Many see Jesus mainly as a wise teacher of love and believe God judges people by character rather than belief.",
+    facts: [
+      { label: "Also called", text: "“Jesus follower”; red-letter faith; often part of “deconstruction”" },
+      { label: "Found among", text: "Former churchgoers, people hurt by churches and seekers; spread widely through social media" },
+      { label: "God", text: "Usually believed in; a personal relationship without institutions" },
+      { label: "Jesus", text: "A profound teacher, often seen as divine in some sense; His ethical teaching is central" },
+      { label: "Salvation", text: "Often seen as living a good, loving life; character over belief" },
+      { label: "Authority", text: "Jesus' words and personal conscience over church, Paul or doctrine" },
+    ],
+    parts: [
+      {
+        heading: "History",
+        body: `Distrust of religious institutions is old, but the “Jesus, not religion” phrase spread widely after a viral 2012 spoken-word video, “Why I Hate Religion, But Love Jesus,” by Jefferson Bethke. Bethke himself was affirming the gospel and grace; the phrase has since been used much more broadly. Church scandals, the “deconstruction” movement and short social media videos have popularized the idea that Jesus' original message was buried under church authority. Many who hold this view were raised in church.`,
+      },
+      {
+        heading: "Core beliefs",
+        body: `- **No middle management:** God wants a personal relationship, so pastors and churches are unnecessary.
+- **Love is the message:** Jesus' teaching on love, forgiveness and care for the poor is the heart of faith.
+- **Paul complicated it:** Paul and later church leaders changed or added to Jesus' simple message.
+- **Division discredits the church:** so many denominations show the church can't be trusted.
+- **Character over labels:** good people who never call themselves Christians are accepted by God.
+- **Question everything:** firm doctrine is suspect; openness is a virtue.`,
+      },
+      {
+        heading: "Common questions",
+        body: `Most of the questions this view raises are answered elsewhere on this site:
+- {{I don't need church to follow Jesus|objections/need-church}}
+- {{Paul changed Jesus' message|objections/paul-vs-jesus}}
+- {{Why are there so many denominations?|objections/denominations}}
+- {{His name was Yeshua, not Jesus|objections/yeshua}}
+- {{What about people who never heard?|objections/never-heard}}
+- {{Jesus said we're judged by how we treat the poor|objections/sheep-goats}}
+- {{Jesus was just a good teacher|objections/jesus-good-teacher}}`,
+      },
+      {
+        heading: "Where it differs from biblical Christianity",
+        body: `- **Jesus' teaching includes Jesus.** His central message was to repent and believe in Him ([[Mark 1:15]], [[John 14:6]]). Following His teaching means trusting Him.
+- **Jesus claimed to be God,** not just a teacher with something divine about Him ([[John 8:58]], [[Mark 14:61-62]]). See {{Liar, Lunatic, or Lord|evidence/trilemma}}.
+- **Salvation is by grace, not character.** Jesus said the tax collector who begged for mercy went home justified, not the religious man who listed his deeds ([[Luke 18:13-14]]). Whoever believes has eternal life ([[John 5:24]]). Good character is the fruit, not the root.
+- **Jesus founded the church** ([[Matthew 16:18]]), and His apostles taught with His authority ([[Luke 10:16]]).
+- **Jesus opposed tradition above Scripture, not religion itself** ([[Mark 7:8]]). He upheld the Scriptures ([[Matthew 5:17-19]]).`,
+        verses: ["Mark 1:15", "John 14:6", "John 8:58", "Luke 18:13-14", "John 5:24", "Matthew 16:18", "Mark 7:8"],
+      },
+      {
+        heading: "Further reading",
+        body: `- Kevin DeYoung and Ted Kluck, *Why We Love the Church*
+- C.S. Lewis, *Mere Christianity*`,
+      },
+    ],
+    tips: `**Questions to ask:**
+- “What did Jesus teach about Himself?”
+- “What do you think it takes to be right with God?” Listen for character or goodness.
+- “Has a church hurt you?” Listen first ({{Hurt by church|objections/hurt-by-church}}).
+
+**Agree where they're right:** Religious hypocrisy is real, and Jesus confronted it (Matthew 23). Don't defend every church; defend Jesus and His gospel.
+
+**Use Jesus' words first:** Many distrust Paul, so build the gospel from the Gospels: the Law ([[Matthew 5:27-28]]), repentance ([[Luke 13:4-5]]), new birth ([[John 3:3]]), the cross ([[Mark 10:45]]) and the only way ([[John 14:6]]).
+
+**The key misunderstanding:** Most picture salvation as a scale where good outweighs bad. Use the judge: a good judge can't let a guilty man go because he did charity work ({{I'm a good person|objections/good-person}}).
+
+**Pitfalls:**
+- Don't lead with a list of verses from Paul.
+- Don't argue about labels; talk about the Person.
+
+**Bridge to the gospel:** “Jesus said anger is murder of the heart and lust is adultery of the heart. By His standard, how do you think you'd do?” ({{Way of the Master|paths/way-of-the-master/2}})`,
+  },
   // --- Cultural Christians ---
   {
     id: "nominal",

@@ -246,6 +246,8 @@ That's the problem: because God is good, He must punish sin. But because He's lo
 
 **Love and justice meet at the cross.** Because God is loving, He sent Jesus to take the punishment. God does not overlook sin; He paid for it. He remains just and still justifies the one who has faith in Jesus ([[Romans 3:26]]). The fine was paid ([[2 Corinthians 5:21]]).
 
+**A pardon must be received:** In *United States v. Wilson* (1833), a man named George Wilson refused a presidential pardon, and the Supreme Court ruled that a pardon has no effect unless it is accepted. God offers forgiveness freely, but it must be received through repentance and faith ([[John 1:12]]).
+
 **Presumption:** Assuming forgiveness without repentance is a gamble. God's kindness is meant to lead to repentance, not to delay it ([[Romans 2:4]]).
 
 **Further reading:** Ray Comfort, *Hell's Best Kept Secret*.`,
@@ -256,6 +258,8 @@ That's the problem: because God is good, He must punish sin. But because He's lo
 **If they say “He'll just let it go”:** Use the judge. “If a judge let a murderer walk free because he was loving, would he be a good judge?”
 
 **Watch for presumption:** “God will forgive me” without repentance is a gamble. His kindness is meant to lead us to repent now ([[Romans 2:4]]).
+
+**If they ask why God doesn't just save everyone:** “A pardon has to be accepted. In 1833 a man refused a presidential pardon, and the Supreme Court said it didn't count.” ([[John 1:12]])
 
 **Bridge to the gospel:** “God doesn't just overlook our sin. He paid for it.” ({{Way of the Master|paths/way-of-the-master/6}})`,
     verses: ["1 John 4:8", "Nahum 1:3", "Proverbs 17:15", "Romans 3:26", "Romans 2:4"],
@@ -485,6 +489,8 @@ But I can't answer for someone in a remote village. I can only answer for you, a
 No one is completely in the dark.
 
 **God placed people where they are so they would seek Him** ([[Acts 17:26-27]]), and those who seek Him with all their heart find Him ([[Jeremiah 29:13]]).
+
+**God sends the gospel to seekers:** Cornelius was devout, generous and prayerful ([[Acts 10:2]]), yet God sent Peter to tell him “words... by which you will be saved” ([[Acts 11:14]]).
 
 **The reason for missions:** “How will they hear without a preacher?” ([[Romans 10:14]]) God wants all to be saved, so the gospel must be taken to everyone ({{Election & Free Will|convictions/election-free-will}}).
 
@@ -1854,6 +1860,8 @@ The only other option is that He was telling the truth. And then we have to do w
 - The only way to the Father ([[John 14:6]])
 - Accepted worship ([[John 20:28]])
 
+**His authority:** In the Sermon on the Mount Jesus says again and again, “You have heard that it was said... but I say to you” ([[Matthew 5:27-28]]), and He takes the Law to the heart: anger is murder of the heart ([[Matthew 5:21-22]]). The prophets said, “Thus says the LORD”; Jesus spoke on His own authority. The crowds noticed that He taught “as one having authority, and not as their scribes” ([[Matthew 7:28-29]]).
+
 **What He taught:** Jesus' moral teaching reaches the heart; for example, lust is adultery of the heart ([[Matthew 5:27-28]]). He also spoke about judgment and hell more than anyone else in the Bible ([[Matthew 10:28]]).
 
 **Further reading:** C.S. Lewis, *Mere Christianity*. See also {{Jesus never claimed to be God|objections/jesus-not-god}}.`,
@@ -1866,6 +1874,8 @@ The only other option is that He was telling the truth. And then we have to do w
 **If they respect His teaching:** Show them what He taught, like lust being adultery of the heart ([[Matthew 5:27-28]]). That leads right into the Law.
 
 **If they say “He never claimed to be God”:** Point to “Before Abraham was born, I am” ([[John 8:58]]). See {{Jesus never claimed to be God|objections/jesus-not-god}}.
+
+**Point to His authority:** “The prophets said, ‘Thus says the LORD.’ Jesus said, ‘But I say to you.’ Who talks like that?” ([[Matthew 7:28-29]])
 
 **Bridge to the gospel:** “Jesus said lust is adultery of the heart. Have you ever looked with lust?” ({{Way of the Master|paths/way-of-the-master/3}})`,
     verses: ["Mark 2:5-7", "John 8:58", "John 10:30", "John 14:6"],
@@ -4102,5 +4112,280 @@ People in the Bible doubted too: the father who said, “I do believe; help my u
 **How to say it:** “Doubt doesn't cancel what Jesus did. Look to Him, not to your feelings.”`,
     verses: ["1 John 5:13", "Mark 9:24", "Romans 8:16", "2 Corinthians 13:5", "John 10:28-29"],
     related: ["objections/assurance", "convictions/eternal-security"],
+  },
+
+  {
+    id: "paul-vs-jesus",
+    category: "The Bible",
+    title: "Paul changed Jesus' message",
+    topic: "Paul and Jesus",
+    lead: "Some people claim the apostle Paul invented Christianity, turning a Jewish teacher's simple message of love into a religion about Jesus. The question is whether Paul's gospel matches what Jesus Himself taught.",
+    alsoAsked: ["I follow the red letters, not Paul", "Why do we read Jesus through Paul?", "Paul invented Christianity"],
+    inBrief: "No. The core of the gospel comes from Jesus' own words, and the apostles who walked with Jesus checked and accepted Paul's message.",
+    tip: "find out which of Paul's teachings they object to; it's usually one, not all.",
+    otherViews: [
+      { name: "Some critical scholars", text: "Paul transformed a Jewish reform movement into a new religion about a divine Christ." },
+      { name: "Islam", text: "Many Muslims hold that Paul corrupted Jesus' original message." },
+      { name: "Christianity", text: "Paul was an apostle chosen by the risen Jesus, and the other apostles confirmed his gospel." },
+    ],
+    sources: [],
+    oneLiner: "Paul didn't invent the gospel. Jesus said it first.",
+    askBack: "Which of Paul's teachings do you think Jesus disagreed with?",
+    short: `The biggest Christian beliefs come from Jesus' own mouth. He said He's the only way to the Father, that He came to give His life as a ransom, and that we must be born again. Paul didn't make those up.
+
+Jesus also said more teaching would come through the Spirit after He left. And the apostles who walked with Jesus for three years checked Paul's message and accepted him.`,
+    deep: `**The claim:** Some argue that Jesus taught a simple ethic of love, and that Paul turned it into a religion about Jesus' death, resurrection and deity.
+
+**Jesus taught the core Himself:**
+- He is the only way to the Father ([[John 14:6]]).
+- He came “to give His life a ransom for many” ([[Mark 10:45]]).
+- People must be born again ([[John 3:3]]).
+- People must repent and believe the gospel ([[Mark 1:15]]).
+- His blood was poured out “for forgiveness of sins” ([[Matthew 26:28]]).
+
+**Jesus promised more teaching:** He told the apostles He had more to say, and that the Spirit would guide them into all the truth ([[John 16:12-13]]). He also said that whoever listened to His messengers listened to Him ([[Luke 10:16]]).
+
+**The apostles confirmed Paul:** Paul laid out his gospel before Peter, James and John, and they gave him “the right hand of fellowship” ([[Galatians 2:9]]). Peter placed Paul's letters alongside “the rest of the Scriptures” ([[2 Peter 3:16]]).
+
+**Paul passed on what he received:** Paul says he received the creed that Christ died for our sins, was buried and was raised ([[1 Corinthians 15:3-4]]). Most scholars, including skeptical ones, date it to within a few years of the crucifixion, earlier than any of Paul's letters.
+
+**Paul and Jesus agree:**
+- **Grace:** Jesus said the tax collector who begged for mercy went home justified ([[Luke 18:13-14]]); Paul wrote that we are saved by grace through faith ([[Ephesians 2:8-9]]).
+- **Obedience:** Jesus said, “If you love Me, you will keep My commandments” ([[John 14:15]]); Paul wrote that we are saved for good works ([[Ephesians 2:10]]).
+
+**The red letters are not the whole Bible:** Jesus affirmed the Old Testament ([[Matthew 5:17-19]]) and sent His apostles to teach. Even reading only His words means trusting Gospels written by those same apostles and their companions.
+
+**Further reading:** See {{Who decided what went in the Bible?|objections/who-decided-bible}}.`,
+    talk: `**Questions to ask:**
+- “Which of Paul's teachings do you think Jesus disagreed with?”
+- “Where do you read Jesus' words?” In Gospels written by the same apostles who accepted Paul.
+
+**If they say “I only follow the red letters”:** “Great, let's start there. Jesus said, ‘No one comes to the Father but through Me,’ and ‘You must be born again.’”
+
+**If they say Paul invented Jesus' deity or resurrection:** Point to Jesus' own claim at His trial ([[Mark 14:61-62]]) and the early creed ([[1 Corinthians 15:3-4]]).
+
+**Use Jesus' words first:** With someone who distrusts Paul, make the whole gospel from the Gospels. The Law, repentance, the cross and the only way are all in Jesus' teaching.
+
+**How to say it:** “Paul didn't invent the gospel. He delivered what Jesus said first.”
+
+**Bridge to the gospel:** “Jesus said lust is adultery of the heart. Have you ever looked with lust?” ({{Way of the Master|paths/way-of-the-master/3}})`,
+    verses: ["John 14:6", "Mark 10:45", "John 16:12-13", "Galatians 2:9", "2 Peter 3:16", "1 Corinthians 15:3-4"],
+    related: ["objections/jesus-good-teacher", "objections/who-decided-bible", "people/jesus-not-religion"],
+  },
+
+  {
+    id: "denominations",
+    category: "Church & Christians",
+    title: "Why are there so many denominations?",
+    topic: "Denominations",
+    lead: "A denomination is a group of churches under a shared name, leadership or set of practices. Critics point to the number of Christian denominations as proof that Christians can't agree on what is true.",
+    alsoAsked: ["If the Holy Spirit guides Christians, why do they disagree?", "There are 40,000 denominations", "Which church is the right one?"],
+    inBrief: "Most denominations agree on the core of the faith and differ on secondary issues; human division doesn't mean there is no truth.",
+    tip: "find out whether they're confused, hurt, or using it as a reason to dismiss Christianity.",
+    otherViews: [
+      { name: "Catholicism", text: "Division shows the need for one visible church under the pope." },
+      { name: "Eastern Orthodoxy", text: "The Orthodox Church preserves the one undivided church of the early centuries." },
+      { name: "Protestantism", text: "The true church is all who belong to Christ, across denominations united on the gospel." },
+      { name: "Skeptics", text: "Endless division shows Christianity has no reliable way to find truth." },
+    ],
+    sources: [],
+    oneLiner: "We disagree on secondary things. On Jesus and the gospel, we agree.",
+    askBack: "Do doctors disagreeing on some treatments mean medicine is fake?",
+    short: `Division comes from people, not God, and the Bible itself warns against it. But the big numbers are misleading. Many “denominations” are just separate organizations split by country, language or leadership.
+
+On the core, Christians agree: one God in three persons, Jesus fully God and fully man, His death for our sins and His resurrection, and salvation through Him. Most disagreements are about secondary things like baptism or worship style.`,
+    deep: `**The numbers:** Figures like “40,000 denominations” count every separate organization worldwide, often divided by country, language or leadership rather than belief. Many share the same doctrine.
+
+**Division is human, not divine:** Paul rebuked the Corinthians for splitting into camps ([[1 Corinthians 1:10]]), and Jesus prayed that His followers would be one ([[John 17:21]]). Division is a failure of people, not a mixed message from God.
+
+**The shared core:** Nearly all Christian traditions confess, in the historic creeds:
+- one God in three persons
+- Jesus fully God and fully man
+- His death for sins and bodily resurrection
+- His return and final judgment
+- salvation through Christ
+
+There is “one Lord, one faith, one baptism” ([[Ephesians 4:4-6]]).
+
+**Secondary issues:** Most divisions concern baptism, church government, the Lord's Supper, worship style and the end times. Scripture leaves room for believers to differ on some matters: “Each person must be fully convinced in his own mind” ([[Romans 14:5]]).
+
+**The Spirit and human error:** The Holy Spirit guides believers, but He does not make any individual infallible. That is why teaching is tested against Scripture ([[Acts 17:11]], [[1 Thessalonians 5:21]]).
+
+**Not every group is a denomination:** Groups that deny the core, such as Latter-day Saints and Jehovah's Witnesses, are distinct religions rather than Christian denominations ({{Mormons|people/mormon}}, {{Jehovah's Witnesses|people/jw}}).
+
+**Disagreement doesn't mean no truth:** Scientists, doctors and historians disagree on many points without concluding there are no facts.`,
+    talk: `**Questions to ask:**
+- “Do doctors disagreeing on some treatments mean medicine is fake?”
+- “What do you think Christians disagree about?” Usually it's secondary.
+
+**If they say “So no one can know the truth”:** “Disagreement doesn't mean there's no answer. It means someone is wrong. The question is what Jesus said.”
+
+**If they ask “Which church is right?”:** Point to the core every faithful church shares, then to Jesus Himself.
+
+**If they say they'll follow Jesus on their own:** “That doesn't end division. It makes one denomination per person.” See {{I don't need church|objections/need-church}}.
+
+**How to say it:** “We disagree on secondary things. On Jesus and the gospel, we agree.”
+
+**Bridge to the gospel:** “The real question isn't which denomination, but whether you know Jesus. Can I ask what you're trusting in?” ({{Way of the Master|paths/way-of-the-master/2}})`,
+    verses: ["1 Corinthians 1:10", "John 17:21", "Ephesians 4:4-6", "Romans 14:5"],
+    related: ["objections/need-church", "objections/bible-interpretation", "objections/hypocrites"],
+  },
+
+  {
+    id: "yeshua",
+    category: "Jesus",
+    title: "His name was Yeshua, not Jesus",
+    topic: "The Name of Jesus",
+    lead: "Jesus' Hebrew name was Yeshua, a form of Joshua meaning “the LORD saves.” Some argue that “Jesus” is the wrong name, or that salvation depends on the original pronunciation.",
+    alsoAsked: ["Jesus' real name was Yeshua", "If calling on His name saves you, which name?", "Isn't “Jesus” a pagan name?"],
+    inBrief: "His name was Yeshua, but Scripture ties salvation to the person, not the pronunciation; the apostles themselves wrote His name in Greek.",
+    tip: "find out if they're curious or hold a Sacred Name view; the second needs more time.",
+    otherViews: [
+      { name: "Sacred Name movement", text: "The Hebrew names of God and the Messiah must be used; Greek and English forms are corruptions." },
+      { name: "Hebrew Roots movement", text: "Many prefer Yeshua to recover Jesus' Jewish identity, though not all say other names are wrong." },
+      { name: "Historic Christianity", text: "Jesus is the same person in every language; His name points to who He is and what He did." },
+    ],
+    sources: [],
+    oneLiner: "You're right, it was Yeshua. But the apostles wrote it in Greek. It's the Person who saves.",
+    askBack: "Do you think God understands names in every language?",
+    short: `His name was Yeshua, a form of Joshua that means “the LORD saves.” But the apostles wrote the New Testament in Greek and called Him Iesous. If the pronunciation mattered, they would have kept the Hebrew.
+
+In the Bible, a person's name means the person. Calling on His name means trusting Him, not saying a magic word.`,
+    deep: `**The name:** Yeshua is a short form of Yehoshua (Joshua), meaning “the LORD saves.” That is why the angel said, “you shall call His name Jesus, for He will save His people from their sins” ([[Matthew 1:21]]). Greek has no “sh” sound and adds an ending, giving *Iēsous*; Latin *Iesus* became English “Jesus.”
+
+**The apostles used Greek:** The New Testament was written in Greek, and the apostles wrote His name as *Iēsous*, including in their most important confessions: “at the name of Jesus every knee will bow” ([[Philippians 2:9-11]]). The Greek Old Testament (the Septuagint) had already used *Iēsous* for Joshua before Jesus was born.
+
+**“Name” means the person:** In Scripture a name stands for a person's identity, character and authority. “There is no other name under heaven... by which we must be saved” ([[Acts 4:12]]) means there is no other Savior.
+
+**The name is not a spell:** Some Jewish exorcists tried using “Jesus whom Paul preaches” as a formula, and the demon overpowered them ([[Acts 19:13-16]]). What matters is belonging to Him.
+
+**The right Jesus:** Paul warned about people preaching “another Jesus” ([[2 Corinthians 11:4]]). The real question is not pronunciation but whether someone trusts the Jesus of Scripture, the Son of God who died for sins and rose again.
+
+**“Jesus” is not pagan:** The claim that the name comes from Zeus has no basis; it comes from Hebrew through Greek and Latin.
+
+**Further reading:** See {{Jesus never claimed to be God|objections/jesus-not-god}}.`,
+    talk: `**Agree first:** “You're right, His name was Yeshua. It means ‘the LORD saves,’ and that's exactly what He came to do.”
+
+**Questions to ask:**
+- “Do you think God understands names in every language?”
+- “Which Jesus are you trusting: the One who died for sins and rose, or a different one?”
+
+**If they say pronunciation matters:** “The apostles wrote His name in Greek, not Hebrew. If the sound saved us, they'd have kept it.”
+
+**If they treat the name like a formula:** Tell them about the men in Acts 19 who tried to use “Jesus” like a spell ([[Acts 19:13-16]]).
+
+**How to say it:** “It's not the pronunciation that saves. It's the Person.”
+
+**Bridge to the gospel:** “Yeshua means ‘the LORD saves.’ Saves from what? Can I show you?” ({{Way of the Master|paths/way-of-the-master/2}})`,
+    verses: ["Matthew 1:21", "Philippians 2:9-11", "Acts 19:13-16", "2 Corinthians 11:4", "Acts 4:12"],
+    related: ["objections/jesus-not-god", "objections/translations", "people/jesus-not-religion"],
+  },
+
+  {
+    id: "need-church",
+    category: "Church & Christians",
+    title: "I don't need church to follow Jesus",
+    topic: "The Church",
+    lead: "The church is the community of all who belong to Jesus Christ, gathered in local congregations to worship, learn and serve. Many people believe in Jesus but see the church as unnecessary, or as a barrier between them and God.",
+    alsoAsked: ["I don't need a pastor to talk to God", "Church is just middle management", "I can worship God on my own", "Why do I need to go to church?"],
+    inBrief: "No one needs a pastor to reach God, since Jesus is the only mediator, but Jesus founded the church and calls His followers to gather, grow and serve together.",
+    tip: "find out if a church has hurt them; listen before you answer.",
+    otherViews: [
+      { name: "Catholicism and Orthodoxy", text: "The church gives God's grace through its sacraments and ordained priesthood." },
+      { name: "Protestantism", text: "Every believer has direct access to God through Christ; the local church is where believers are taught, encouraged and sent." },
+      { name: "Spiritual but not religious", text: "Organized religion gets in the way of a personal relationship with God." },
+    ],
+    sources: [],
+    oneLiner: "You don't need a pastor to reach God. But Jesus never meant us to follow Him alone.",
+    askBack: "If Jesus started the church, why would He want us to skip it?",
+    short: `You're right that no pastor stands between you and God. There's one mediator, Jesus, and anyone can pray to God directly.
+
+But Jesus started the church Himself, and the Bible tells believers not to stop meeting together. Church is where we're taught, encouraged, kept accountable and sent to serve. Christ loved the church and gave Himself for her. It's hard to love Jesus and stay away from what He loves.`,
+    deep: `**One mediator:** “There is one God, and one mediator also between God and men, the man Christ Jesus” ([[1 Timothy 2:5]]). Pastors are not gatekeepers; every believer can approach God through Christ.
+
+**Jesus founded the church:** “Upon this rock I will build My church” ([[Matthew 16:18]]). He sent His apostles to make disciples and teach them ([[Matthew 28:19]]).
+
+**What the church is for:**
+- **Teaching:** The first believers devoted themselves “to the apostles' teaching and to fellowship, to the breaking of bread and to prayer” ([[Acts 2:42]]). Good teaching can be tested against Scripture ([[Acts 17:11]]).
+- **Equipping:** Christ gave pastors and teachers “for the equipping of the saints for the work of service” ([[Ephesians 4:11-12]]).
+- **Encouragement and accountability:** “not forsaking our own assembling together” ([[Hebrews 10:24-25]]).
+- **Support:** “Bear one another's burdens” ([[Galatians 6:2]]).
+- **One body:** Each believer is a member of Christ's body and needs the others ([[1 Corinthians 12:27]]).
+
+**Christ loves the church:** He “loved the church and gave Himself up for her” ([[Ephesians 5:25]]).
+
+**Bad churches exist:** Jesus warned of false prophets ([[Matthew 7:15]]), and Paul warned of leaders who would draw disciples after themselves ([[Acts 20:29-30]]). Abuse is a reason to find a faithful church, not to abandon the church. See {{I was hurt by the church|objections/hurt-by-church}}.
+
+**Going alone multiplies division:** If every person follows Jesus on their own terms, the result is not unity but one denomination per person. See {{Why are there so many denominations?|objections/denominations}}.`,
+    talk: `**Agree first:** “You're right. No pastor stands between you and God. Jesus is the only mediator.”
+
+**Questions to ask:**
+- “If Jesus started the church, why would He want us to skip it?”
+- “Has a church hurt you?” If so, listen first ({{Hurt by church|objections/hurt-by-church}}).
+
+**If they say “Church is just a business”:** “Some are, and Jesus was angry about that too. That's a reason to find a faithful one, not to give up on what He started.”
+
+**If they say “I can worship on my own”:** “You can, and you should. But the Bible calls us to gather too. We need each other” ([[Hebrews 10:24-25]]).
+
+**How to say it:** “It's not church instead of Jesus. Following Jesus includes His people.”
+
+**Bridge to the gospel:** The deeper question is whether they know Jesus at all. “What are you trusting in to get to heaven?” ({{Way of the Master|paths/way-of-the-master/2}})`,
+    verses: ["1 Timothy 2:5", "Matthew 16:18", "Hebrews 10:24-25", "Ephesians 4:11-12", "Ephesians 5:25"],
+    related: ["objections/hurt-by-church", "objections/hypocrites", "objections/denominations", "people/jesus-not-religion"],
+  },
+
+  {
+    id: "sheep-goats",
+    category: "The Gospel & Salvation",
+    title: "Jesus said we're judged by how we treat the poor",
+    topic: "The Sheep and the Goats",
+    lead: "In Matthew 25:31-46, Jesus describes the final judgment, separating people like sheep and goats according to how they treated “the least of these” in need. Some read it as teaching that people are saved by good deeds.",
+    alsoAsked: ["Matthew 25 says feeding the hungry gets you into heaven", "James says we're justified by works, not faith alone", "Cornelius was accepted for doing what is right"],
+    inBrief: "Good works are the evidence of saving faith, not its cause; the sheep are already blessed, and their kingdom was prepared from the foundation of the world.",
+    tip: "agree that Jesus cares deeply about how we treat the poor, then look closely at the passage.",
+    otherViews: [
+      { name: "Salvation by works", text: "God accepts those whose good deeds show they are good people, whatever they believe." },
+      { name: "Catholicism", text: "Faith working through love, including works of mercy, cooperates with grace in salvation." },
+      { name: "Protestantism", text: "Salvation is by grace through faith alone, and true faith always shows itself in works like these." },
+    ],
+    sources: [],
+    oneLiner: "Jesus cares how we treat the poor. But good works are the fruit of being saved, not the price.",
+    askBack: "If you stood before Jesus, how would you do on that list every day of your life?",
+    short: `Jesus really does care how we treat people in need. But look at the passage. The sheep are already “blessed of My Father,” and their kingdom was prepared “from the foundation of the world.” They're surprised by their own good deeds. They weren't keeping score.
+
+Their works show who they already were. Elsewhere Jesus says whoever hears His word and believes has eternal life. Good works are the fruit of salvation, not the root.`,
+    deep: `**The passage:** At the judgment the King separates the sheep from the goats. The sheep fed the hungry, welcomed strangers, clothed the naked and visited the sick and imprisoned; the goats did not ([[Matthew 25:34-40]], [[Matthew 25:46]]).
+
+**What to notice:**
+- **The sheep are already blessed.** “Come, you who are blessed of My Father, inherit the kingdom prepared for you from the foundation of the world” (Matthew 25:34). An inheritance is received, not earned, and this one was prepared before anyone did anything.
+- **They aren't keeping score.** The sheep are surprised: “Lord, when did we see You hungry...?” (Matthew 25:37). It's the people trusting their deeds who list them ([[Matthew 7:22-23]]).
+- **“These brothers of Mine”:** Jesus calls them “these brothers of Mine, even the least of them” (Matthew 25:40). Many interpreters take this to mean His followers, so the care is tied to Jesus Himself; others read it as anyone in need. Either way, the deeds reveal a heart that belongs to Him.
+
+**How Jesus says people are saved:** “He who hears My word, and believes Him who sent Me, has eternal life, and does not come into judgment” ([[John 5:24]]). The tax collector who prayed for mercy went home justified, not the religious man who listed his deeds ([[Luke 18:13-14]]).
+
+**Works as evidence:** Judgment according to works fits salvation by grace, because works show whether faith is real. We are saved by grace through faith, not by works ([[Ephesians 2:8-9]]), but for good works ([[Ephesians 2:10]]).
+
+**James 2:24:** James says a person “is justified by works and not by faith alone” ([[James 2:24]]). He is answering people who claim faith with no change ([[James 2:17]]). His example, Abraham, was declared righteous by faith years before offering Isaac, which showed his faith was real. Paul and James agree: real faith works.
+
+**Acts 10:35:** Peter said that “in every nation the man who fears Him and does what is right is welcome to Him” ([[Acts 10:35]]). Yet Cornelius, the devout man in view ([[Acts 10:2]]), still needed to hear “words... by which you will be saved” ([[Acts 11:14]]). God welcomed his seeking by sending him the gospel.
+
+**Further reading:** See {{I'm a good person|objections/good-person}} and {{The Bible is just a guide to being a decent person|objections/just-be-decent}}.`,
+    talk: `**Agree first:** “Jesus cares a lot about how we treat the poor. Christians should too.”
+
+**Questions to ask:**
+- “If you stood before Jesus, how would you do on that list every day of your life?”
+- “Why do you think the sheep were surprised?”
+
+**If they say “So good people go to heaven”:** Point to verse 34: the kingdom was prepared “from the foundation of the world.” Then go to the Law: “Have you always loved your neighbor as yourself?” ({{I'm a good person|objections/good-person}})
+
+**If they quote James 2:24:** “James is talking about faith you can see. Faith with no works is dead. Real faith always acts.”
+
+**If they mention Cornelius:** “God welcomed his seeking, and that's why He sent Peter to tell him how to be saved” ([[Acts 11:14]]).
+
+**How to say it:** “Good works are the fruit of being saved, not the price.”
+
+**Bridge to the gospel:** “None of us has kept that list perfectly. That's why we need Someone who did.” ({{Way of the Master|paths/way-of-the-master/2}})`,
+    verses: ["Matthew 25:34-40", "John 5:24", "Ephesians 2:8-9", "James 2:24", "Acts 11:14"],
+    related: ["objections/good-person", "objections/just-be-decent", "objections/judged-by"],
   },
 ];

@@ -308,6 +308,49 @@ DATA.talking = [
     ],
   },
 
+  {
+    id: "jesus-not-religion",
+    title: "“I follow Jesus, not religion”",
+    category: "Christians",
+    sources: ["Ray Comfort", "Greg Koukl"],
+    summary: `Agree about hypocrisy, ask what Jesus taught about Himself, and correct the scale view of salvation. Then go to the Law using Jesus' own words.`,
+    numbered: true,
+    parts: [
+      {
+        heading: "Agree first",
+        ask: "What drew you to Jesus?",
+        say: ["You're right that some churches have used God to control people. Jesus was angry about that too."],
+        body: `- **Find common ground.** They usually love Jesus' teaching on love and the poor.
+- **Listen for hurt** ({{Hurt by church|objections/hurt-by-church}}).`,
+        branches: [{ if: "“I don't need church”", go: "objections/need-church" }, { if: "“Paul changed the message”", go: "objections/paul-vs-jesus" }, { if: "“Christians can't even agree”", go: "objections/denominations" }],
+      },
+      {
+        heading: "What did Jesus say about Himself?",
+        ask: "Have you noticed what Jesus taught about Himself?",
+        say: ["He said, “Before Abraham was born, I am.” And, “No one comes to the Father but through Me.”"],
+        body: `- **Teacher or Lord?** A teacher who claims to be God is lying, deluded or telling the truth ({{Liar, Lunatic, or Lord|evidence/trilemma}}).`,
+        verses: ["John 8:58", "John 14:6"],
+        branches: [{ if: "“He was just a great teacher”", go: "objections/jesus-good-teacher" }],
+      },
+      {
+        heading: "What does it take to be right with God?",
+        ask: "What do you think gets a person into heaven?",
+        say: ["A lot of people think it's a scale, where good outweighs bad. Jesus taught something different."],
+        body: `- **Listen for character or goodness.**
+- **The judge:** a good judge can't let a guilty man go because he did charity work.
+- **The tax collector** went home justified, not the religious man who listed his deeds ([[Luke 18:13-14]]).`,
+        branches: [{ if: "“God judges by how we treat the poor”", go: "objections/sheep-goats" }, { if: "“God knows my heart”", go: "objections/god-knows-heart" }],
+      },
+      {
+        heading: "Jesus' own standard",
+        ask: "Jesus said lust is adultery of the heart. Have you ever looked with lust?",
+        say: ["Jesus' teaching doesn't just tell us how to live. It shows us we need Him."],
+        body: `Move into Way of the Master, using Jesus' words from Matthew 5.`,
+        verses: ["Matthew 5:27-28"],
+        branches: [{ if: "Ready to go through the Law", go: "paths/way-of-the-master/3" }],
+      },
+    ],
+  },
   // --- Pro-choice ---
   {
     id: "pro-choice",
