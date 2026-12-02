@@ -616,31 +616,32 @@ Women can evangelize, teach women and children, lead ministries, and serve in co
   },
 
 
-  // --- Divorce & remarriage (DRAFT) ---
+  // --- Divorce & remarriage (final, confirmed 2026-12-02) ---
   {
     id: "divorce",
     title: "Divorce & Remarriage",
     category: "Church & Christian Living",
-    summary: `Marriage is meant for life. Scripture allows divorce for adultery and abandonment by an unbelieving spouse, and remarriage in those cases.`,
+    summary: `Marriage is meant for life. Scripture allows divorce for adultery and abandonment by an unbelieving spouse, which includes serious abuse, and remarriage in those cases.`,
     parts: [
       {
         heading: "My view",
-        body: `God designed marriage to be lifelong ([[Matthew 19:4-6]]) and hates divorce ([[Malachi 2:16]]). Scripture allows divorce in two cases:
+        body: `God designed marriage to be lifelong ([[Matthew 19:4-6]]) and hates divorce ([[Malachi 2:16]]). Scripture allows divorce in these cases:
 1. **Sexual immorality** by a spouse ([[Matthew 19:9]]).
 2. **Abandonment by an unbelieving spouse** ([[1 Corinthians 7:15]]).
+3. **Serious, ongoing abuse,** which breaks the marriage covenant as surely as leaving does, a form of abandonment.
 
 In those cases, the innocent spouse is free to remarry. Otherwise, believers should stay married or, if separated, remain unmarried or be reconciled ([[1 Corinthians 7:10-11]]).`,
         verses: ["Matthew 19:4-6", "Malachi 2:16", "Matthew 19:9", "1 Corinthians 7:15", "1 Corinthians 7:10-11"],
       },
       {
         heading: "Grace for the divorced",
-        body: `Divorce isn't the unforgivable sin. Many people divorced before they knew Christ, or were the victims of a spouse's sin. Christ forgives and restores ([[1 John 1:9]]). Abuse is a serious matter: a victim should get safe, and church leaders should be involved.`,
+        body: `Divorce isn't the unforgivable sin. Many people divorced before they knew Christ, or were the victims of a spouse's sin. Christ forgives and restores ([[1 John 1:9]]). Abuse is a serious matter: a victim should get safe first, and church leaders and, where needed, the authorities should be involved.`,
         verses: ["1 John 1:9"],
       },
       {
         heading: "How Christians differ",
         body: `- **No remarriage** while a former spouse lives, even after a biblical divorce.
-- **Broader grounds,** such as abuse or serious neglect, treated as forms of abandonment.
+- **Narrower view on abuse:** separation for safety, but not divorce, unless adultery or abandonment also occurs.
 - **Catholic view:** a valid marriage can't be dissolved; an annulment declares it was never valid.`,
       },
       {
