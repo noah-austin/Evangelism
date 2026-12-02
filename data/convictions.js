@@ -308,13 +308,12 @@ If we follow Jesus, we take Scripture the way He did.`,
     ],
   },
 
-  // --- God's Law & Civil Government (DRAFT: confirm the details) ---
+  // --- God's Law & Civil Government (final, confirmed 2026-12-02) ---
   {
     id: "theonomy",
     title: "God's Law & Civil Government (Theonomy)",
     category: "Ethics & Society",
-    draft: true,
-    summary: `God's law, including its civil laws and penalties, is still the standard of justice for every government, except where the New Testament changes it. The ceremonial laws are fulfilled in Christ.`,
+    summary: `God's law, including its civil laws and penalties, is still the standard of justice for every government, except where the New Testament changes it. The ceremonial laws are fulfilled in Christ, and penalties that protected Israel's covenant (like those for adultery and blasphemy) are now handled by church discipline.`,
     parts: [
       {
         heading: "My view",
@@ -343,8 +342,12 @@ If we follow Jesus, we take Scripture the way He did.`,
 - **Change comes through the gospel**, persuasion, and lawful means, not force.`,
       },
       {
-        heading: "To work through",
-        body: `The law of Moses also gives the death penalty for other crimes, such as adultery (Leviticus 20:10), blasphemy (Leviticus 24:16), and Sabbath-breaking (Exodus 31:14). Theonomists differ on how these apply today; some see some of them as the maximum penalty rather than the required one. I need to decide where I stand on these.`,
+        heading: "Other capital crimes in the Law",
+        body: `The law of Moses also gave the death penalty for adultery (Leviticus 20:10), blasphemy (Leviticus 24:16), Sabbath-breaking (Exodus 31:14), and other sins. I don't believe those penalties carry over to governments today:
+- **Murder, rape, and kidnapping are attacks on a person** made in God's image: taking a life, violating a body, stealing a person. Murder's penalty was given to all humanity before Moses ([[Genesis 9:6]]), the Law treats rape like murder ([[Deuteronomy 22:25-26]]), and the New Testament still lists kidnappers among those the Law restrains ([[1 Timothy 1:8-10]]).
+- **Adultery, blasphemy, and Sabbath-breaking protected Israel's covenant** as a holy nation. In the New Testament these sins are handled by the church, not the sword. When a man in Corinth committed a sin that was capital under Moses, Paul told the church to put him out, using the very words Deuteronomy attached to the death penalty: “remove the wicked man from among yourselves” (1 Corinthians 5:13). “Those who are outside, God judges.”
+- **Mercy was always possible here:** Joseph was called righteous for planning to divorce Mary quietly (Matthew 1:19), and Jesus did not condemn the adulterous woman to death (John 8:1-11).
+- **The Sabbath is fulfilled in Christ** (Colossians 2:16-17), so its penalty ends with it.`,
       },
       {
         heading: "How Christians differ",
