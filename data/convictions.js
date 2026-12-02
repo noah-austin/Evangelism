@@ -571,7 +571,7 @@ Women can evangelize, teach women and children, lead ministries, and serve in co
     ],
   },
 
-  // --- Election & free will (DRAFT) ---
+  // --- Election & free will (final, confirmed 2026-12-02) ---
   {
     id: "election-free-will",
     title: "Election & Free Will",
