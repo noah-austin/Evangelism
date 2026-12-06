@@ -1684,7 +1684,7 @@ The Bible was written by about 40 authors over roughly 1,500 years, yet it tells
     title: "The God of the Old Testament is cruel",
     topic: "The Morality of the Old Testament",
     lead: "This topic concerns Old Testament passages that appear to show God commanding or permitting violence, such as the conquest of Canaan and laws on servitude. Critics cite them as evidence that the God of the Bible is not good.",
-    alsoAsked: ["Didn't God command genocide?", "Doesn't the Bible support slavery?", "How could a loving God order the killing of the Canaanites?"],
+    alsoAsked: ["Didn't God command genocide?", "Doesn't the Bible support slavery?", "How could a loving God order the killing of the Canaanites?", "Isn't “an eye for an eye” barbaric?", "Isn't God a moral monster?"],
     inBrief: "God judged real evil after centuries of patience, regulated a fallen world without endorsing its sins, and takes no pleasure in judgment.",
     tip: "find out which passage is bothering them.",
     otherViews: [
@@ -1700,23 +1700,36 @@ The Bible was written by about 40 authors over roughly 1,500 years, yet it tells
 And when you look closely, God was not quick to judge. He waited hundreds of years for the Canaanites to turn from practices like child sacrifice. He takes no pleasure in the death of the wicked. The real surprise isn't that God judges sin. It's that He offers mercy.`,
     deep: `**The moral argument turned around:** Calling God cruel assumes a real standard of good and evil. Without God, there is no real standard to judge anything as evil. C.S. Lewis said his own argument against God was that the universe seemed cruel and unjust, until he asked where he got the idea of “just” at all. See {{The Moral Law|evidence/moral-law}}.
 
+**Dawkins' two claims:** Richard Dawkins wrote that the God of the Old Testament is “arguably the most unpleasant character in all fiction” (*The God Delusion*, 2006). Yet he also wrote that the universe has the properties we should expect if there is “no design, no purpose, no evil and no good, nothing but blind, pitiless indifference” (*River Out of Eden*, 1995). Both cannot carry weight together: if there is no real good or evil, nothing, including the God of the Bible, can be truly monstrous. Paul Copan presses this point in *Is God a Moral Monster?*
+
+**The key to Old Testament law:** Asked about divorce, Jesus said Moses permitted it “because of your hardness of heart,” but “from the beginning it has not been this way” ([[Matthew 19:8]]). Some laws regulated the practices of hard-hearted people in an ancient culture; they were never God's ideal. The ideal is found in creation: man and woman made in God's image ([[Genesis 1:27]]) and one-flesh marriage ([[Genesis 2:24]]). Copan treats this as the key to reading the hardest laws.
+
+**“An eye for an eye”:**
+- The rule was given to judges, not to individuals (Deuteronomy 19:18-21). It limited punishment so it fit the crime and stopped blood feuds; it was not a license for personal revenge.
+- A servant whose master destroyed an eye or knocked out a tooth went free ([[Exodus 21:26-27]]). Compensation, not mutilation.
+- Jesus quoted the rule ([[Matthew 5:38]]) and rebuked using it for personal revenge ([[Matthew 5:39]]).
+- Copan argues it was generally not applied literally, except for murder. The Law forbids ransom for a murderer ([[Numbers 35:31]]), which suggests payment could replace the penalty in other cases. This is his reading; not every scholar agrees.
+
 **The Canaanites:**
 - God waited about 400 years before judging them ([[Genesis 15:16]])
 - They practiced child sacrifice and other serious evils (e.g. Leviticus 18 and Deuteronomy 12:31)
-- Ancient war language often used sweeping, exaggerated phrases; the same books mention the same peoples still living there afterward
+- **Drive out, not wipe out:** The Law's main language is driving the Canaanites out of the land, little by little ([[Exodus 23:28-30]]), and destroying their idols ([[Numbers 33:52]]). People who are driven out are alive.
+- **War hyperbole:** Ancient war reports used sweeping language. Joshua 10:40 says Joshua “left no survivor,” yet Judges 1 lists many of the same peoples still living there, and near Joshua's death the nations “which remain among you” are still a danger ([[Joshua 10:40]], [[Joshua 23:12-13]]).
+- **The door was open:** Rahab, a Canaanite, turned to Israel's God and was spared ([[Hebrews 11:31]]).
 - This was a specific judgment at a specific time, not a general command for anyone to follow today
+- These points are Copan's argument. They soften the picture but do not remove every difficulty; some texts still describe real killing in war.
 
 **Slavery:**
 - Old Testament servitude was mostly debt-based and time-limited, very different from race-based chattel slavery
 - Kidnapping and selling people was punishable by death ([[Exodus 21:16]])
-- Some laws regulated a fallen practice rather than endorsing it. Jesus said the same about divorce (Matthew 19:8).
+- Some laws regulated a fallen practice rather than endorsing it. Jesus said the same about divorce ([[Matthew 19:8]]).
 - The gospel undermined slavery from within ([[Galatians 3:28]], [[Philemon 1:16]]), and many abolitionists were driven by their Christian faith
 
 **God's character:** God was not quick to judge. He takes no pleasure in the death of the wicked ([[Ezekiel 33:11]]) and is patient so people can repent ([[2 Peter 3:9]]). The surprise is not that God judges sin but that He offers mercy.
 
-**The same God in both Testaments:** See {{Why does God seem so much harsher in the Old Testament?|objections/ot-vs-nt-god}}.
+**Related charges:** God's jealousy and demand for worship: see {{Why does God demand worship?|objections/worship-ego}}. Abraham and Isaac: see {{Abraham and Isaac was child abuse|objections/abraham-isaac}}. The same God in both Testaments: see {{Why does God seem so much harsher in the Old Testament?|objections/ot-vs-nt-god}}.
 
-**Further reading:** Paul Copan, *Is God a Moral Monster?* C.S. Lewis, *Mere Christianity*, Book 2, chapter 1.`,
+**Further reading:** Paul Copan, *Is God a Moral Monster?* (2011). C.S. Lewis, *Mere Christianity*, Book 2, chapter 1.`,
     talk: `**Questions to ask:**
 - “Which passage are you thinking of?”
 - “Where does your standard of right and wrong come from?”
@@ -1725,11 +1738,70 @@ And when you look closely, God was not quick to judge. He waited hundreds of yea
 
 **If they say “God commanded genocide”:** “They sacrificed their children. God waited centuries before judging.”
 
+**If they say “He wiped them all out”:** “The Law mostly says drive them out. And Rahab, a Canaanite, was spared.”
+
+**If they quote Dawkins:** “He also says there's no good or evil. Then how can God be monstrous?”
+
+**If they say “An eye for an eye is barbaric”:** “It was a limit for judges, so punishment fit the crime. Jesus rebuked using it for revenge.”
+
 **If they say “The Bible supports slavery”:** “Kidnapping and selling people was punishable by death.”
 
+**If they point to a harsh law:** “Jesus said some laws were for hard hearts. God's ideal is Genesis 1 and 2.” ([[Matthew 19:8]])
+
 **Bridge to the gospel:** “If God judged the Canaanites for their sin, what about us?” Move to the Law and the cross ({{Way of the Master|paths/way-of-the-master/3}}).`,
-    verses: ["Genesis 15:16", "Ezekiel 33:11", "Exodus 21:16", "2 Peter 3:9"],
-    related: ["evidence/moral-law", "paths/way-of-the-master"],
+    verses: ["Genesis 15:16", "Ezekiel 33:11", "Exodus 21:16", "2 Peter 3:9", "Matthew 19:8", "Exodus 23:28-30", "Exodus 21:26-27"],
+    related: ["evidence/moral-law", "objections/abraham-isaac", "objections/worship-ego", "objections/ot-vs-nt-god", "paths/way-of-the-master"],
+  },
+
+  {
+    id: "abraham-isaac",
+    category: "The Bible",
+    title: "Abraham and Isaac was child abuse",
+    topic: "Abraham and the Binding of Isaac",
+    lead: "In Genesis 22 God tells Abraham to offer his son Isaac as a burnt offering, then stops him and provides a ram. Critics say the story shows a cruel God and a father willing to harm his child.",
+    alsoAsked: ["Why would God ask Abraham to kill his son?", "Isn't that child sacrifice?", "What kind of God tests a father like that?"],
+    inBrief: "Abraham expected God to raise Isaac, God stopped the knife and provided a ram, and the story points to the Father giving His willing Son.",
+    tip: "read Genesis 22 with them; most people know only the outline.",
+    otherViews: [
+      { name: "Atheism", text: "The story shows the danger of obeying a supposed divine command against moral conscience." },
+      { name: "Judaism", text: "The *Akedah* (binding) is a supreme test of faith, often read as God rejecting the child sacrifice of surrounding nations." },
+      { name: "Islam", text: "The Quran tells a similar story of Abraham's willingness to sacrifice his son, usually understood to be Ishmael; God ransomed him." },
+      { name: "Christianity", text: "A test of faith in God's promise that previews the Father giving His Son, who went willingly." },
+    ],
+    sources: [],
+    oneLiner: "Read it closely. Abraham expected Isaac back, and God stopped the knife.",
+    askBack: "What did Abraham tell the servants he and Isaac would do?",
+    short: `Abraham told his servants, “I and the lad will go over there; and we will worship and return to you.” He expected to come back with Isaac. Hebrews says he reasoned that God could raise Isaac from the dead, because God had promised descendants through him.
+
+And God stopped the knife and provided a ram. The story points forward: God didn't make Abraham give up his son, but He did give up His own, and Jesus went willingly.`,
+    deep: `**The account:** God tested Abraham by telling him to offer Isaac as a burnt offering (Genesis 22:1-2). Abraham went, bound Isaac, and raised the knife; the angel of the LORD stopped him, and Abraham offered a ram caught in a thicket instead (Genesis 22:11-13).
+
+**Abraham expected Isaac back:** At the foot of the mountain he told his servants, “I and the lad will go over there; and we will worship and return to you” ([[Genesis 22:5]]). *We* will return.
+
+**Faith in the promise:** God had promised that Abraham's descendants would come through Isaac. Hebrews says Abraham “considered that God is able to raise people even from the dead” ([[Hebrews 11:17-19]]). He trusted God to keep His word even if Isaac died.
+
+**God will provide:** When Isaac asked where the lamb was, Abraham answered, “God will provide for Himself the lamb” ([[Genesis 22:8]]). God did: He stopped the knife and provided a ram. Abraham named the place “The LORD Will Provide” (Genesis 22:14).
+
+**Not child sacrifice:** The story ends with God forbidding the sacrifice of the son. Elsewhere the Law condemns child sacrifice as something the LORD hates (Deuteronomy 12:31). Isaac was also likely not a small child; he carried the wood for the offering up the mountain (Genesis 22:6).
+
+**A preview of the cross:** What God spared Abraham from doing, He did Himself. He “did not spare His own Son, but delivered Him over for us all” ([[Romans 8:32]]). Unlike a victim, the Son went willingly: “No one has taken it away from Me, but I lay it down on My own initiative” ([[John 10:18]]). Many have noted that Moriah (Genesis 22:2) is linked with the later temple mount in Jerusalem (2 Chronicles 3:1).
+
+**Further reading:** Paul Copan, *Is God a Moral Monster?* (chapter on the binding of Isaac).`,
+    talk: `**Questions to ask:**
+- “Have you read Genesis 22 lately? Want to look at it together?”
+- “What did Abraham tell the servants he and Isaac would do?”
+
+**How to say it:** “He said, ‘We will worship and return.’ He expected Isaac back.” ([[Genesis 22:5]])
+
+**If they say “He still meant to kill him”:** “He believed God would raise Isaac, because God had promised.” ([[Hebrews 11:17-19]])
+
+**If they say “What kind of God asks that?”:** “The kind who stopped the knife and provided the lamb.” ([[Genesis 22:8]])
+
+**If they say “It's child sacrifice”:** “The story ends with God forbidding it. The Law says God hates child sacrifice.”
+
+**Bridge to the gospel:** “God spared Abraham's son, but He didn't spare His own. Jesus laid down His life willingly, for sinners like us.” ([[Romans 8:32]], [[John 10:18]]) Then move to the Law ({{Way of the Master|paths/way-of-the-master/2}}).`,
+    verses: ["Genesis 22:5", "Genesis 22:8", "Hebrews 11:17-19", "Romans 8:32", "John 10:18"],
+    related: ["objections/ot-cruel", "objections/worship-ego", "paths/way-of-the-master"],
   },
 
   {
@@ -3634,7 +3706,7 @@ All-powerful means God can do anything that can actually be done. There are thin
     title: "Why does God demand worship? That sounds egotistical.",
     topic: "Why God Is Worshiped",
     lead: "Some people object that a God who commands worship must be vain or insecure. The question challenges God's character rather than His existence, and often comes up when the first commandment is discussed.",
-    alsoAsked: ["Why does God need our praise?", "Isn't God just insecure?", "Why would God want people bowing down to Him?"],
+    alsoAsked: ["Why does God need our praise?", "Isn't God just insecure?", "Why would God want people bowing down to Him?", "Isn't a jealous God petty?", "Isn't God proud?"],
     inBrief: "God isn't needy. Worship is the fitting response to the highest good, and loving Him first is what we were made for.",
     tip: "find out what they picture when they hear “worship.”",
     otherViews: [
@@ -3658,9 +3730,13 @@ And God isn't needy. The Bible says He doesn't need anything from us. Worship is
 
 **Everyone worships something:** People give their highest devotion to something: money, success, pleasure, or themselves. When people refuse to honor God, their thinking becomes futile and their hearts darkened ([[Romans 1:21-22]]). Psalm 115 notes that people become like what they worship.
 
+**A jealous God:** Scripture says the LORD's name is Jealous ([[Exodus 34:14]]). Paul Copan distinguishes petty jealousy (envy of what belongs to someone else) from right jealousy, which is love guarding a covenant. A husband who did not care whether his wife was unfaithful would not be showing tolerance; he would be showing that he does not love her. The Bible pictures God's covenant as a marriage: “I will betroth you to Me forever” ([[Hosea 2:19-20]]), and Hosea's own marriage to an unfaithful wife dramatizes God's pursuit of an unfaithful people. Worshiping other gods is described as adultery, and God's jealousy is the hurt of a faithful husband.
+
+**A proud God?** Pride is claiming to be more than you are. When the Creator says He is the Creator, that is the truth, not pride. And the same God humbled Himself: the Son, existing in the form of God, emptied Himself, took the form of a servant, and was obedient to death on a cross ([[Philippians 2:5-8]]).
+
 **The first commandment:** “You shall have no other gods before Me” ([[Exodus 20:3]]). Jesus called loving God with all the heart, soul, and mind the greatest commandment ([[Matthew 22:37-38]]). Failing to put God first is the first way people break His Law.
 
-**Further reading:** C.S. Lewis, *Reflections on the Psalms* (chapter “A Word about Praising”).`,
+**Further reading:** C.S. Lewis, *Reflections on the Psalms* (chapter “A Word about Praising”). Paul Copan, *Is God a Moral Monster?* (on God's jealousy).`,
     talk: `**How to say it:** “It's ego if you're claiming more than you deserve. God isn't.”
 
 **Questions to ask:**
@@ -3671,9 +3747,13 @@ And God isn't needy. The Bible says He doesn't need anything from us. Worship is
 
 **If they say “I don't worship anything”:** “What do you live for? Whatever that is, that's your god.”
 
+**If they say “God is jealous”:** “If your spouse cheated, would you shrug? That kind of jealousy is love.” ([[Exodus 34:14]])
+
+**If they say “God is proud”:** “Pride is claiming to be more than you are. God isn't. And He humbled Himself to die on a cross.” ([[Philippians 2:5-8]])
+
 **Bridge to the gospel:** Use the first commandment. “Have you always loved God more than anything else?” Then go through the rest of the Law. ({{Way of the Master|paths/way-of-the-master/2}})`,
-    verses: ["Acts 17:25", "Exodus 20:3", "Matthew 22:37-38", "Romans 1:21-22", "Psalm 145:17"],
-    related: ["evidence/the-law", "paths/way-of-the-master"],
+    verses: ["Acts 17:25", "Exodus 20:3", "Matthew 22:37-38", "Romans 1:21-22", "Psalm 145:17", "Exodus 34:14", "Philippians 2:5-8"],
+    related: ["evidence/the-law", "objections/ot-cruel", "paths/way-of-the-master"],
   },
   {
     id: "bible-circular",
