@@ -708,7 +708,7 @@
       const study = `
         ${item.lead ? `<p class="lead">${inline(item.lead)}</p>` : ""}
         <div class="infobox"><dl>
-          ${ibRow("Also asked", (item.alsoAsked || []).map((q) => `“${esc(q)}”`).join(" "))}
+          ${ibRow("Also asked", (item.alsoAsked || []).map((q) => `<span class="ib-q">“${esc(q)}”</span>`).join(""))}
           ${ibRow("In brief", item.inBrief ? inline(item.inBrief) : "")}
           ${ibRow("Key verses", verseList.map((v, k) => `<span class="nw"><button class="vchip-inline" data-ref="${esc(v.ref)}">${esc(v.ref)}</button>${k < verseList.length - 1 ? "," : ""}</span>`).join(" "))}
           ${ibRow("Sources", esc((item.sources || []).join(", ")))}

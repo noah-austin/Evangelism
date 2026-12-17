@@ -133,6 +133,78 @@ Sin is serious because it's against a holy God, and it separates us from Him. Th
     related: ["objections/good-person", "paths/way-of-the-master"],
   },
   {
+    id: "trust-christ",
+    category: "The Gospel & Salvation",
+    title: "What does it mean to trust Christ?",
+    topic: "Saving Faith",
+    lead: "The Bible says people are saved by believing in Jesus, but “believe” can sound like simply agreeing that facts are true. In Scripture, saving faith means knowing who Jesus is, agreeing that it is true, and personally relying on Him alone to save, a trust that shows itself in a changed life.",
+    alsoAsked: ["What does it mean to believe in Jesus?", "What is saving faith?", "I already believe in God. Isn't that enough?", "How do I put my faith in Jesus?", "What's the difference between believing and trusting?", "What does it mean to accept Jesus?"],
+    inBrief: "Trusting Christ means turning from sin and relying on Jesus alone, not your own goodness, to save you, the way you rely on a parachute by putting it on, not just by believing it works.",
+    tip: "many people think “I believe in Jesus” means “I believe He existed.” Gently find out which they mean.",
+    otherViews: [
+      { name: "Common view", text: "Believing means agreeing that God exists and Jesus was real; being a decent person does the rest." },
+      { name: "Roman Catholicism", text: "Faith is assent to what God has revealed through the church, joined with hope, love, and the sacraments for salvation." },
+      { name: "Easy-believism", text: "Saying a prayer or agreeing to the facts once is enough, whether or not life changes." },
+      { name: "Historic Protestantism", text: "Saving faith has three parts: knowledge, agreement, and personal trust in Christ alone; it is a gift that always produces new life." },
+    ],
+    sources: ["Ray Comfort", "Living Waters"],
+    oneLiner: "Not just believing Jesus is real. Relying on Him alone to save you, like putting on a parachute.",
+    askBack: "Are you trusting in Jesus to save you, or partly in how good you've been?",
+    short: `Believing Jesus is real isn't enough. Even the demons believe that. Trusting Christ means relying on Him alone to save you.
+
+Think of a parachute. You can believe it works and still not put it on. Trust is putting it on: you stop relying on your own goodness and rely completely on what Jesus did on the cross.
+
+And real trust shows. You turn from sin, you follow Him, and your life starts to change.`,
+    deep: `**The words:** In the New Testament, “faith” (Greek *pistis*) and “believe” (*pisteuō*) come from the same root, which also carries the idea of trust and reliance. John's Gospel never uses the noun “faith”; it uses the verb “believe” close to 100 times, often “believe *into*” (*pisteuō eis*) Jesus, which stresses personal trust in Him, not just agreement with facts.
+
+**Old Testament roots:** The Hebrew word for believe (*'aman*) means to be firm or to lean on something solid; “amen” comes from the same root. “Then he believed in the LORD; and He reckoned it to him as righteousness” ([[Genesis 15:6]]). Another word, *batach*, means to rely on or feel secure in: “Trust in the LORD with all your heart” ([[Proverbs 3:5-6]]).
+
+**Three parts of saving faith:** Christians have long described faith as having three parts:
+- **Knowledge:** knowing who Jesus is and what He did. “faith comes from hearing, and hearing by the word of Christ” ([[Romans 10:17]]).
+- **Agreement:** believing it is true. Even demons get this far: they “believe, and shudder” ([[James 2:19]]).
+- **Trust:** personally relying on Christ alone. Paul wrote, “I know whom I have believed”, and said he had “entrusted” himself to Him ([[2 Timothy 1:12]]).
+
+**What faith is:** “Now faith is the assurance of things hoped for, the conviction of things not seen” ([[Hebrews 11:1]]). It is not blind; it rests on a trustworthy Person and real evidence.
+
+**Faith is not a work:** God credits righteousness “to the one who does not work, but believes in Him who justifies the ungodly” ([[Romans 4:4-5]]). Faith is the empty hand that receives a gift ([[Ephesians 2:8-9]]).
+
+**How the Bible describes it in action:**
+- **Repent and believe:** turning from sin and turning to Christ go together ([[Mark 1:15]], [[Acts 20:21]]).
+- **Receive Him:** “as many as received Him, to them He gave the right to become children of God” ([[John 1:12]]).
+- **Come to Him:** “he who comes to Me will not hunger” ([[John 6:35]], [[Matthew 11:28]]).
+- **Call on Him:** “Whoever will call on the name of the Lord will be saved” ([[Romans 10:13]]).
+- **Confess Him:** “confess with your mouth Jesus as Lord, and believe in your heart that God raised Him from the dead” ([[Romans 10:9]]).
+
+**What trust looks like afterward:**
+- **Following:** deny yourself, “take up his cross daily and follow Me” ([[Luke 9:23]]).
+- **Obeying:** “If you love Me, you will keep My commandments” ([[John 14:15]]). Belief and obedience are tied together in [[John 3:36]].
+- **Abiding:** staying connected to Him, “for apart from Me you can do nothing” ([[John 15:5]]).
+- **Living by faith daily:** “the life which I now live in the flesh I live by faith in the Son of God” ([[Galatians 2:20]]).
+- **A new life:** “if anyone is in Christ, he is a new creature” ([[2 Corinthians 5:17]]).
+
+**Further reading:** Ray Comfort and Living Waters use the parachute illustration for trusting Christ. See {{James says we're justified by works|objections/faith-and-works}} and {{How can I know I'm going to heaven?|objections/assurance}}.`,
+    talk: `**Find out what they mean:** “When you say you believe in Jesus, do you mean you believe He existed, or that you're trusting Him to save you?”
+
+**Questions to ask:**
+- “If you died tonight, what would you be trusting in?”
+- “Is it Jesus alone, or Jesus plus being a good person?”
+- “Have you turned from your sin, or just added Jesus to your life?”
+
+**Use the parachute:** “If you were about to jump out of a plane, would believing in the parachute save you, or putting it on? Trusting Jesus is putting Him on.”
+
+**Use a chair:** “You can believe a chair will hold you. Trust is when you sit down and take your weight off your own feet.”
+
+**If they say “I already believe in God”:** “That's good. But James says the demons believe too, and they tremble ([[James 2:19]]). The question is whether you're trusting Jesus to save you.”
+
+**If they ask how to do it:** “Tell God you've sinned against Him. Turn from your sins, and put your trust in Jesus alone. Then read your Bible daily and obey what you read.”
+
+**How to say it:** “Faith isn't just believing facts about Jesus. It's leaning your whole weight on Him.”
+
+**Bridge to the gospel:** If they're not sure why they'd need to trust Him, go to the Law first. “Can I ask you a few questions to see if you'd be innocent or guilty before God?” ({{Way of the Master|paths/way-of-the-master/2}})`,
+    verses: ["Genesis 15:6", "Proverbs 3:5-6", "James 2:19", "2 Timothy 1:12", "Hebrews 11:1", "Romans 4:4-5", "Mark 1:15", "John 1:12", "John 6:35", "Romans 10:9", "Luke 9:23", "John 15:5", "Galatians 2:20"],
+    related: ["objections/faith-and-works", "objections/assurance", "objections/believe-in-god", "objections/living-in-sin", "paths/way-of-the-master"],
+  },
+  {
     id: "judged-by",
     category: "The Gospel & Salvation",
     title: "Does God only judge by the Ten Commandments?",
@@ -509,6 +581,53 @@ No one is completely in the dark.
   },
 
   {
+    id: "ot-saints",
+    category: "The Gospel & Salvation",
+    title: "How were people saved before Jesus?",
+    topic: "Salvation in the Old Testament",
+    lead: "If salvation comes through faith in Jesus, people ask how Abraham, Moses, David and other Old Testament believers were saved, since they lived before the cross. The New Testament answers by pointing to Abraham's faith.",
+    alsoAsked: ["Was Abraham saved?", "Were people saved by keeping the Law before Jesus?", "Did animal sacrifices save people?", "What about Old Testament saints?", "Is Abraham in heaven?"],
+    inBrief: "Old Testament believers were saved the same way we are: by grace through faith in God's promise, looking forward to the Savior that we look back to.",
+    tip: "this question usually comes from a sincere place. It's a good chance to show the Bible is one story.",
+    otherViews: [
+      { name: "Judaism", text: "Israel is God's covenant people; faithfulness to the Torah and God's mercy, not belief in Jesus, are central." },
+      { name: "Dispensational views (some)", text: "God related to people differently in different eras, though most still say salvation was always by grace through faith." },
+      { name: "Historic Christianity", text: "There has always been one way of salvation: grace through faith, with the object of faith being God's promise fulfilled in Christ." },
+    ],
+    sources: [],
+    oneLiner: "The same way we are: by faith. They looked forward to the cross; we look back at it.",
+    askBack: "Did you know the Bible says Abraham was saved by believing God, not by keeping the Law?",
+    short: `The same way we are: by faith. Genesis says Abraham “believed in the LORD; and He reckoned it to him as righteousness.” Paul uses that to show we're saved the same way.
+
+They trusted God's promise of a coming Savior. We trust the Savior who came. Jesus even said Abraham “rejoiced to see My day”. Animal sacrifices didn't take away sin. They pointed to Jesus, whose death covered sins committed before the cross too.`,
+    deep: `**Abraham believed:** “Then he believed in the LORD; and He reckoned it to him as righteousness” ([[Genesis 15:6]]). Paul quotes this to prove justification by faith: “Abraham believed God, and it was credited to him as righteousness” ([[Romans 4:3]]). This was before circumcision and centuries before the Law of Moses.
+
+**The gospel before the gospel:** Scripture “preached the gospel beforehand to Abraham” ([[Galatians 3:8]]). The promise that all nations would be blessed through his offspring pointed to Christ.
+
+**Looking forward:** Hebrews 11 lists Old Testament believers who “died in faith, without receiving the promises, but having seen them and having welcomed them from a distance” ([[Hebrews 11:13]]). Jesus said, “Your father Abraham rejoiced to see My day” ([[John 8:56]]).
+
+**Sacrifices pointed ahead:** “it is impossible for the blood of bulls and goats to take away sins” ([[Hebrews 10:4]]). The sacrifices were real acts of faith and obedience, but they were pictures of the one sacrifice to come.
+
+**The cross reaches backward:** God “passed over the sins previously committed” until Christ's death showed He is both “just and the justifier of the one who has faith in Jesus” ([[Romans 3:25-26]]). Christ's death redeems “the transgressions that were committed under the first covenant” ([[Hebrews 9:15]]).
+
+**Summary:** One way of salvation in both testaments: grace, received through faith, paid for by Christ. What changed is how much was revealed, not how people are saved.
+
+**Further reading:** See {{What about people who never heard?|objections/never-heard}}.`,
+    talk: `**How to say it:** “The same way we are. By faith. They looked forward to the Savior; we look back to Him.”
+
+**Questions to ask:**
+- “Have you ever read Genesis 15:6? Abraham believed God, and God counted it as righteousness.”
+- “If the Law could save, why would Abraham be saved before the Law was even given?”
+
+**If they say the sacrifices saved them:** “Hebrews says animal blood can't take away sin ([[Hebrews 10:4]]). The sacrifices were pictures of Jesus.”
+
+**If they ask about people who never heard:** That is a related but different question. See {{What about people who never heard?|objections/never-heard}}.
+
+**Bridge to the gospel:** “Abraham trusted God's promise. That same promise is offered to you today. Can I show you what it is?” ({{Way of the Master|paths/way-of-the-master/2}})`,
+    verses: ["Genesis 15:6", "Romans 4:3", "Galatians 3:8", "Hebrews 11:13", "John 8:56", "Hebrews 10:4", "Romans 3:25-26", "Hebrews 9:15"],
+    related: ["objections/never-heard", "objections/faith-and-works", "objections/pick-and-choose"],
+  },
+  {
     id: "think-later",
     category: "The Gospel & Salvation",
     title: "I'll think about it later",
@@ -719,6 +838,61 @@ A believer can stumble, even often, but hates the sin, fights it, and confesses 
     related: ["convictions/eternal-security", "convictions/homosexuality"],
   },
 
+  {
+    id: "faith-and-works",
+    category: "The Gospel & Salvation",
+    title: "James says we're justified by works, not faith alone",
+    topic: "Faith and Works",
+    lead: "Paul teaches that a person is justified by faith apart from works, while James says a person is justified by works and not by faith alone. Jesus also warned that not everyone who says “Lord, Lord” will enter the kingdom. The question is how faith and obedience fit together in salvation.",
+    alsoAsked: ["Isn't faith alone too easy?", "What about “Lord, Lord” in Matthew 7?", "Don't Paul and James contradict each other?", "Do I have to earn salvation?", "If works don't save, why obey?"],
+    inBrief: "We are saved by faith alone, but saving faith is never alone: real faith always produces obedience, and a “faith” with no change is dead.",
+    tip: "find out what they're worried about. Some fear faith alone is cheap; others fear they have to earn it.",
+    otherViews: [
+      { name: "Roman Catholicism", text: "Justification is a process that begins at baptism and grows through faith, sacraments, and good works done in grace." },
+      { name: "Eastern Orthodoxy", text: "Salvation is a lifelong process of union with God (theosis) through faith, the sacraments, and cooperation with grace." },
+      { name: "Islam and most religions", text: "Good deeds and obedience are weighed, and acceptance depends on the result." },
+      { name: "Evangelical Protestantism", text: "Justification is by grace through faith alone in Christ; good works are the fruit and evidence of salvation, not its cause." },
+    ],
+    sources: ["Ray Comfort", "Greg Koukl"],
+    oneLiner: "Faith alone saves, but the faith that saves is never alone.",
+    askBack: "Is James talking about how to get saved, or how to tell real faith from fake faith?",
+    short: `Paul says we're saved by faith, not works. James says faith without works is dead. They aren't fighting. Paul is talking about how we are made right with God. James is talking about how you can tell faith is real.
+
+Jesus' “Lord, Lord” warning is the same point. Those people talked about Jesus and even did religious works, but He said, “I never knew you”. It's not about saying the words or doing the deeds. It's about really knowing Him.`,
+    deep: `**The two texts:** Paul writes, “we maintain that a man is justified by faith apart from works of the Law” ([[Romans 3:28]]). James writes, “You see that a man is justified by works and not by faith alone” ([[James 2:24]]).
+
+**Paul's question:** How is a guilty sinner declared righteous before God? Answer: not by works, “so that no one may boast” ([[Ephesians 2:8-9]]). God credits righteousness “to the one who does not work, but believes in Him who justifies the ungodly” ([[Romans 4:4-5]]). See also [[Titus 3:5]] and [[Galatians 2:16]].
+
+**James' question:** What kind of faith saves? He answers a person who says he has faith but shows no change. Even demons believe God exists, “and shudder” ([[James 2:19]]). Faith that is only agreement, with no trust and no fruit, “is dead, being by itself” ([[James 2:17]]). “Justified” here means shown to be righteous, the way Abraham's faith was shown real when he obeyed.
+
+**Same example, different point:** Both writers use Abraham. Paul points to Genesis 15, where Abraham believed and was counted righteous ([[Romans 4:3]]). James points to Genesis 22, years later, where that faith was proven by obedience.
+
+**Created for good works:** Right after saying we are saved by grace through faith, Paul adds that we are “created in Christ Jesus for good works” ([[Ephesians 2:10]]). Works are the result of salvation, not the cause.
+
+**“Lord, Lord”:** In [[Matthew 7:21-23]], the people who are turned away point to their religious works: prophesying, casting out demons, miracles. Jesus' answer is “I never knew you”. The problem is not too little activity but no real relationship, shown by a life of lawlessness.
+
+**Summary:** Faith alone saves, but saving faith is never alone. A tree is not made good by its fruit, but a good tree will bear fruit.
+
+**Further reading:** See {{Can I be saved and keep living in sin?|objections/living-in-sin}} and {{Paul changed Jesus' message|objections/paul-vs-jesus}}.`,
+    talk: `**Agree first:** “You're right that James says that. And Jesus warned that not everyone who says ‘Lord, Lord’ will enter. So it matters what kind of faith we have.”
+
+**Questions to ask:**
+- “What do you think Paul means by ‘faith’? And James?”
+- “Can a person earn forgiveness for a crime by doing good things afterward?”
+- “If works got us in, how many would be enough?”
+
+**If they say faith alone is too easy:** “Real faith isn't easy. It's trusting Jesus with everything, and it changes how you live.”
+
+**If they say we have to earn it:** “Then no one could ever know they're saved. Paul says it's a gift, so that no one can boast” ([[Ephesians 2:8-9]]).
+
+**On “Lord, Lord”:** “Those people had plenty of works. Jesus said, ‘I never knew you.’ The question is whether you know Him.”
+
+**How to say it:** “We're saved by faith alone, but the faith that saves is never alone.”
+
+**Bridge to the gospel:** “If works could save us, Jesus didn't need to die. Can I show you why He did?” ({{Way of the Master|paths/way-of-the-master/2}})`,
+    verses: ["Romans 3:28", "James 2:24", "Ephesians 2:8-9", "Ephesians 2:10", "Romans 4:4-5", "James 2:17", "James 2:19", "Matthew 7:21-23"],
+    related: ["objections/living-in-sin", "objections/good-person", "objections/paul-vs-jesus", "objections/sheep-goats"],
+  },
   {
     id: "spiritual-not-religious",
     category: "The Gospel & Salvation",
@@ -2060,6 +2234,62 @@ His enemies understood. At His trial, the high priest called His claim blasphemy
   },
 
   // --- SCIENCE ---
+  {
+    id: "trinity",
+    category: "Jesus",
+    title: "The Trinity isn't in the Bible",
+    topic: "The Trinity",
+    lead: "Christianity teaches that there is one God who eternally exists as three Persons: the Father, the Son, and the Holy Spirit. The word “Trinity” is not in the Bible, so some argue the idea was added later.",
+    alsoAsked: ["The word “Trinity” isn't in the Bible", "How can three be one?", "Isn't that three gods?", "Is the Holy Spirit a person or a force?", "Is Jesus God or the Son of God?"],
+    inBrief: "The word isn't in the Bible, but the teaching is: there is only one God, and the Father, the Son, and the Spirit are each called God and are distinct Persons.",
+    tip: "the word is a summary, like “Bible” or “incarnation.” Focus on what the verses say, not the label.",
+    otherViews: [
+      { name: "Jehovah's Witnesses", text: "Only the Father is Jehovah; Jesus is a created being (Michael the archangel), and the Holy Spirit is God's active force." },
+      { name: "Oneness Pentecostals", text: "God is one Person who reveals Himself in three modes: as Father, as Son, and as Spirit." },
+      { name: "Mormonism (LDS)", text: "The Father, Son, and Holy Ghost are three separate gods, united in purpose." },
+      { name: "Islam", text: "God is strictly one; calling Jesus God's Son is a serious error." },
+      { name: "Historic Christianity", text: "One God in three co-equal, co-eternal Persons: Father, Son, and Holy Spirit." },
+    ],
+    sources: [],
+    oneLiner: "The word isn't there, but the teaching is. One God, three Persons.",
+    askBack: "If the Bible teaches there's one God, and calls the Father, Jesus, and the Spirit God, what would you call that?",
+    short: `The word “Trinity” isn't in the Bible, but neither is the word “Bible.” It's a one-word summary of what the Bible teaches.
+
+The Bible says there is only one God. It also calls the Father God, calls Jesus God, and calls the Holy Spirit God. And they talk to each other, so they aren't the same Person. One God, three Persons. That's all the word means.`,
+    deep: `**One God:** “Hear, O Israel! The LORD is our God, the LORD is one!” ([[Deuteronomy 6:4]]). “there is no God besides Me” ([[Isaiah 44:6]]). Christianity has never taught three gods.
+
+**The Father is God:** This is assumed throughout Scripture and is not disputed by any group.
+
+**The Son is God:** “the Word was with God, and the Word was God,” and “the Word became flesh” ([[John 1:1]], [[John 1:14]]). “in Him all the fullness of Deity dwells in bodily form” ([[Colossians 2:9]]). Isaiah calls the promised Child “Mighty God” ([[Isaiah 9:6]]).
+
+**The Spirit is God:** Peter tells Ananias he lied “to the Holy Spirit”, then says, “You have not lied to men but to God” ([[Acts 5:3-4]]). The Spirit is also a Person, not a force: Jesus calls Him “another Helper” who “abides with you” ([[John 14:16-17]]).
+
+**Three distinct Persons:** At Jesus' baptism, the Son is in the water, the Spirit descends, and the Father speaks from heaven ([[Matthew 3:16-17]]). Jesus prays to the Father about the glory they shared “before the world was” ([[John 17:5]]). They are not one Person wearing three masks.
+
+**One name:** Jesus commands baptism “in the name of the Father and the Son and the Holy Spirit” ([[Matthew 28:19]]), one name, not names. Paul's blessing joins all three ([[2 Corinthians 13:14]]).
+
+**What it is not:** Not three gods (tritheism, the LDS view). Not one Person in three modes (modalism, the Oneness view). Not a Father who created a lesser Son (Arianism, the Jehovah's Witness view).
+
+**The word:** “Trinity” was first used by Tertullian around AD 200 to summarize what Scripture already taught. The Council of Nicaea (AD 325) did not invent the doctrine; it defended it against Arius.
+
+**Further reading:** See {{Jesus never claimed to be God|objections/jesus-not-god}}.`,
+    talk: `**Agree first:** “You're right, the word isn't in the Bible. Neither is the word ‘Bible.’ It's a summary word.”
+
+**Questions to ask:**
+- “Does the Bible teach there's only one God?”
+- “Who does John 1:1 say the Word was?”
+- “Who did Ananias lie to in Acts 5?”
+
+**If they say it's three gods:** “No. One God. Three Persons. A ‘what’ and three ‘who's.’”
+
+**If they say it doesn't make sense:** “We'd expect God to be beyond us in some ways. The question isn't whether we can picture it, but whether the Bible teaches it.”
+
+**Don't over-explain:** Analogies (water, ice, steam; an egg) usually teach a heresy by accident. Stick to the verses.
+
+**Bridge to the gospel:** “The Father sent the Son, the Son died for us, and the Spirit makes us new. All three are at work to save you.” ({{Way of the Master|paths/way-of-the-master/2}})`,
+    verses: ["Deuteronomy 6:4", "Isaiah 44:6", "John 1:1", "Colossians 2:9", "Acts 5:3-4", "John 14:16-17", "Matthew 3:16-17", "Matthew 28:19", "2 Corinthians 13:14"],
+    related: ["objections/jesus-not-god", "people/jw", "people/oneness", "people/mormon"],
+  },
   {
     id: "science-disproves-god",
     category: "Science",
@@ -4415,218 +4645,6 @@ But Jesus started the church Himself, and the Bible tells believers not to stop 
   },
 
   {
-    id: "sheep-goats",
-    category: "The Gospel & Salvation",
-    title: "Jesus said we're judged by how we treat the poor",
-    topic: "The Sheep and the Goats",
-    lead: "In Matthew 25:31-46, Jesus describes the final judgment, separating people like sheep and goats according to how they treated “the least of these” in need. Some read it as teaching that people are saved by good deeds.",
-    alsoAsked: ["Matthew 25 says feeding the hungry gets you into heaven", "James says we're justified by works, not faith alone", "Cornelius was accepted for doing what is right"],
-    inBrief: "Good works are the evidence of saving faith, not its cause; the sheep are already blessed, and their kingdom was prepared from the foundation of the world.",
-    tip: "agree that Jesus cares deeply about how we treat the poor, then look closely at the passage.",
-    otherViews: [
-      { name: "Salvation by works", text: "God accepts those whose good deeds show they are good people, whatever they believe." },
-      { name: "Catholicism", text: "Faith working through love, including works of mercy, cooperates with grace in salvation." },
-      { name: "Protestantism", text: "Salvation is by grace through faith alone, and true faith always shows itself in works like these." },
-    ],
-    sources: [],
-    oneLiner: "Jesus cares how we treat the poor. But good works are the fruit of being saved, not the price.",
-    askBack: "If you stood before Jesus, how would you do on that list every day of your life?",
-    short: `Jesus really does care how we treat people in need. But look at the passage. The sheep are already “blessed of My Father,” and their kingdom was prepared “from the foundation of the world.” They're surprised by their own good deeds. They weren't keeping score.
-
-Their works show who they already were. Elsewhere Jesus says whoever hears His word and believes has eternal life. Good works are the fruit of salvation, not the root.`,
-    deep: `**The passage:** At the judgment the King separates the sheep from the goats. The sheep fed the hungry, welcomed strangers, clothed the naked and visited the sick and imprisoned; the goats did not ([[Matthew 25:34-40]], [[Matthew 25:46]]).
-
-**What to notice:**
-- **The sheep are already blessed.** “Come, you who are blessed of My Father, inherit the kingdom prepared for you from the foundation of the world” (Matthew 25:34). An inheritance is received, not earned, and this one was prepared before anyone did anything.
-- **They aren't keeping score.** The sheep are surprised: “Lord, when did we see You hungry...?” (Matthew 25:37). It's the people trusting their deeds who list them ([[Matthew 7:22-23]]).
-- **“These brothers of Mine”:** Jesus calls them “these brothers of Mine, even the least of them” (Matthew 25:40). Many interpreters take this to mean His followers, so the care is tied to Jesus Himself; others read it as anyone in need. Either way, the deeds reveal a heart that belongs to Him.
-
-**How Jesus says people are saved:** “He who hears My word, and believes Him who sent Me, has eternal life, and does not come into judgment” ([[John 5:24]]). The tax collector who prayed for mercy went home justified, not the religious man who listed his deeds ([[Luke 18:13-14]]).
-
-**Works as evidence:** Judgment according to works fits salvation by grace, because works show whether faith is real. We are saved by grace through faith, not by works ([[Ephesians 2:8-9]]), but for good works ([[Ephesians 2:10]]).
-
-**James 2:24:** James says a person “is justified by works and not by faith alone” ([[James 2:24]]). He is answering people who claim faith with no change ([[James 2:17]]). His example, Abraham, was declared righteous by faith years before offering Isaac, which showed his faith was real. Paul and James agree: real faith works.
-
-**Acts 10:35:** Peter said that “in every nation the man who fears Him and does what is right is welcome to Him” ([[Acts 10:35]]). Yet Cornelius, the devout man in view ([[Acts 10:2]]), still needed to hear “words... by which you will be saved” ([[Acts 11:14]]). God welcomed his seeking by sending him the gospel.
-
-**Further reading:** See {{I'm a good person|objections/good-person}} and {{The Bible is just a guide to being a decent person|objections/just-be-decent}}.`,
-    talk: `**Agree first:** “Jesus cares a lot about how we treat the poor. Christians should too.”
-
-**Questions to ask:**
-- “If you stood before Jesus, how would you do on that list every day of your life?”
-- “Why do you think the sheep were surprised?”
-
-**If they say “So good people go to heaven”:** Point to verse 34: the kingdom was prepared “from the foundation of the world.” Then go to the Law: “Have you always loved your neighbor as yourself?” ({{I'm a good person|objections/good-person}})
-
-**If they quote James 2:24:** “James is talking about faith you can see. Faith with no works is dead. Real faith always acts.”
-
-**If they mention Cornelius:** “God welcomed his seeking, and that's why He sent Peter to tell him how to be saved” ([[Acts 11:14]]).
-
-**How to say it:** “Good works are the fruit of being saved, not the price.”
-
-**Bridge to the gospel:** “None of us has kept that list perfectly. That's why we need Someone who did.” ({{Way of the Master|paths/way-of-the-master/2}})`,
-    verses: ["Matthew 25:34-40", "John 5:24", "Ephesians 2:8-9", "James 2:24", "Acts 11:14"],
-    related: ["objections/good-person", "objections/just-be-decent", "objections/judged-by"],
-  },
-  {
-    id: "faith-and-works",
-    category: "The Gospel & Salvation",
-    title: "James says we're justified by works, not faith alone",
-    topic: "Faith and Works",
-    lead: "Paul teaches that a person is justified by faith apart from works, while James says a person is justified by works and not by faith alone. Jesus also warned that not everyone who says “Lord, Lord” will enter the kingdom. The question is how faith and obedience fit together in salvation.",
-    alsoAsked: ["Isn't faith alone too easy?", "What about “Lord, Lord” in Matthew 7?", "Don't Paul and James contradict each other?", "Do I have to earn salvation?", "If works don't save, why obey?"],
-    inBrief: "We are saved by faith alone, but saving faith is never alone: real faith always produces obedience, and a “faith” with no change is dead.",
-    tip: "find out what they're worried about. Some fear faith alone is cheap; others fear they have to earn it.",
-    otherViews: [
-      { name: "Roman Catholicism", text: "Justification is a process that begins at baptism and grows through faith, sacraments, and good works done in grace." },
-      { name: "Eastern Orthodoxy", text: "Salvation is a lifelong process of union with God (theosis) through faith, the sacraments, and cooperation with grace." },
-      { name: "Islam and most religions", text: "Good deeds and obedience are weighed, and acceptance depends on the result." },
-      { name: "Evangelical Protestantism", text: "Justification is by grace through faith alone in Christ; good works are the fruit and evidence of salvation, not its cause." },
-    ],
-    sources: ["Ray Comfort", "Greg Koukl"],
-    oneLiner: "Faith alone saves, but the faith that saves is never alone.",
-    askBack: "Is James talking about how to get saved, or how to tell real faith from fake faith?",
-    short: `Paul says we're saved by faith, not works. James says faith without works is dead. They aren't fighting. Paul is talking about how we are made right with God. James is talking about how you can tell faith is real.
-
-Jesus' “Lord, Lord” warning is the same point. Those people talked about Jesus and even did religious works, but He said, “I never knew you”. It's not about saying the words or doing the deeds. It's about really knowing Him.`,
-    deep: `**The two texts:** Paul writes, “we maintain that a man is justified by faith apart from works of the Law” ([[Romans 3:28]]). James writes, “You see that a man is justified by works and not by faith alone” ([[James 2:24]]).
-
-**Paul's question:** How is a guilty sinner declared righteous before God? Answer: not by works, “so that no one may boast” ([[Ephesians 2:8-9]]). God credits righteousness “to the one who does not work, but believes in Him who justifies the ungodly” ([[Romans 4:4-5]]). See also [[Titus 3:5]] and [[Galatians 2:16]].
-
-**James' question:** What kind of faith saves? He answers a person who says he has faith but shows no change. Even demons believe God exists, “and shudder” ([[James 2:19]]). Faith that is only agreement, with no trust and no fruit, “is dead, being by itself” ([[James 2:17]]). “Justified” here means shown to be righteous, the way Abraham's faith was shown real when he obeyed.
-
-**Same example, different point:** Both writers use Abraham. Paul points to Genesis 15, where Abraham believed and was counted righteous ([[Romans 4:3]]). James points to Genesis 22, years later, where that faith was proven by obedience.
-
-**Created for good works:** Right after saying we are saved by grace through faith, Paul adds that we are “created in Christ Jesus for good works” ([[Ephesians 2:10]]). Works are the result of salvation, not the cause.
-
-**“Lord, Lord”:** In [[Matthew 7:21-23]], the people who are turned away point to their religious works: prophesying, casting out demons, miracles. Jesus' answer is “I never knew you”. The problem is not too little activity but no real relationship, shown by a life of lawlessness.
-
-**Summary:** Faith alone saves, but saving faith is never alone. A tree is not made good by its fruit, but a good tree will bear fruit.
-
-**Further reading:** See {{Can I be saved and keep living in sin?|objections/living-in-sin}} and {{Paul changed Jesus' message|objections/paul-vs-jesus}}.`,
-    talk: `**Agree first:** “You're right that James says that. And Jesus warned that not everyone who says ‘Lord, Lord’ will enter. So it matters what kind of faith we have.”
-
-**Questions to ask:**
-- “What do you think Paul means by ‘faith’? And James?”
-- “Can a person earn forgiveness for a crime by doing good things afterward?”
-- “If works got us in, how many would be enough?”
-
-**If they say faith alone is too easy:** “Real faith isn't easy. It's trusting Jesus with everything, and it changes how you live.”
-
-**If they say we have to earn it:** “Then no one could ever know they're saved. Paul says it's a gift, so that no one can boast” ([[Ephesians 2:8-9]]).
-
-**On “Lord, Lord”:** “Those people had plenty of works. Jesus said, ‘I never knew you.’ The question is whether you know Him.”
-
-**How to say it:** “We're saved by faith alone, but the faith that saves is never alone.”
-
-**Bridge to the gospel:** “If works could save us, Jesus didn't need to die. Can I show you why He did?” ({{Way of the Master|paths/way-of-the-master/2}})`,
-    verses: ["Romans 3:28", "James 2:24", "Ephesians 2:8-9", "Ephesians 2:10", "Romans 4:4-5", "James 2:17", "James 2:19", "Matthew 7:21-23"],
-    related: ["objections/living-in-sin", "objections/good-person", "objections/paul-vs-jesus", "objections/sheep-goats"],
-  },
-  {
-    id: "ot-saints",
-    category: "The Gospel & Salvation",
-    title: "How were people saved before Jesus?",
-    topic: "Salvation in the Old Testament",
-    lead: "If salvation comes through faith in Jesus, people ask how Abraham, Moses, David and other Old Testament believers were saved, since they lived before the cross. The New Testament answers by pointing to Abraham's faith.",
-    alsoAsked: ["Was Abraham saved?", "Were people saved by keeping the Law before Jesus?", "Did animal sacrifices save people?", "What about Old Testament saints?", "Is Abraham in heaven?"],
-    inBrief: "Old Testament believers were saved the same way we are: by grace through faith in God's promise, looking forward to the Savior that we look back to.",
-    tip: "this question usually comes from a sincere place. It's a good chance to show the Bible is one story.",
-    otherViews: [
-      { name: "Judaism", text: "Israel is God's covenant people; faithfulness to the Torah and God's mercy, not belief in Jesus, are central." },
-      { name: "Dispensational views (some)", text: "God related to people differently in different eras, though most still say salvation was always by grace through faith." },
-      { name: "Historic Christianity", text: "There has always been one way of salvation: grace through faith, with the object of faith being God's promise fulfilled in Christ." },
-    ],
-    sources: [],
-    oneLiner: "The same way we are: by faith. They looked forward to the cross; we look back at it.",
-    askBack: "Did you know the Bible says Abraham was saved by believing God, not by keeping the Law?",
-    short: `The same way we are: by faith. Genesis says Abraham “believed in the LORD; and He reckoned it to him as righteousness.” Paul uses that to show we're saved the same way.
-
-They trusted God's promise of a coming Savior. We trust the Savior who came. Jesus even said Abraham “rejoiced to see My day”. Animal sacrifices didn't take away sin. They pointed to Jesus, whose death covered sins committed before the cross too.`,
-    deep: `**Abraham believed:** “Then he believed in the LORD; and He reckoned it to him as righteousness” ([[Genesis 15:6]]). Paul quotes this to prove justification by faith: “Abraham believed God, and it was credited to him as righteousness” ([[Romans 4:3]]). This was before circumcision and centuries before the Law of Moses.
-
-**The gospel before the gospel:** Scripture “preached the gospel beforehand to Abraham” ([[Galatians 3:8]]). The promise that all nations would be blessed through his offspring pointed to Christ.
-
-**Looking forward:** Hebrews 11 lists Old Testament believers who “died in faith, without receiving the promises, but having seen them and having welcomed them from a distance” ([[Hebrews 11:13]]). Jesus said, “Your father Abraham rejoiced to see My day” ([[John 8:56]]).
-
-**Sacrifices pointed ahead:** “it is impossible for the blood of bulls and goats to take away sins” ([[Hebrews 10:4]]). The sacrifices were real acts of faith and obedience, but they were pictures of the one sacrifice to come.
-
-**The cross reaches backward:** God “passed over the sins previously committed” until Christ's death showed He is both “just and the justifier of the one who has faith in Jesus” ([[Romans 3:25-26]]). Christ's death redeems “the transgressions that were committed under the first covenant” ([[Hebrews 9:15]]).
-
-**Summary:** One way of salvation in both testaments: grace, received through faith, paid for by Christ. What changed is how much was revealed, not how people are saved.
-
-**Further reading:** See {{What about people who never heard?|objections/never-heard}}.`,
-    talk: `**How to say it:** “The same way we are. By faith. They looked forward to the Savior; we look back to Him.”
-
-**Questions to ask:**
-- “Have you ever read Genesis 15:6? Abraham believed God, and God counted it as righteousness.”
-- “If the Law could save, why would Abraham be saved before the Law was even given?”
-
-**If they say the sacrifices saved them:** “Hebrews says animal blood can't take away sin ([[Hebrews 10:4]]). The sacrifices were pictures of Jesus.”
-
-**If they ask about people who never heard:** That is a related but different question. See {{What about people who never heard?|objections/never-heard}}.
-
-**Bridge to the gospel:** “Abraham trusted God's promise. That same promise is offered to you today. Can I show you what it is?” ({{Way of the Master|paths/way-of-the-master/2}})`,
-    verses: ["Genesis 15:6", "Romans 4:3", "Galatians 3:8", "Hebrews 11:13", "John 8:56", "Hebrews 10:4", "Romans 3:25-26", "Hebrews 9:15"],
-    related: ["objections/never-heard", "objections/faith-and-works", "objections/pick-and-choose"],
-  },
-  {
-    id: "trinity",
-    category: "Jesus",
-    title: "The Trinity isn't in the Bible",
-    topic: "The Trinity",
-    lead: "Christianity teaches that there is one God who eternally exists as three Persons: the Father, the Son, and the Holy Spirit. The word “Trinity” is not in the Bible, so some argue the idea was added later.",
-    alsoAsked: ["The word “Trinity” isn't in the Bible", "How can three be one?", "Isn't that three gods?", "Is the Holy Spirit a person or a force?", "Is Jesus God or the Son of God?"],
-    inBrief: "The word isn't in the Bible, but the teaching is: there is only one God, and the Father, the Son, and the Spirit are each called God and are distinct Persons.",
-    tip: "the word is a summary, like “Bible” or “incarnation.” Focus on what the verses say, not the label.",
-    otherViews: [
-      { name: "Jehovah's Witnesses", text: "Only the Father is Jehovah; Jesus is a created being (Michael the archangel), and the Holy Spirit is God's active force." },
-      { name: "Oneness Pentecostals", text: "God is one Person who reveals Himself in three modes: as Father, as Son, and as Spirit." },
-      { name: "Mormonism (LDS)", text: "The Father, Son, and Holy Ghost are three separate gods, united in purpose." },
-      { name: "Islam", text: "God is strictly one; calling Jesus God's Son is a serious error." },
-      { name: "Historic Christianity", text: "One God in three co-equal, co-eternal Persons: Father, Son, and Holy Spirit." },
-    ],
-    sources: [],
-    oneLiner: "The word isn't there, but the teaching is. One God, three Persons.",
-    askBack: "If the Bible teaches there's one God, and calls the Father, Jesus, and the Spirit God, what would you call that?",
-    short: `The word “Trinity” isn't in the Bible, but neither is the word “Bible.” It's a one-word summary of what the Bible teaches.
-
-The Bible says there is only one God. It also calls the Father God, calls Jesus God, and calls the Holy Spirit God. And they talk to each other, so they aren't the same Person. One God, three Persons. That's all the word means.`,
-    deep: `**One God:** “Hear, O Israel! The LORD is our God, the LORD is one!” ([[Deuteronomy 6:4]]). “there is no God besides Me” ([[Isaiah 44:6]]). Christianity has never taught three gods.
-
-**The Father is God:** This is assumed throughout Scripture and is not disputed by any group.
-
-**The Son is God:** “the Word was with God, and the Word was God,” and “the Word became flesh” ([[John 1:1]], [[John 1:14]]). “in Him all the fullness of Deity dwells in bodily form” ([[Colossians 2:9]]). Isaiah calls the promised Child “Mighty God” ([[Isaiah 9:6]]).
-
-**The Spirit is God:** Peter tells Ananias he lied “to the Holy Spirit”, then says, “You have not lied to men but to God” ([[Acts 5:3-4]]). The Spirit is also a Person, not a force: Jesus calls Him “another Helper” who “abides with you” ([[John 14:16-17]]).
-
-**Three distinct Persons:** At Jesus' baptism, the Son is in the water, the Spirit descends, and the Father speaks from heaven ([[Matthew 3:16-17]]). Jesus prays to the Father about the glory they shared “before the world was” ([[John 17:5]]). They are not one Person wearing three masks.
-
-**One name:** Jesus commands baptism “in the name of the Father and the Son and the Holy Spirit” ([[Matthew 28:19]]), one name, not names. Paul's blessing joins all three ([[2 Corinthians 13:14]]).
-
-**What it is not:** Not three gods (tritheism, the LDS view). Not one Person in three modes (modalism, the Oneness view). Not a Father who created a lesser Son (Arianism, the Jehovah's Witness view).
-
-**The word:** “Trinity” was first used by Tertullian around AD 200 to summarize what Scripture already taught. The Council of Nicaea (AD 325) did not invent the doctrine; it defended it against Arius.
-
-**Further reading:** See {{Jesus never claimed to be God|objections/jesus-not-god}}.`,
-    talk: `**Agree first:** “You're right, the word isn't in the Bible. Neither is the word ‘Bible.’ It's a summary word.”
-
-**Questions to ask:**
-- “Does the Bible teach there's only one God?”
-- “Who does John 1:1 say the Word was?”
-- “Who did Ananias lie to in Acts 5?”
-
-**If they say it's three gods:** “No. One God. Three Persons. A ‘what’ and three ‘who's.’”
-
-**If they say it doesn't make sense:** “We'd expect God to be beyond us in some ways. The question isn't whether we can picture it, but whether the Bible teaches it.”
-
-**Don't over-explain:** Analogies (water, ice, steam; an egg) usually teach a heresy by accident. Stick to the verses.
-
-**Bridge to the gospel:** “The Father sent the Son, the Son died for us, and the Spirit makes us new. All three are at work to save you.” ({{Way of the Master|paths/way-of-the-master/2}})`,
-    verses: ["Deuteronomy 6:4", "Isaiah 44:6", "John 1:1", "Colossians 2:9", "Acts 5:3-4", "John 14:16-17", "Matthew 3:16-17", "Matthew 28:19", "2 Corinthians 13:14"],
-    related: ["objections/jesus-not-god", "people/jw", "people/oneness", "people/mormon"],
-  },
-  {
     id: "church-middleman",
     category: "Church & Christians",
     title: "The church is just a middleman between me and God",
@@ -4686,75 +4704,57 @@ Pastors aren't gatekeepers. They're shepherds. Their job is to teach and care fo
     related: ["objections/need-church", "objections/hurt-by-church", "objections/denominations", "people/jesus-not-religion", "people/catholic"],
   },
   {
-    id: "trust-christ",
+    id: "sheep-goats",
     category: "The Gospel & Salvation",
-    title: "What does it mean to trust Christ?",
-    topic: "Saving Faith",
-    lead: "The Bible says people are saved by believing in Jesus, but “believe” can sound like simply agreeing that facts are true. In Scripture, saving faith means knowing who Jesus is, agreeing that it is true, and personally relying on Him alone to save, a trust that shows itself in a changed life.",
-    alsoAsked: ["What does it mean to believe in Jesus?", "What is saving faith?", "I already believe in God. Isn't that enough?", "How do I put my faith in Jesus?", "What's the difference between believing and trusting?", "What does it mean to accept Jesus?"],
-    inBrief: "Trusting Christ means turning from sin and relying on Jesus alone, not your own goodness, to save you, the way you rely on a parachute by putting it on, not just by believing it works.",
-    tip: "many people think “I believe in Jesus” means “I believe He existed.” Gently find out which they mean.",
+    title: "Jesus said we're judged by how we treat the poor",
+    topic: "The Sheep and the Goats",
+    lead: "In Matthew 25:31-46, Jesus describes the final judgment, separating people like sheep and goats according to how they treated “the least of these” in need. Some read it as teaching that people are saved by good deeds.",
+    alsoAsked: ["Matthew 25 says feeding the hungry gets you into heaven", "James says we're justified by works, not faith alone", "Cornelius was accepted for doing what is right"],
+    inBrief: "Good works are the evidence of saving faith, not its cause; the sheep are already blessed, and their kingdom was prepared from the foundation of the world.",
+    tip: "agree that Jesus cares deeply about how we treat the poor, then look closely at the passage.",
     otherViews: [
-      { name: "Common view", text: "Believing means agreeing that God exists and Jesus was real; being a decent person does the rest." },
-      { name: "Roman Catholicism", text: "Faith is assent to what God has revealed through the church, joined with hope, love, and the sacraments for salvation." },
-      { name: "Easy-believism", text: "Saying a prayer or agreeing to the facts once is enough, whether or not life changes." },
-      { name: "Historic Protestantism", text: "Saving faith has three parts: knowledge, agreement, and personal trust in Christ alone; it is a gift that always produces new life." },
+      { name: "Salvation by works", text: "God accepts those whose good deeds show they are good people, whatever they believe." },
+      { name: "Catholicism", text: "Faith working through love, including works of mercy, cooperates with grace in salvation." },
+      { name: "Protestantism", text: "Salvation is by grace through faith alone, and true faith always shows itself in works like these." },
     ],
-    sources: ["Ray Comfort", "Living Waters"],
-    oneLiner: "Not just believing Jesus is real. Relying on Him alone to save you, like putting on a parachute.",
-    askBack: "Are you trusting in Jesus to save you, or partly in how good you've been?",
-    short: `Believing Jesus is real isn't enough. Even the demons believe that. Trusting Christ means relying on Him alone to save you.
+    sources: [],
+    oneLiner: "Jesus cares how we treat the poor. But good works are the fruit of being saved, not the price.",
+    askBack: "If you stood before Jesus, how would you do on that list every day of your life?",
+    short: `Jesus really does care how we treat people in need. But look at the passage. The sheep are already “blessed of My Father,” and their kingdom was prepared “from the foundation of the world.” They're surprised by their own good deeds. They weren't keeping score.
 
-Think of a parachute. You can believe it works and still not put it on. Trust is putting it on: you stop relying on your own goodness and rely completely on what Jesus did on the cross.
+Their works show who they already were. Elsewhere Jesus says whoever hears His word and believes has eternal life. Good works are the fruit of salvation, not the root.`,
+    deep: `**The passage:** At the judgment the King separates the sheep from the goats. The sheep fed the hungry, welcomed strangers, clothed the naked and visited the sick and imprisoned; the goats did not ([[Matthew 25:34-40]], [[Matthew 25:46]]).
 
-And real trust shows. You turn from sin, you follow Him, and your life starts to change.`,
-    deep: `**The words:** In the New Testament, “faith” (Greek *pistis*) and “believe” (*pisteuō*) come from the same root, which also carries the idea of trust and reliance. John's Gospel never uses the noun “faith”; it uses the verb “believe” close to 100 times, often “believe *into*” (*pisteuō eis*) Jesus, which stresses personal trust in Him, not just agreement with facts.
+**What to notice:**
+- **The sheep are already blessed.** “Come, you who are blessed of My Father, inherit the kingdom prepared for you from the foundation of the world” (Matthew 25:34). An inheritance is received, not earned, and this one was prepared before anyone did anything.
+- **They aren't keeping score.** The sheep are surprised: “Lord, when did we see You hungry...?” (Matthew 25:37). It's the people trusting their deeds who list them ([[Matthew 7:22-23]]).
+- **“These brothers of Mine”:** Jesus calls them “these brothers of Mine, even the least of them” (Matthew 25:40). Many interpreters take this to mean His followers, so the care is tied to Jesus Himself; others read it as anyone in need. Either way, the deeds reveal a heart that belongs to Him.
 
-**Old Testament roots:** The Hebrew word for believe (*'aman*) means to be firm or to lean on something solid; “amen” comes from the same root. “Then he believed in the LORD; and He reckoned it to him as righteousness” ([[Genesis 15:6]]). Another word, *batach*, means to rely on or feel secure in: “Trust in the LORD with all your heart” ([[Proverbs 3:5-6]]).
+**How Jesus says people are saved:** “He who hears My word, and believes Him who sent Me, has eternal life, and does not come into judgment” ([[John 5:24]]). The tax collector who prayed for mercy went home justified, not the religious man who listed his deeds ([[Luke 18:13-14]]).
 
-**Three parts of saving faith:** Christians have long described faith as having three parts:
-- **Knowledge:** knowing who Jesus is and what He did. “faith comes from hearing, and hearing by the word of Christ” ([[Romans 10:17]]).
-- **Agreement:** believing it is true. Even demons get this far: they “believe, and shudder” ([[James 2:19]]).
-- **Trust:** personally relying on Christ alone. Paul wrote, “I know whom I have believed”, and said he had “entrusted” himself to Him ([[2 Timothy 1:12]]).
+**Works as evidence:** Judgment according to works fits salvation by grace, because works show whether faith is real. We are saved by grace through faith, not by works ([[Ephesians 2:8-9]]), but for good works ([[Ephesians 2:10]]).
 
-**What faith is:** “Now faith is the assurance of things hoped for, the conviction of things not seen” ([[Hebrews 11:1]]). It is not blind; it rests on a trustworthy Person and real evidence.
+**James 2:24:** James says a person “is justified by works and not by faith alone” ([[James 2:24]]). He is answering people who claim faith with no change ([[James 2:17]]). His example, Abraham, was declared righteous by faith years before offering Isaac, which showed his faith was real. Paul and James agree: real faith works.
 
-**Faith is not a work:** God credits righteousness “to the one who does not work, but believes in Him who justifies the ungodly” ([[Romans 4:4-5]]). Faith is the empty hand that receives a gift ([[Ephesians 2:8-9]]).
+**Acts 10:35:** Peter said that “in every nation the man who fears Him and does what is right is welcome to Him” ([[Acts 10:35]]). Yet Cornelius, the devout man in view ([[Acts 10:2]]), still needed to hear “words... by which you will be saved” ([[Acts 11:14]]). God welcomed his seeking by sending him the gospel.
 
-**How the Bible describes it in action:**
-- **Repent and believe:** turning from sin and turning to Christ go together ([[Mark 1:15]], [[Acts 20:21]]).
-- **Receive Him:** “as many as received Him, to them He gave the right to become children of God” ([[John 1:12]]).
-- **Come to Him:** “he who comes to Me will not hunger” ([[John 6:35]], [[Matthew 11:28]]).
-- **Call on Him:** “Whoever will call on the name of the Lord will be saved” ([[Romans 10:13]]).
-- **Confess Him:** “confess with your mouth Jesus as Lord, and believe in your heart that God raised Him from the dead” ([[Romans 10:9]]).
-
-**What trust looks like afterward:**
-- **Following:** deny yourself, “take up his cross daily and follow Me” ([[Luke 9:23]]).
-- **Obeying:** “If you love Me, you will keep My commandments” ([[John 14:15]]). Belief and obedience are tied together in [[John 3:36]].
-- **Abiding:** staying connected to Him, “for apart from Me you can do nothing” ([[John 15:5]]).
-- **Living by faith daily:** “the life which I now live in the flesh I live by faith in the Son of God” ([[Galatians 2:20]]).
-- **A new life:** “if anyone is in Christ, he is a new creature” ([[2 Corinthians 5:17]]).
-
-**Further reading:** Ray Comfort and Living Waters use the parachute illustration for trusting Christ. See {{James says we're justified by works|objections/faith-and-works}} and {{How can I know I'm going to heaven?|objections/assurance}}.`,
-    talk: `**Find out what they mean:** “When you say you believe in Jesus, do you mean you believe He existed, or that you're trusting Him to save you?”
+**Further reading:** See {{I'm a good person|objections/good-person}} and {{The Bible is just a guide to being a decent person|objections/just-be-decent}}.`,
+    talk: `**Agree first:** “Jesus cares a lot about how we treat the poor. Christians should too.”
 
 **Questions to ask:**
-- “If you died tonight, what would you be trusting in?”
-- “Is it Jesus alone, or Jesus plus being a good person?”
-- “Have you turned from your sin, or just added Jesus to your life?”
+- “If you stood before Jesus, how would you do on that list every day of your life?”
+- “Why do you think the sheep were surprised?”
 
-**Use the parachute:** “If you were about to jump out of a plane, would believing in the parachute save you, or putting it on? Trusting Jesus is putting Him on.”
+**If they say “So good people go to heaven”:** Point to verse 34: the kingdom was prepared “from the foundation of the world.” Then go to the Law: “Have you always loved your neighbor as yourself?” ({{I'm a good person|objections/good-person}})
 
-**Use a chair:** “You can believe a chair will hold you. Trust is when you sit down and take your weight off your own feet.”
+**If they quote James 2:24:** “James is talking about faith you can see. Faith with no works is dead. Real faith always acts.”
 
-**If they say “I already believe in God”:** “That's good. But James says the demons believe too, and they tremble ([[James 2:19]]). The question is whether you're trusting Jesus to save you.”
+**If they mention Cornelius:** “God welcomed his seeking, and that's why He sent Peter to tell him how to be saved” ([[Acts 11:14]]).
 
-**If they ask how to do it:** “Tell God you've sinned against Him. Turn from your sins, and put your trust in Jesus alone. Then read your Bible daily and obey what you read.”
+**How to say it:** “Good works are the fruit of being saved, not the price.”
 
-**How to say it:** “Faith isn't just believing facts about Jesus. It's leaning your whole weight on Him.”
-
-**Bridge to the gospel:** If they're not sure why they'd need to trust Him, go to the Law first. “Can I ask you a few questions to see if you'd be innocent or guilty before God?” ({{Way of the Master|paths/way-of-the-master/2}})`,
-    verses: ["Genesis 15:6", "Proverbs 3:5-6", "James 2:19", "2 Timothy 1:12", "Hebrews 11:1", "Romans 4:4-5", "Mark 1:15", "John 1:12", "John 6:35", "Romans 10:9", "Luke 9:23", "John 15:5", "Galatians 2:20"],
-    related: ["objections/faith-and-works", "objections/assurance", "objections/believe-in-god", "objections/living-in-sin", "paths/way-of-the-master"],
+**Bridge to the gospel:** “None of us has kept that list perfectly. That's why we need Someone who did.” ({{Way of the Master|paths/way-of-the-master/2}})`,
+    verses: ["Matthew 25:34-40", "John 5:24", "Ephesians 2:8-9", "James 2:24", "Acts 11:14"],
+    related: ["objections/good-person", "objections/just-be-decent", "objections/judged-by"],
   },
 ];

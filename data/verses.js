@@ -39,7 +39,7 @@ DATA.verses = [
     tag: "All have sinned",
     text: "for all have sinned and fall short of the glory of God,",
     topics: ["Sin"],
-    note: "Everyone is included — no exceptions. Good for “I'm a good person.”",
+    note: "Everyone is included, no exceptions. Good for “I'm a good person.”",
     verified: true,
   },
   {
@@ -177,7 +177,7 @@ DATA.verses = [
     tag: "Law shows us our sin",
     text: "because by the works of the Law no flesh will be justified in His sight; for through the Law comes the knowledge of sin.",
     topics: ["The Law"],
-    note: "Why we use the Law: it doesn't save — it shows people they need saving.",
+    note: "Why we use the Law: it doesn't save; it shows people they need saving.",
     verified: true,
   },
   {
@@ -185,7 +185,7 @@ DATA.verses = [
     tag: "Law leads us to Christ",
     text: "Therefore the Law has become our tutor to lead us to Christ, so that we may be justified by faith.",
     topics: ["The Law"],
-    note: "The Law is the tutor that leads to Christ — the core idea behind Way of the Master.",
+    note: "The Law is the tutor that leads to Christ. This is the core idea behind Way of the Master.",
     verified: true,
   },
   {
@@ -225,7 +225,7 @@ DATA.verses = [
     tag: "Kidnapping punished by death",
     text: "He who kidnaps a man, whether he sells him or he is found in his possession, shall surely be put to death.",
     topics: ["The Law"],
-    note: "Man-stealing was a capital crime — the basis of the slave trade was forbidden.",
+    note: "Man-stealing was a capital crime. The kidnapping that drove the slave trade was forbidden.",
     verified: true,
   },
   {
@@ -1163,7 +1163,7 @@ DATA.verses = [
     tag: "Repent, judgment day is fixed",
     text: "Therefore having overlooked the times of ignorance, God is now declaring to men that all people everywhere should repent, because He has fixed a day in which He will judge the world in righteousness through a Man whom He has appointed, having furnished proof to all men by raising Him from the dead.",
     topics: ["Judgment","Repentance & Faith","The Resurrection"],
-    note: "Repent, judgment day, and the resurrection as proof — all together.",
+    note: "Repent, judgment day, and the resurrection as proof, all together.",
     verified: true,
   },
   {
@@ -1277,7 +1277,7 @@ DATA.verses = [
     tag: "Christ died for sinners",
     text: "But God demonstrates His own love toward us, in that while we were yet sinners, Christ died for us.",
     topics: ["The Cross","Grace"],
-    note: "God's love shown at the cross — while we were still sinners.",
+    note: "God's love shown at the cross, while we were still sinners.",
     verified: true,
   },
   {
@@ -1293,7 +1293,7 @@ DATA.verses = [
     tag: "Died, buried, raised",
     text: "For I delivered to you as of first importance what I also received, that Christ died for our sins according to the Scriptures, and that He was buried, and that He was raised on the third day according to the Scriptures,",
     topics: ["The Cross","The Resurrection"],
-    note: "The gospel in a sentence. Also one of the earliest Christian creeds — useful in resurrection evidence.",
+    note: "The gospel in a sentence. Also one of the earliest Christian creeds, useful in resurrection evidence.",
     verified: true,
   },
   {
@@ -1301,7 +1301,7 @@ DATA.verses = [
     tag: "God so loved the world",
     text: "For God so loved the world, that He gave His only begotten Son, that whoever believes in Him shall not perish, but have eternal life.",
     topics: ["The Cross","Grace"],
-    note: "Best said after the Law — then “perish” has weight.",
+    note: "Best said after the Law. Then “perish” has weight.",
     verified: true,
   },
   {
@@ -1609,7 +1609,7 @@ DATA.verses = [
     tag: "Whoever calls will be saved",
     text: "for “Whoever will call on the name of the Lord will be saved.”",
     topics: ["Repentance & Faith"],
-    note: "“Whoever” — no one is too far gone.",
+    note: "“Whoever”: no one is too far gone.",
     verified: true,
   },
   {
@@ -1659,7 +1659,7 @@ DATA.verses = [
     tag: "Passed from death to life",
     text: "Truly, truly, I say to you, he who hears My word, and believes Him who sent Me, has eternal life, and does not come into judgment, but has passed out of death into life.",
     topics: ["Assurance"],
-    note: "“Has” eternal life — present tense.",
+    note: "“Has” eternal life: present tense.",
     verified: true,
   },
   {
@@ -1675,7 +1675,7 @@ DATA.verses = [
     tag: "Confess and be forgiven",
     text: "If we confess our sins, He is faithful and righteous to forgive us our sins and to cleanse us from all unrighteousness.",
     topics: ["Assurance","Repentance & Faith"],
-    note: "Forgiveness for anyone who confesses — including someone who has had an abortion.",
+    note: "Forgiveness for anyone who confesses, including someone who has had an abortion.",
     verified: true,
   },
   {
@@ -1871,7 +1871,7 @@ DATA.verses = [
     tag: "Before Abraham, I AM",
     text: "Jesus said to them, “Truly, truly, I say to you, before Abraham was born, I am.”",
     topics: ["Deity of Christ"],
-    note: "Jesus claims God's name (Exodus 3:14). The crowd picked up stones — they knew what He meant.",
+    note: "Jesus claims God's name (Exodus 3:14). The crowd picked up stones; they knew what He meant.",
     verified: true,
   },
   {
@@ -1895,7 +1895,7 @@ DATA.verses = [
     tag: "My Lord and my God",
     text: "Thomas answered and said to Him, “My Lord and my God!”",
     topics: ["Deity of Christ","The Resurrection"],
-    note: "Jesus accepts being called God — and doesn't correct Thomas.",
+    note: "Jesus accepts being called God and doesn't correct Thomas.",
     verified: true,
   },
   {
@@ -1903,7 +1903,7 @@ DATA.verses = [
     tag: "Only God forgives sins",
     text: "And Jesus seeing their faith said to the paralytic, “Son, your sins are forgiven.” But some of the scribes were sitting there and reasoning in their hearts, “Why does this man speak that way? He is blaspheming; who can forgive sins but God alone?”",
     topics: ["Deity of Christ"],
-    note: "Jesus forgives sins against God — something only God can do. His enemies understood the claim.",
+    note: "Jesus forgives sins against God, something only God can do. His enemies understood the claim.",
     verified: true,
   },
   {
@@ -2043,7 +2043,7 @@ DATA.verses = [
     tag: "All Scripture God-breathed",
     text: "All Scripture is inspired by God and profitable for teaching, for reproof, for correction, for training in righteousness;",
     topics: ["The Bible"],
-    note: "Scripture is God-breathed — human writers, divine Author.",
+    note: "Scripture is God-breathed: human writers, divine Author.",
     verified: true,
   },
   {
@@ -2075,7 +2075,7 @@ DATA.verses = [
     tag: "Some Scripture hard to understand",
     text: "as also in all his letters, speaking in them of these things, in which are some things hard to understand, which the untaught and unstable distort, as they do also the rest of the Scriptures, to their own destruction.",
     topics: ["The Bible","How We Speak"],
-    note: "Scripture can be twisted — so read it carefully and in context. For “You just interpret it your way.”",
+    note: "Scripture can be twisted, so read it carefully and in context. For “You just interpret it your way.”",
     verified: true,
   },
   {
@@ -2255,7 +2255,7 @@ DATA.verses = [
     tag: "If not raised, faith worthless",
     text: "and if Christ has not been raised, your faith is worthless; you are still in your sins.",
     topics: ["The Resurrection"],
-    note: "Christianity stands or falls on the resurrection — Paul invites testing.",
+    note: "Christianity stands or falls on the resurrection, and Paul invites testing.",
     verified: true,
   },
   {
@@ -2297,7 +2297,7 @@ DATA.verses = [
     tag: "Rescue those led to death",
     text: "Deliver those who are being taken away to death, And those who are staggering to slaughter, Oh hold them back.",
     topics: ["Life & the Unborn"],
-    note: "A command to rescue — a key verse for abolitionists.",
+    note: "A command to rescue, and a key verse for abolitionists.",
     verified: true,
   },
   {
@@ -2379,7 +2379,7 @@ DATA.verses = [
     tag: "Always ready to answer",
     text: "but sanctify Christ as Lord in your hearts, always being ready to make a defense to everyone who asks you to give an account for the hope that is in you, yet with gentleness and reverence;",
     topics: ["How We Speak"],
-    note: "Be ready — and be gentle.",
+    note: "Be ready, and be gentle.",
     verified: true,
   },
   {
@@ -2395,7 +2395,7 @@ DATA.verses = [
     tag: "Not quarrelsome, but kind",
     text: "The Lord's bond-servant must not be quarrelsome, but be kind to all, able to teach, patient when wronged, with gentleness correcting those who are in opposition, if perhaps God may grant them repentance leading to the knowledge of the truth,",
     topics: ["How We Speak"],
-    note: "Not quarrelsome. God grants repentance — not our arguments.",
+    note: "Not quarrelsome. God grants repentance, not our arguments.",
     verified: true,
   },
   {
@@ -3706,7 +3706,7 @@ DATA.verses = [
   },
   {
     ref: "Acts 11:14",
-    tag: "Words by which you will be saved",
+    tag: "Words that will save you",
     text: "and he will speak words to you by which you will be saved, you and all your household.’",
     topics: ["Only Way"],
     note: "Devout Cornelius still needed to hear the gospel.",
