@@ -4367,7 +4367,7 @@ In the Bible, a person's name means the person. Calling on His name means trusti
     title: "I don't need church to follow Jesus",
     topic: "The Church",
     lead: "The church is the community of all who belong to Jesus Christ, gathered in local congregations to worship, learn and serve. Many people believe in Jesus but see the church as unnecessary, or as a barrier between them and God.",
-    alsoAsked: ["I don't need a pastor to talk to God", "Isn't the pastor a middleman between me and God?", "Church is just middle management", "I can worship God on my own", "Why do I need to go to church?"],
+    alsoAsked: ["I can worship God on my own", "Why do I need to go to church?"],
     inBrief: "No one needs a pastor to reach God, since Jesus is the only mediator, but Jesus founded the church and calls His followers to gather, grow and serve together.",
     tip: "find out if a church has hurt them; listen before you answer.",
     otherViews: [
@@ -4411,7 +4411,7 @@ But Jesus started the church Himself, and the Bible tells believers not to stop 
 
 **Bridge to the gospel:** The deeper question is whether they know Jesus at all. “What are you trusting in to get to heaven?” ({{Way of the Master|paths/way-of-the-master/2}})`,
     verses: ["1 Timothy 2:5", "Matthew 16:18", "Hebrews 10:24-25", "Ephesians 4:11-12", "Ephesians 5:25"],
-    related: ["objections/hurt-by-church", "objections/hypocrites", "objections/denominations", "people/jesus-not-religion"],
+    related: ["objections/church-middleman", "objections/hurt-by-church", "objections/hypocrites", "objections/denominations", "people/jesus-not-religion"],
   },
 
   {
@@ -4625,5 +4625,64 @@ The Bible says there is only one God. It also calls the Father God, calls Jesus 
 **Bridge to the gospel:** “The Father sent the Son, the Son died for us, and the Spirit makes us new. All three are at work to save you.” ({{Way of the Master|paths/way-of-the-master/2}})`,
     verses: ["Deuteronomy 6:4", "Isaiah 44:6", "John 1:1", "Colossians 2:9", "Acts 5:3-4", "John 14:16-17", "Matthew 3:16-17", "Matthew 28:19", "2 Corinthians 13:14"],
     related: ["objections/jesus-not-god", "people/jw", "people/oneness", "people/mormon"],
+  },
+  {
+    id: "church-middleman",
+    category: "Church & Christians",
+    title: "The church is just a middleman between me and God",
+    topic: "Access to God and the Role of the Church",
+    lead: "Many people object that churches and pastors set themselves up between ordinary people and God, as if God could only be reached through them. The New Testament teaches that Jesus is the only mediator, and that pastors are servants of His people, not gatekeepers to God.",
+    alsoAsked: ["I don't need a pastor to talk to God", "Isn't the pastor a middleman between me and God?", "Church is just middle management", "Why would I confess my sins to a man?", "Why do I need someone to tell me what the Bible says?", "I can go straight to God"],
+    inBrief: "There is a middleman, but it is Jesus, not the church: He is the one mediator, every believer can come to God directly through Him, and pastors serve the flock rather than standing between it and God.",
+    tip: "agree with what's true first. They're right that no pastor stands between them and God.",
+    otherViews: [
+      { name: "Roman Catholicism", text: "Ordained priests act in the person of Christ, especially in the Mass and confession, and the church's sacraments are the ordinary means of grace." },
+      { name: "Eastern Orthodoxy", text: "Grace comes through the church's sacraments, served by an ordained priesthood in apostolic succession." },
+      { name: "Spiritual but not religious", text: "God is reached personally and inwardly; institutions only get in the way." },
+      { name: "Protestantism", text: "Christ is the only mediator and every believer is a priest with direct access to God; pastors teach and shepherd but do not dispense grace." },
+    ],
+    sources: [],
+    oneLiner: "You're right, no pastor stands between you and God. There's one Mediator, and it's Jesus.",
+    askBack: "Do you think you need any mediator at all, or can you just walk up to a holy God on your own?",
+    short: `You're right. No pastor or church stands between you and God. The Bible says there is “one mediator also between God and men, the man Christ Jesus”.
+
+But notice: there is a Mediator. We can't walk up to a holy God on our own merit. We come through Jesus. When He died, the temple veil tore in two, and now anyone who trusts Him can come straight to God.
+
+Pastors aren't gatekeepers. They're shepherds. Their job is to teach and care for people, not to stand in the way.`,
+    deep: `**One mediator:** “there is one God, and one mediator also between God and men, the man Christ Jesus” ([[1 Timothy 2:5]]). No priest, pastor, saint or church stands in that position. Jesus said, “no one comes to the Father but through Me” ([[John 14:6]]).
+
+**But a mediator is needed:** The objection often assumes no one needs to stand between us and God. Scripture says sinners cannot approach a holy God on their own. Jesus “always lives to make intercession” for those who “draw near to God through Him” ([[Hebrews 7:25]]).
+
+**The veil is torn:** When Jesus died, “the veil of the temple was torn in two from top to bottom” ([[Matthew 27:51]]). In the Old Testament only the high priest could enter the Most Holy Place, once a year. Now believers “have confidence to enter the holy place by the blood of Jesus” ([[Hebrews 10:19-22]]) and can “draw near with confidence to the throne of grace” ([[Hebrews 4:16]]).
+
+**Every believer a priest:** Peter calls all believers “a royal priesthood” ([[1 Peter 2:9]]). This is sometimes called the priesthood of all believers.
+
+**Confession:** Believers confess sin directly to God, who “is faithful and righteous to forgive us our sins” ([[1 John 1:9]]). Christians are also told to “confess your sins to one another, and pray for one another” ([[James 5:16]]), which is mutual and is for honesty and prayer, not for a go-between who grants forgiveness.
+
+**What pastors are for:** Christ gave pastors and teachers “for the equipping of the saints for the work of service” ([[Ephesians 4:11-12]]). Elders are to “shepherd the flock of God”, not “lording it over” people but “proving to be examples to the flock” ([[1 Peter 5:2-3]]). Believers are told to follow faithful leaders, who “keep watch over your souls as those who will give an account” ([[Hebrews 13:17]]).
+
+**Jesus' warning about religious leaders:** Jesus rebuked leaders who loved titles and status: “One is your Teacher, and you are all brothers” ([[Matthew 23:8-10]]). The complaint about controlling religion is partly fair, and Jesus made it first.
+
+**Checking the teacher:** The Bereans were praised for testing even Paul's teaching against Scripture ([[Acts 17:11]]). A good church points people to the Bible and to Christ, not to itself.
+
+**Further reading:** See {{I don't need church to follow Jesus|objections/need-church}} and {{Why are there so many denominations?|objections/denominations}}.`,
+    talk: `**Agree first:** “You're right. No pastor or church stands between you and God. The Bible says there's only one Mediator.”
+
+**Questions to ask:**
+- “Who do you think that one Mediator is?” ([[1 Timothy 2:5]])
+- “Why would a holy God need a mediator at all?”
+- “What are you trusting to make you right with God?”
+
+**If they say “I can go straight to God”:** “You can, through Jesus. When He died, the temple veil tore from top to bottom. That's God opening the door” ([[Matthew 27:51]]).
+
+**If they say pastors just want control:** “Some do, and Jesus rebuked leaders like that ([[Matthew 23:8-10]]). A good pastor is a shepherd who points you to the Bible, not to himself.”
+
+**If they ask about confessing to a priest:** “You confess to God, and He forgives ([[1 John 1:9]]). Christians also confess to each other, but for prayer and honesty, not for permission.”
+
+**How to say it:** “There is a Middleman. It's just not the church. It's Jesus.”
+
+**Bridge to the gospel:** “Why do you think we need a Mediator? Can I show you what stands between us and God?” ({{Way of the Master|paths/way-of-the-master/2}})`,
+    verses: ["1 Timothy 2:5", "John 14:6", "Hebrews 7:25", "Matthew 27:51", "Hebrews 10:19-22", "Hebrews 4:16", "1 Peter 2:9", "1 John 1:9", "James 5:16", "1 Peter 5:2-3", "Matthew 23:8-10"],
+    related: ["objections/need-church", "objections/hurt-by-church", "objections/denominations", "people/jesus-not-religion", "people/catholic"],
   },
 ];

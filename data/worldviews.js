@@ -713,6 +713,7 @@ Jewish people have endured centuries of persecution, some of it done in Jesus' n
         heading: "Common questions",
         body: `Most of the questions this view raises are answered elsewhere on this site:
 - {{I don't need church to follow Jesus|objections/need-church}}
+- {{The church is just a middleman between me and God|objections/church-middleman}}
 - {{Paul changed Jesus' message|objections/paul-vs-jesus}}
 - {{Why are there so many denominations?|objections/denominations}}
 - {{His name was Yeshua, not Jesus|objections/yeshua}}
