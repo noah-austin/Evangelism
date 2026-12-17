@@ -389,41 +389,85 @@
   }
 
   let searchIndex = null;
+  const KICKER = { objections: "Answer", people: "People", talking: "Conversation", evidence: "Evidence", skills: "Skill", paths: "Gospel path",
+    openers: "Opener", convictions: "My view", books: "Book" };
   function buildIndex() {
-    const idx = [];
+    const entries = [];
+    const L = (x) => (Array.isArray(x) ? x : x == null ? [] : [x]);
     const partsText = (parts) =>
-      (parts || []).map((p) => [p.heading, ...asList(p.say), ...asList(p.ask), p.body, ...(p.verses || []), ...(p.branches || []).map((b) => b.if)].join(" ")).join(" ");
+      (parts || []).map((p) => [p.heading, ...asList(p.say), ...asList(p.ask), p.body, ...(p.verses || []), ...(p.branches || []).map((b) => b.if)].join(" ")).join("\n");
+    const factsText = (facts) => (facts || []).map((f) => (typeof f === "string" ? f : [f.label, f.text].join(": "))).join("\n");
     for (const s of SECTIONS) {
       if (s.id === "worldviews" || s.id === "answers") continue; // same items as People and Objections
       for (const item of itemsOf(s.id)) {
         // A person's talking path is searched as part of their People page
         if (s.id === "talking" && D.people.some((x) => x.talk === item.id)) continue;
         const talk = s.id === "people" ? getItem("talking", item.talk) : null;
-        const text = [item.title, item.category, item.summary, item.oneLiner, item.askBack, item.short, item.deep, ...(item.verses || []), ...(item.sources || []), partsText(item.parts),
-          talk ? [talk.title, talk.summary, partsText(talk.parts)].join(" ") : ""].join(" ");
-        idx.push({ sec: s.id, item, hay: text.toLowerCase(), titleHay: item.title.toLowerCase() });
+        const isBook = s.id === "books";
+        entries.push({
+          sec: s.id, item,
+          title: item.title,
+          alt: [...L(item.alsoAsked), item.topic, item.category, ...(isBook ? [item.author, ...L(item.keyPeople), item.testament + " Testament"] : [])].join(" | "),
+          key: [item.summary, item.oneLiner, item.inBrief, item.askBack, item.lead, ...(isBook ? [item.theme, item.christ, item.setting] : [])].join("\n"),
+          body: [item.short, item.deep, item.talk, item.tip, factsText(item.facts), ...L(item.tips), ...(item.otherViews || []).map((o) => o.name + ": " + o.text),
+            partsText(item.parts), ...(item.verses || []), ...(item.sources || []), isBook ? item.keyVerse + " " + item.written : "",
+            talk ? [talk.title, talk.summary, partsText(talk.parts)].join("\n") : ""].join("\n"),
+          boost: s.id === "objections" ? 1.5 : s.id === "people" || s.id === "evidence" ? 1 : 0,
+        });
       }
     }
-    for (const v of D.verses) {
-      idx.push({ verse: v, hay: [v.ref, v.tag, v.text, v.note, ...(v.topics || [])].join(" ").toLowerCase(), titleHay: (v.ref + " " + (v.tag || "")).toLowerCase() });
+    for (const c of D.claims || []) {
+      entries.push({ claim: c, title: c.claim, alt: L(c.ask).join(" | "), key: c.why, body: "", boost: 1.5 });
     }
-    return idx;
+    for (const v of D.verses) {
+      entries.push({ verse: v, title: v.ref, alt: [v.tag, ...(v.topics || [])].join(" | "), key: "", body: [v.text, v.note].join("\n"), phrase: v.text });
+    }
+    return { entries, engine: SiteSearch.create(entries) };
+  }
+  function claimRow(c) {
+    return row({ href: c.next ? `#/${c.next}` : "#/answers", kicker: c.selfDefeating ? "Claim (self-defeating)" : "Claim",
+      title: `“${esc(c.claim)}”`, sub: `Ask: ${plain(asList(c.ask)[0] || "")} ${plain(c.why)}` });
+  }
+  function gatewayUrl(ref) {
+    return "https://www.biblegateway.com/passage/?search=" + encodeURIComponent(ref) + "&version=NASB1995";
   }
   function searchResults(q) {
     searchIndex = searchIndex || buildIndex();
-    const terms = q.toLowerCase().split(/\s+/).filter(Boolean);
-    // Match the start of a word, so "lie" finds "lied" but not "believe"
-    const res = terms.map((t) => new RegExp("(^|[^a-z0-9])" + t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")));
-    const results = searchIndex
-      .filter((e) => res.every((r) => r.test(e.hay)))
-      .map((e) => ({ e, score: res.filter((r) => r.test(e.titleHay)).length * 10 + (e.item ? 1 : 0) }))
-      .sort((a, b) => b.score - a.score)
-      .slice(0, 60);
-    if (!results.length) return `<p class="empty">No results for “${esc(q)}”.</p>`;
-    return `<div class="list">${results
-      .map(({ e }) => (e.verse ? verseRow(e.verse, "Verse") : itemRow(e.sec, e.item, sectionById[e.sec].title)))
-      .join("")}</div>`;
+    const { engine } = searchIndex;
+    const top = [];
+    // A Bible reference ("jn 3:16", "1 cor 15") goes first
+    const ref = SiteSearch.parseRef(q, D.books.map((b) => b.title));
+    if (ref) {
+      const label = `${ref.book === "Psalms" ? "Psalm" : ref.book} ${ref.ch}${ref.v ? ":" + ref.v + (ref.v2 ? "-" + ref.v2 : "") : ""}`;
+      const vs = D.verses.filter((v) => SiteSearch.refMatches(v.ref, ref));
+      top.push(...vs.map((v) => verseRow(v, "Verse")));
+      if (!vs.length || !ref.v) {
+        top.push(`<a class="row" href="${gatewayUrl(label)}" target="_blank" rel="noopener"><span class="row-main"><span class="row-kicker">Read it</span>
+          <span class="row-title">${esc(label)}</span><span class="row-sub">Open in Bible Gateway (NASB 1995)</span></span>${chevron}</a>`);
+      }
+      const book = D.books.find((b) => b.title === ref.book);
+      if (book) top.push(itemRow("books", book, "Book"));
+    }
+    // A plain reference shows just the reference matches
+    const { results, terms } = ref ? { results: [], terms: [] } : engine.query(q);
+    const seen = new Set();
+    const rows = results.slice(0, 60).map(({ e, bodyOnly }) => {
+      if (e.verse) {
+        if (ref && SiteSearch.refMatches(e.verse.ref, ref)) return "";
+        return verseRow(e.verse, "Verse");
+      }
+      if (e.claim) return claimRow(e.claim);
+      if (ref && e.sec === "books" && e.item.title === ref.book) return "";
+      const item = e.item;
+      const sub = bodyOnly ? engine.snippet(plain(e.body), terms) || item.oneLiner || plain(item.summary) : item.oneLiner || plain(item.summary);
+      const draft = item.draft ? ` <span class="badge">Draft</span>` : "";
+      return row({ href: `#/${e.sec}/${item.id}`, kicker: KICKER[e.sec] || sectionById[e.sec].title, title: esc(itemTitle(e.sec, item)) + draft, sub });
+    }).filter((h) => h && !seen.has(h) && seen.add(h));
+    const all = [...top, ...rows];
+    if (!all.length) return `<p class="empty">No results for “${esc(q)}”. Try fewer or different words.</p>`;
+    return `<div class="list">${all.join("")}</div>`;
   }
+
 
   // Sections whose pages are grouped by their `category` field, in this order
   const CATEGORY_ORDER = {
@@ -568,8 +612,15 @@
       <p class="copyright">${esc(COPYRIGHT)}</p>`;
     const vs = document.getElementById("verse-search");
     vs.addEventListener("input", () => {
-      const q = vs.value.trim().toLowerCase();
-      app.querySelectorAll(".list > .row").forEach((r) => (r.hidden = q && !r.textContent.toLowerCase().includes(q)));
+      const q = vs.value.trim();
+      const ref = q && SiteSearch.parseRef(q, D.books.map((b) => b.title));
+      const terms = SiteSearch.norm(q).split(" ").filter(Boolean).map(SiteSearch.stem);
+      app.querySelectorAll(".list > .row").forEach((r) => {
+        if (!q) return (r.hidden = false);
+        if (ref) return (r.hidden = !SiteSearch.refMatches(r.dataset.ref, ref));
+        const have = SiteSearch.norm(r.textContent).split(" ").map(SiteSearch.stem);
+        r.hidden = !terms.every((t) => have.some((w) => w.startsWith(t)));
+      });
     });
     return { title: s.title };
   }
@@ -1625,7 +1676,7 @@
         <div class="sheet-actions"><button class="btn" data-copy="${esc(v.ref)}">Copy</button><button class="btn primary" data-close>Close</button></div>`
       : `<div class="sheet-handle"></div><h2 class="sheet-ref">${esc(ref)}</h2>
         <p class="sheet-note">This verse isn't in the verse list yet.</p>
-        <div class="sheet-actions"><button class="btn primary" data-close>Close</button></div>`;
+        <div class="sheet-actions"><a class="btn" href="${gatewayUrl(ref)}" target="_blank" rel="noopener">Read on Bible Gateway</a><button class="btn primary" data-close>Close</button></div>`;
     sheet.hidden = sheetBackdrop.hidden = false;
     requestAnimationFrame(() => {
       sheet.classList.add("open");
