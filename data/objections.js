@@ -4685,4 +4685,76 @@ Pastors aren't gatekeepers. They're shepherds. Their job is to teach and care fo
     verses: ["1 Timothy 2:5", "John 14:6", "Hebrews 7:25", "Matthew 27:51", "Hebrews 10:19-22", "Hebrews 4:16", "1 Peter 2:9", "1 John 1:9", "James 5:16", "1 Peter 5:2-3", "Matthew 23:8-10"],
     related: ["objections/need-church", "objections/hurt-by-church", "objections/denominations", "people/jesus-not-religion", "people/catholic"],
   },
+  {
+    id: "trust-christ",
+    category: "The Gospel & Salvation",
+    title: "What does it mean to trust Christ?",
+    topic: "Saving Faith",
+    lead: "The Bible says people are saved by believing in Jesus, but “believe” can sound like simply agreeing that facts are true. In Scripture, saving faith means knowing who Jesus is, agreeing that it is true, and personally relying on Him alone to save, a trust that shows itself in a changed life.",
+    alsoAsked: ["What does it mean to believe in Jesus?", "What is saving faith?", "I already believe in God. Isn't that enough?", "How do I put my faith in Jesus?", "What's the difference between believing and trusting?", "What does it mean to accept Jesus?"],
+    inBrief: "Trusting Christ means turning from sin and relying on Jesus alone, not your own goodness, to save you, the way you rely on a parachute by putting it on, not just by believing it works.",
+    tip: "many people think “I believe in Jesus” means “I believe He existed.” Gently find out which they mean.",
+    otherViews: [
+      { name: "Common view", text: "Believing means agreeing that God exists and Jesus was real; being a decent person does the rest." },
+      { name: "Roman Catholicism", text: "Faith is assent to what God has revealed through the church, joined with hope, love, and the sacraments for salvation." },
+      { name: "Easy-believism", text: "Saying a prayer or agreeing to the facts once is enough, whether or not life changes." },
+      { name: "Historic Protestantism", text: "Saving faith has three parts: knowledge, agreement, and personal trust in Christ alone; it is a gift that always produces new life." },
+    ],
+    sources: ["Ray Comfort", "Living Waters"],
+    oneLiner: "Not just believing Jesus is real. Relying on Him alone to save you, like putting on a parachute.",
+    askBack: "Are you trusting in Jesus to save you, or partly in how good you've been?",
+    short: `Believing Jesus is real isn't enough. Even the demons believe that. Trusting Christ means relying on Him alone to save you.
+
+Think of a parachute. You can believe it works and still not put it on. Trust is putting it on: you stop relying on your own goodness and rely completely on what Jesus did on the cross.
+
+And real trust shows. You turn from sin, you follow Him, and your life starts to change.`,
+    deep: `**The words:** In the New Testament, “faith” (Greek *pistis*) and “believe” (*pisteuō*) come from the same root, which also carries the idea of trust and reliance. John's Gospel never uses the noun “faith”; it uses the verb “believe” close to 100 times, often “believe *into*” (*pisteuō eis*) Jesus, which stresses personal trust in Him, not just agreement with facts.
+
+**Old Testament roots:** The Hebrew word for believe (*'aman*) means to be firm or to lean on something solid; “amen” comes from the same root. “Then he believed in the LORD; and He reckoned it to him as righteousness” ([[Genesis 15:6]]). Another word, *batach*, means to rely on or feel secure in: “Trust in the LORD with all your heart” ([[Proverbs 3:5-6]]).
+
+**Three parts of saving faith:** Christians have long described faith as having three parts:
+- **Knowledge:** knowing who Jesus is and what He did. “faith comes from hearing, and hearing by the word of Christ” ([[Romans 10:17]]).
+- **Agreement:** believing it is true. Even demons get this far: they “believe, and shudder” ([[James 2:19]]).
+- **Trust:** personally relying on Christ alone. Paul wrote, “I know whom I have believed”, and said he had “entrusted” himself to Him ([[2 Timothy 1:12]]).
+
+**What faith is:** “Now faith is the assurance of things hoped for, the conviction of things not seen” ([[Hebrews 11:1]]). It is not blind; it rests on a trustworthy Person and real evidence.
+
+**Faith is not a work:** God credits righteousness “to the one who does not work, but believes in Him who justifies the ungodly” ([[Romans 4:4-5]]). Faith is the empty hand that receives a gift ([[Ephesians 2:8-9]]).
+
+**How the Bible describes it in action:**
+- **Repent and believe:** turning from sin and turning to Christ go together ([[Mark 1:15]], [[Acts 20:21]]).
+- **Receive Him:** “as many as received Him, to them He gave the right to become children of God” ([[John 1:12]]).
+- **Come to Him:** “he who comes to Me will not hunger” ([[John 6:35]], [[Matthew 11:28]]).
+- **Call on Him:** “Whoever will call on the name of the Lord will be saved” ([[Romans 10:13]]).
+- **Confess Him:** “confess with your mouth Jesus as Lord, and believe in your heart that God raised Him from the dead” ([[Romans 10:9]]).
+
+**What trust looks like afterward:**
+- **Following:** deny yourself, “take up his cross daily and follow Me” ([[Luke 9:23]]).
+- **Obeying:** “If you love Me, you will keep My commandments” ([[John 14:15]]). Belief and obedience are tied together in [[John 3:36]].
+- **Abiding:** staying connected to Him, “for apart from Me you can do nothing” ([[John 15:5]]).
+- **Living by faith daily:** “the life which I now live in the flesh I live by faith in the Son of God” ([[Galatians 2:20]]).
+- **A new life:** “if anyone is in Christ, he is a new creature” ([[2 Corinthians 5:17]]).
+
+**Further reading:** Ray Comfort and Living Waters use the parachute illustration for trusting Christ. See {{James says we're justified by works|objections/faith-and-works}} and {{How can I know I'm going to heaven?|objections/assurance}}.`,
+    talk: `**Find out what they mean:** “When you say you believe in Jesus, do you mean you believe He existed, or that you're trusting Him to save you?”
+
+**Questions to ask:**
+- “If you died tonight, what would you be trusting in?”
+- “Is it Jesus alone, or Jesus plus being a good person?”
+- “Have you turned from your sin, or just added Jesus to your life?”
+
+**Use the parachute:** “If you were about to jump out of a plane, would believing in the parachute save you, or putting it on? Trusting Jesus is putting Him on.”
+
+**Use a chair:** “You can believe a chair will hold you. Trust is when you sit down and take your weight off your own feet.”
+
+**If they say “I already believe in God”:** “That's good. But James says the demons believe too, and they tremble ([[James 2:19]]). The question is whether you're trusting Jesus to save you.”
+
+**If they ask how to do it:** “Tell God you've sinned against Him. Turn from your sins, and put your trust in Jesus alone. Then read your Bible daily and obey what you read.”
+
+**How to say it:** “Faith isn't just believing facts about Jesus. It's leaning your whole weight on Him.”
+
+**Bridge to the gospel:** If they're not sure why they'd need to trust Him, go to the Law first. “Can I ask you a few questions to see if you'd be innocent or guilty before God?” ({{Way of the Master|paths/way-of-the-master/2}})`,
+    verses: ["Genesis 15:6", "Proverbs 3:5-6", "James 2:19", "2 Timothy 1:12", "Hebrews 11:1", "Romans 4:4-5", "Mark 1:15", "John 1:12", "John 6:35", "Romans 10:9", "Luke 9:23", "John 15:5", "Galatians 2:20"],
+    related: ["objections/faith-and-works", "objections/assurance", "objections/believe-in-god", "objections/living-in-sin", "paths/way-of-the-master"],
+  },
 ];
