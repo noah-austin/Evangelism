@@ -4641,7 +4641,7 @@ But Jesus started the church Himself, and the Bible tells believers not to stop 
 
 **Bridge to the gospel:** The deeper question is whether they know Jesus at all. “What are you trusting in to get to heaven?” ({{Way of the Master|paths/way-of-the-master/2}})`,
     verses: ["1 Timothy 2:5", "Matthew 16:18", "Hebrews 10:24-25", "Ephesians 4:11-12", "Ephesians 5:25"],
-    related: ["objections/church-middleman", "objections/hurt-by-church", "objections/hypocrites", "objections/denominations", "people/jesus-not-religion"],
+    related: ["objections/church-man-made", "objections/church-middleman", "objections/hurt-by-church", "objections/hypocrites", "objections/denominations", "people/jesus-not-religion"],
   },
 
   {
@@ -4702,6 +4702,142 @@ Pastors aren't gatekeepers. They're shepherds. Their job is to teach and care fo
 **Bridge to the gospel:** “Why do you think we need a Mediator? Can I show you what stands between us and God?” ({{Way of the Master|paths/way-of-the-master/2}})`,
     verses: ["1 Timothy 2:5", "John 14:6", "Hebrews 7:25", "Matthew 27:51", "Hebrews 10:19-22", "Hebrews 4:16", "1 Peter 2:9", "1 John 1:9", "James 5:16", "1 Peter 5:2-3", "Matthew 23:8-10"],
     related: ["objections/need-church", "objections/hurt-by-church", "objections/denominations", "people/jesus-not-religion", "people/catholic"],
+  },
+  {
+    id: "church-man-made",
+    category: "Church & Christians",
+    title: "Church is a man-made institution",
+    topic: "The Church in the Bible",
+    lead: "Some people who love Jesus see “church” as a human institution added later, with buildings, programs and hierarchy that Jesus never intended. The New Testament uses the word “church” for God's people gathered together, and shows that Jesus founded it, died for it, and gave it a clear shape and purpose.",
+    alsoAsked: ["Where is church in the Bible?", "Jesus never started a church", "Do I have to go to church to be saved?", "What is the church, really?", "Church is just a building and a program", "Isn't the church just all believers everywhere?"],
+    inBrief: "Going to church doesn't save anyone, but the church isn't man-made: Jesus said He would build it, He bought it with His blood, and the New Testament expects every believer to gather with it.",
+    tip: "agree with what's true first. Attendance doesn't save, the church is people and not a building, and many churches do it badly.",
+    otherViews: [
+      { name: "Roman Catholicism and Orthodoxy", text: "The visible church, with its ordained priesthood and sacraments, is necessary for salvation in the ordinary way." },
+      { name: "Evangelical Protestantism", text: "All true believers make up the one church, and each believer should belong to a local congregation that teaches the Bible." },
+      { name: "House church movement", text: "The church is best expressed in small home gatherings without buildings or paid clergy." },
+      { name: "Spiritual but not religious", text: "A relationship with God is personal; organized gatherings are optional or a hindrance." },
+    ],
+    sources: [],
+    oneLiner: "Going to church doesn't save you. But church wasn't man's idea. Jesus said, “I will build My church”.",
+    askBack: "If Jesus died for the church, how should we feel about it?",
+    short: `You're right that going to church doesn't save anyone. The thief on the cross never went. And the church isn't a building. It's people.
+
+But church wasn't man's idea. Jesus said, “I will build My church”. He bought it with His own blood. The word “church” shows up over a hundred times in the New Testament, and almost every letter was written to a church. The Bible tells believers not to stop meeting together. You can't obey the “one another” commands alone.`,
+    deep: `**The word:** The Greek word for church, *ekklēsia*, means an assembly, a gathering of people called together. The Greek Old Testament used it for the assembly of Israel. It appears over 110 times in the New Testament, almost always for God's people, never for a building. The English word “church” comes from a Greek word meaning “belonging to the Lord.”
+
+**Jesus founded it:** “upon this rock I will build My church; and the gates of Hades will not overpower it” ([[Matthew 16:18]]). Jesus Himself expected the church to deal with sin among believers: “tell it to the church” ([[Matthew 18:15-17]]).
+
+**Jesus died for it:** Christ “loved the church and gave Himself up for her” ([[Ephesians 5:25]]). Paul calls it “the church of God which He purchased with His own blood” ([[Acts 20:28]]).
+
+**Two senses of “church”:**
+- **Universal:** all believers everywhere, the body of which Christ is the head ([[Ephesians 1:22-23]]).
+- **Local:** a specific group of believers who meet together, like “the church of God which is at Corinth” ([[1 Corinthians 1:2]]) or “the church that is in their house” ([[Romans 16:5]]). Most uses in the New Testament are local.
+
+**Pictures of the church:** a body with many members ([[1 Corinthians 12:27]]), a bride Christ loves ([[Ephesians 5:25]]), and “the household of God... the pillar and support of the truth” ([[1 Timothy 3:15]]).
+
+**What the first churches did:**
+- **Gathered regularly:** “day by day” at first ([[Acts 2:46-47]]), and on the first day of the week, when they “gathered together to break bread” ([[Acts 20:7]]). Paul writes about what happens “when you come together as a church” ([[1 Corinthians 11:18]]).
+- **Teaching, fellowship, the Lord's Supper and prayer** ([[Acts 2:42]]).
+- **Singing and teaching one another** with “psalms and hymns and spiritual songs” ([[Colossians 3:16]]).
+- **Had leaders:** Paul “appointed elders for them in every church” ([[Acts 14:23]]); the church at Philippi had “overseers and deacons” ([[Philippians 1:1]]).
+- **Met in homes:** there were no church buildings for the first two centuries or so ([[Romans 16:5]]).
+
+**Why it matters:**
+- **It's commanded:** “not forsaking our own assembling together, as is the habit of some” ([[Hebrews 10:24-25]]).
+- **We need each other:** each believer is given gifts “for the common good” ([[1 Corinthians 12:7]]). The many “one another” commands (love, encourage, bear burdens, forgive, teach) can't be obeyed alone ([[Galatians 6:2]]).
+- **Growth:** pastors and teachers are given “for the equipping of the saints” ([[Ephesians 4:11-12]]).
+- **Protection:** elders guard the flock against false teachers, “savage wolves” ([[Acts 20:28]], [[Acts 20:29-30]]).
+- **Witness:** “By this all men will know that you are My disciples, if you have love for one another” ([[John 13:35]]).
+- **Jesus' own habit:** He went to the synagogue on the Sabbath, “as was His custom” ([[Luke 4:16]]), even though its leaders often opposed Him.
+
+**Not required for salvation:** Salvation is by grace through faith, not attendance. The thief on the cross was promised Paradise the same day ([[Luke 23:43]]). Church is where saved people grow, not how they get saved.
+
+**Bad churches:** The New Testament churches had serious problems. Corinth had divisions, immorality and abuse of the Lord's Supper, yet Paul still called it “the church of God” and corrected it ([[1 Corinthians 1:2]]). Jesus' letters in Revelation 2-3 rebuke churches and call them to repent; He doesn't tell believers to leave His church altogether.
+
+**Further reading:** See {{I don't need church to follow Jesus|objections/need-church}}, {{The church is just a middleman|objections/church-middleman}}, {{I was hurt by the church|objections/hurt-by-church}}, and {{The Church|convictions/church}}.`,
+    talk: `**Agree first:** “You're right. Going to church doesn't save anyone, and the church is people, not a building. And plenty of churches get it wrong.”
+
+**Questions to ask:**
+- “Who said, ‘I will build My church’?” ([[Matthew 16:18]])
+- “If Jesus died for the church, can it be just a man-made thing?” ([[Acts 20:28]])
+- “How would you obey ‘encourage one another’ or ‘bear one another's burdens’ alone?”
+
+**If they say “The church is just all believers”:** “That's one way the Bible uses it. But most of the time it means a local group that meets together, with elders, like the church at Corinth or the church in someone's house.”
+
+**If they say “It's all buildings and programs”:** “The early church had no buildings. They met in homes. Church isn't the building. It's believers gathering to learn, pray, take communion and care for each other” ([[Acts 2:42]]).
+
+**If they say “Churches are full of problems”:** “So was Corinth. Paul didn't tell them to quit. He told them to fix it. Jesus did the same in Revelation.”
+
+**If they say “I don't have to go”:** “Not to be saved. But Hebrews says don't forsake gathering. It's not a ticket to heaven. It's how God grows His people.”
+
+**How to say it:** “Church doesn't save you. Jesus does. But Jesus built the church, and He doesn't want His people to go it alone.”
+
+**Bridge to the gospel:** “The church is people Jesus saved. Do you know how He saves someone?” ({{Way of the Master|paths/way-of-the-master/2}})`,
+    verses: ["Matthew 16:18", "Acts 20:28", "Ephesians 5:25", "Acts 2:42", "Hebrews 10:24-25", "1 Corinthians 12:7", "John 13:35", "Luke 4:16", "Acts 14:23", "Luke 23:43"],
+    related: ["objections/need-church", "objections/church-middleman", "objections/hurt-by-church", "objections/christian-label", "people/jesus-not-religion", "convictions/church"],
+  },
+  {
+    id: "christian-label",
+    category: "Church & Christians",
+    title: "I follow Jesus, but I won't call myself a Christian",
+    topic: "The Name “Christian”",
+    lead: "Some followers of Jesus avoid the word “Christian” because it has become a cultural label that many people wear without knowing Christ. The name appears three times in the New Testament, and Peter tells believers not to be ashamed of it.",
+    alsoAsked: ["Why do you call yourself a Christian?", "The label “Christian” doesn't save anyone", "Is “Christian” even in the Bible?", "I'm a Jesus follower, not a Christian", "Wasn't “Christian” an insult?"],
+    inBrief: "The label doesn't save, but the name is biblical: it means “belonging to Christ,” the early church accepted it, and Peter says to glorify God in it rather than be ashamed.",
+    tip: "agree that a label saves no one. The goal is not to win a word fight but to show why the name points to Christ.",
+    otherViews: [
+      { name: "Many “Jesus, not religion” followers", text: "Prefer “follower of Jesus” to separate themselves from cultural or political Christianity." },
+      { name: "Some restorationist groups", text: "Use only “Christian” and reject denominational names, to be “Christians only.”" },
+      { name: "Historic Christianity", text: "“Christian” is the biblical and historic name for Christ's people; it describes those who belong to Him, though not everyone who uses it truly does." },
+    ],
+    sources: [],
+    oneLiner: "You're right, the label doesn't save. But it's a Bible word, and it means “belongs to Christ.”",
+    askBack: "If Peter said not to be ashamed of the name, why would we drop it?",
+    short: `You're right that the label doesn't save. Lots of people call themselves Christians and don't know Jesus at all.
+
+But the name comes from the Bible. The disciples were first called Christians in Antioch, and it means “belonging to Christ.” Peter wrote, if anyone suffers as a Christian, “he is not to be ashamed, but is to glorify God in this name.” It's not about the label. It's about Whose name it carries.`,
+    deep: `**Where it appears:** The word “Christian” is used three times in the New Testament:
+- **Acts 11:26:** “the disciples were first called Christians in Antioch” ([[Acts 11:26]]).
+- **Acts 26:28:** King Agrippa tells Paul, “In a short time you will persuade me to become a Christian” ([[Acts 26:28]]).
+- **1 Peter 4:16:** “if anyone suffers as a Christian, he is not to be ashamed, but is to glorify God in this name” ([[1 Peter 4:16]]).
+
+**What it means:** The Greek *Christianos* means a follower or partisan of Christ, someone who belongs to Him, the way “Herodians” were Herod's supporters. It names believers after Christ, not after a human leader.
+
+**Where it came from:** The name was most likely given by outsiders in Antioch, possibly as a nickname or mild insult. By the time Peter wrote, believers were suffering “as a Christian,” and Peter told them to wear the name with honor.
+
+**Other New Testament names:** Believers are also called disciples, believers, brethren, saints, and followers of “the Way” ([[Acts 9:2]], [[Acts 24:14]]). No single name is required, and all of these describe the same people.
+
+**The name doesn't save:** “Not everyone who says to Me, ‘Lord, Lord,’ will enter the kingdom of heaven” ([[Matthew 7:21]]). Calling yourself a Christian without trusting and following Christ is empty. Salvation is through the person of Jesus ([[Acts 4:12]]), not a label.
+
+**Why believers keep using it:**
+- **It's biblical:** the early church accepted it, and an apostle tells us to glorify God in it.
+- **It points to Christ:** the name is His, not ours.
+- **It's clear:** almost everyone knows what it means. Avoiding it can confuse people, or sound like a different religion.
+- **It identifies us with Him openly:** Jesus warned, “whoever is ashamed of Me and My words... the Son of Man will also be ashamed of him” ([[Mark 8:38]]).
+- **It connects us to His people:** it says we belong to the same family as believers throughout history, not just a private faith.
+
+**Summary:** The name is not the point, but it is a good name, because it is Christ's. The answer to people misusing it is to live up to it, not to give it up.
+
+**Further reading:** See {{What does it mean to trust Christ?|objections/trust-christ}} and {{Cultural Christians|people/nominal}}.`,
+    talk: `**Agree first:** “You're right. Calling yourself a Christian doesn't save anyone. Lots of people use the word and don't know Jesus.”
+
+**Questions to ask:**
+- “Did you know the name is in the Bible three times?”
+- “What does ‘Christian’ actually mean?” (Belonging to Christ.)
+- “If Peter said not to be ashamed of the name, should we drop it?” ([[1 Peter 4:16]])
+
+**If they say it was an insult:** “Maybe it started that way. But Peter told believers to glorify God in that very name.”
+
+**If they say “I'm a Jesus follower”:** “That's what ‘Christian’ means. I'm happy with either one. I just don't want to be ashamed of His name.”
+
+**If they say the name is ruined:** “People have misused it. The answer is to live up to it, not give it up.”
+
+**How to say it:** “The label doesn't save me. Jesus does. I use the name because it's His.”
+
+**Bridge to the gospel:** “The real question isn't what we call ourselves. It's whether we belong to Him. How would you know?” ({{What does it mean to trust Christ?|objections/trust-christ}})`,
+    verses: ["Acts 11:26", "Acts 26:28", "1 Peter 4:16", "Acts 9:2", "Acts 24:14", "Matthew 7:21", "Mark 8:38"],
+    related: ["objections/church-man-made", "objections/trust-christ", "people/jesus-not-religion", "people/nominal"],
   },
   {
     id: "sheep-goats",
