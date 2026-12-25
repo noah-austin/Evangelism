@@ -1372,7 +1372,64 @@ The Bible lists homosexual sin right next to lying, stealing, and greed. It puts
 
 **Bridge to the gospel:** “Can I ask you a few questions about the Ten Commandments? I failed them too.” ({{Way of the Master|paths/way-of-the-master/3}})`,
     verses: ["Romans 3:23", "1 Corinthians 6:9-10", "1 Corinthians 6:11", "Romans 5:8"],
-    related: ["convictions/homosexuality", "objections/dont-judge"],
+    related: ["convictions/homosexuality", "objections/affirming-sin", "objections/dont-judge"],
+  },
+  {
+    id: "affirming-sin",
+    category: "Church & Christians",
+    title: "Would you go to a gay wedding?",
+    topic: "Affirming Sin: Attending a Same-Sex Wedding",
+    lead: "Christians are often asked whether they would attend a same-sex wedding, especially when a friend or family member is the one getting married. The question turns on what a wedding is: a public celebration where guests come to witness and approve the union.",
+    alsoAsked: ["Will you come to my wedding?", "You'd skip your own family's wedding?", "Showing up isn't the same as approving", "Can't you just go to support them?"],
+    inBrief: "A wedding exists to celebrate and bless the union, so attending says yes to it. Love can stay close to a person without celebrating what God calls sin.",
+    tip: "lead with love for the person. Make clear the no is about the ceremony, not about them.",
+    otherViews: [
+      { name: "Secular view", text: "A wedding is about supporting someone you love; refusing to attend is seen as rejecting the person." },
+      { name: "Affirming churches", text: "Same-sex marriage is seen as a committed, faithful union that Christians can bless and celebrate." },
+      { name: "Attend-but-disagree view", text: "Some evangelicals argue a Christian may attend to keep the relationship, as long as the person already knows where the Christian stands." },
+      { name: "Historic Christianity", text: "Marriage is the union of a man and a woman. A ceremony celebrating anything else cannot be blessed, so many believers decline to attend while keeping the relationship." },
+    ],
+    sources: [],
+    oneLiner: "I love you, and I'll be there for you. But I can't celebrate what God calls sin.",
+    askBack: "Why do people invite guests to a wedding?",
+    short: `I love you, and that isn't changing. But a wedding isn't just an event. Guests are there to celebrate and bless the marriage. That's the whole point of inviting them.
+
+I believe God designed marriage for a man and a woman, so I can't stand there and celebrate this. I'd say no to celebrating any sin, including mine. I'll still be here for you in every other way.`,
+    deep: `**What a wedding is:** A wedding is a public celebration. Guests are invited to witness the vows, rejoice with the couple, and give their blessing. Older ceremonies say it out loud: anyone who objects should speak now or forever hold their peace. Being there says, “I'm for this.” That is why the question is different from eating a meal with someone.
+
+**God's design for marriage:** Jesus defined marriage from creation: God made them male and female, and a man is joined to his wife ([[Matthew 19:4-6]], [[Genesis 2:24]]). A ceremony that joins two men or two women cannot be what God calls marriage. See {{Homosexuality|convictions/homosexuality}}.
+
+**Approving sin:** Scripture treats approval of sin as sin. Romans 1 ends by describing people who not only practice sin “but also give hearty approval to those who practice them” ([[Romans 1:32]]). Christians are told not to participate in the deeds of darkness ([[Ephesians 5:11]]), and love itself “does not rejoice in unrighteousness, but rejoices with the truth” ([[1 Corinthians 13:6]]). Calling evil good brings a woe ([[Isaiah 5:20]]).
+
+**Eating with sinners vs. celebrating sin:** Jesus ate with tax collectors and sinners ([[Matthew 9:12-13]]), and Paul said Christians aren't to cut themselves off from the immoral people of this world ([[1 Corinthians 5:9-10]]). But Jesus came to call sinners “to repentance” ([[Luke 5:32]]). Being with sinners to bring them the truth is different from attending an event held to celebrate the sin.
+
+**The fear of man:** Many Christians would decline privately but worry about how it looks or what it will cost the relationship. Scripture names this: “The fear of man brings a snare” ([[Proverbs 29:25]]). Some rulers believed in Jesus but kept quiet, “for they loved the approval of men rather than the approval of God” ([[John 12:42-43]]). Paul said if he were still trying to please men, he wouldn't be Christ's servant ([[Galatians 1:10]]).
+
+**The cost to relationships:** Jesus warned that following Him would divide families, and that loving father or mother more than Him makes a person unworthy of Him ([[Matthew 10:34-36]], [[Matthew 10:37]]). A relationship may be strained. Often, though, a clear and kind no is respected more than people expect.
+
+**Being consistent:** The principle isn't “gay people are worse sinners.” It's that a Christian can't celebrate what God calls sin. The same test applies to any ceremony that celebrates what God forbids. All have sinned, the Christian included ([[Romans 3:23]]).`,
+    talk: `**How to say it:** Start with love, then the reason, then what you can do. “I love you. I can't celebrate this. I'm still here for you.” Say it in person or on the phone if you can, not just by text.
+
+**Questions to ask:**
+- “Why do people invite guests to a wedding?”
+- “If I believed this was wrong, would you want me there pretending?”
+- “Can we get dinner together instead?”
+
+**If they say “Showing up isn't approving”:** “Guests are there to celebrate. That's why you invited me. I can't do that honestly.”
+
+**If they say “Jesus ate with sinners”:** “He did, and I'll eat with you anytime. But He called sinners to repentance. He didn't celebrate the sin.”
+
+**If they say “You're choosing the Bible over me”:** “I'm choosing to be honest with you. I'd rather tell you the truth than fake it.”
+
+**If they say “You go to other sinners' weddings”:** “I'd say the same about any wedding that celebrates what God calls sin. This isn't about you being worse than me.”
+
+**If a Christian says “You'll ruin the relationship”:** “Jesus said following Him would cost us, sometimes in our own family.” “Am I more worried about their approval or God's?” ([[Galatians 1:10]])
+
+**Keep the door open:** Offer something real: dinner, help with a move, being there in a hard time. The no is to the ceremony, not to the person.
+
+**Bridge to the gospel:** If they're open: “I'm not saying no because I'm better than you. I've broken God's Law too. Can I tell you why I need Jesus?” ({{Way of the Master|paths/way-of-the-master/2}})`,
+    verses: ["Romans 1:32", "Ephesians 5:11", "1 Corinthians 13:6", "Luke 5:32", "Proverbs 29:25", "John 12:42-43", "Matthew 10:37"],
+    related: ["convictions/affirming-sin", "objections/hate-gay", "convictions/homosexuality", "objections/dont-judge"],
   },
   {
     id: "blind-faith",

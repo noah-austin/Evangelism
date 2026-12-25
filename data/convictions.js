@@ -238,6 +238,39 @@ If we follow Jesus, we take Scripture the way He did.`,
     ],
   },
 
+  // --- Affirming sin ---
+  {
+    id: "affirming-sin",
+    title: "Affirming Sin",
+    category: "Church & Christian Living",
+    summary: `I won't attend or celebrate an event that celebrates sin, such as a gay wedding, because being there affirms it.`,
+    parts: [
+      {
+        heading: "My view",
+        body: `I would not attend a gay wedding. Being there affirms that action of sin, and I can't affirm what God calls sin. Many Christians worry more about how saying no looks, or about damaging the relationship, than about what the Bible says.`,
+        verses: ["Romans 1:32", "Ephesians 5:11", "1 Corinthians 13:6"],
+      },
+      {
+        heading: "Why a wedding is different",
+        body: `Guests at a wedding are there to witness and celebrate the union. That makes attending a statement of approval, not just presence. Jesus ate with sinners to call them to repentance ([[Luke 5:32]]); that's different from attending an event held to celebrate the sin.`,
+        verses: ["Luke 5:32", "Matthew 19:4-6"],
+      },
+      {
+        heading: "The fear of man",
+        body: `“The fear of man brings a snare” ([[Proverbs 29:25]]). Some believed in Jesus but stayed quiet because “they loved the approval of men rather than the approval of God” ([[John 12:42-43]]). Jesus warned that following Him can divide families ([[Matthew 10:37]]).`,
+        verses: ["Proverbs 29:25", "John 12:42-43", "Matthew 10:37", "Galatians 1:10"],
+      },
+      {
+        heading: "How Christians differ",
+        body: `Affirming churches would celebrate a same-sex wedding. Some evangelicals who hold the historic view of marriage still say a believer may attend to keep the relationship, if the couple knows where they stand. Others decline because attending is itself celebration. See {{Would you go to a gay wedding?|objections/affirming-sin}}.`,
+      },
+      {
+        heading: "If someone asks",
+        say: ["I love you, and I'll be there for you. But I can't celebrate what God calls sin."],
+      },
+    ],
+  },
+
   // --- Equality of sin ---
   {
     id: "equality-of-sin",
