@@ -280,7 +280,7 @@ DATA.verses = [
   },
   {
     ref: "Mark 8:36",
-    tag: "Gain the world, lose your soul",
+    tag: "Gain the world, lose soul",
     text: "For what does it profit a man to gain the whole world, and forfeit his soul?",
     topics: ["Urgency"],
     note: "For someone who says they're happy as they are.",
@@ -424,7 +424,7 @@ DATA.verses = [
   },
   {
     ref: "Jeremiah 31:35-36",
-    tag: "Israel won't cease as a nation",
+    tag: "Israel will not cease",
     text: "Thus says the LORD, Who gives the sun for light by day And the fixed order of the moon and the stars for light by night, Who stirs up the sea so that its waves roar; The LORD of hosts is His name: “If this fixed order departs From before Me,” declares the LORD, “Then the offspring of Israel also will cease From being a nation before Me forever.”",
     topics: ["The Bible"],
     note: "God ties Israel's future to the fixed order of the sun and stars.",
@@ -696,7 +696,7 @@ DATA.verses = [
   },
   {
     ref: "Ezekiel 18:4",
-    tag: "The soul who sins will die",
+    tag: "The sinning soul dies",
     text: "Behold, all souls are Mine; the soul of the father as well as the soul of the son is Mine. The soul who sins will die.",
     topics: ["Sin", "Judgment"],
     note: "The Hebrew Bible's version of “the wages of sin is death.” Use it with Jewish friends.",
@@ -704,7 +704,7 @@ DATA.verses = [
   },
   {
     ref: "Ezekiel 18:20",
-    tag: "Each answers for his own sin",
+    tag: "Each bears his own sin",
     text: "The person who sins will die. The son will not bear the punishment for the father’s iniquity, nor will the father bear the punishment for the son’s iniquity; the righteousness of the righteous will be upon himself, and the wickedness of the wicked will be upon himself.",
     topics: ["Sin", "Judgment"],
     note: "About not blaming your fathers. It doesn't rule out God providing a substitute.",
@@ -3818,7 +3818,7 @@ DATA.verses = [
   },
   {
     ref: "Luke 10:16",
-    tag: "Listens to you, listens to Me",
+    tag: "Hears you, hears Me",
     text: "“The one who listens to you listens to Me, and the one who rejects you rejects Me; and he who rejects Me rejects the One who sent Me.”",
     topics: ["The Bible"],
     note: "Jesus gave His messengers His own authority.",
@@ -3834,7 +3834,7 @@ DATA.verses = [
   },
   {
     ref: "Luke 18:13-14",
-    tag: "Be merciful to me, the sinner",
+    tag: "Mercy for the sinner",
     text: "But the tax collector, standing some distance away, was even unwilling to lift up his eyes to heaven, but was beating his breast, saying, ‘God, be merciful to me, the sinner!’ I tell you, this man went to his house justified rather than the other; for everyone who exalts himself will be humbled, but he who humbles himself will be exalted.”",
     topics: ["Grace", "Repentance & Faith"],
     note: "The tax collector went home justified, not the religious man.",
@@ -3858,7 +3858,7 @@ DATA.verses = [
   },
   {
     ref: "John 17:21",
-    tag: "That they may all be one",
+    tag: "That all be one",
     text: "that they may all be one; even as You, Father, are in Me and I in You, that they also may be in Us, so that the world may believe that You sent Me.",
     topics: ["Christian Living"],
     note: "Jesus prayed for the unity of His followers.",
@@ -3890,7 +3890,7 @@ DATA.verses = [
   },
   {
     ref: "Acts 19:13-16",
-    tag: "Jesus' name is not a spell",
+    tag: "Jesus' name, not magic",
     text: "But also some of the Jewish exorcists, who went from place to place, attempted to name over those who had the evil spirits the name of the Lord Jesus, saying, “I adjure you by Jesus whom Paul preaches.” Seven sons of one Sceva, a Jewish chief priest, were doing this. And the evil spirit answered and said to them, “I recognize Jesus, and I know about Paul, but who are you?” And the man, in whom was the evil spirit, leaped on them and subdued all of them and overpowered them, so that they fled out of that house naked and wounded.",
     topics: ["Christian Living"],
     note: "Using the name like a formula failed; the Person matters.",
@@ -3978,7 +3978,7 @@ DATA.verses = [
   },
   {
     ref: "Matthew 5:21-22",
-    tag: "Anger is murder of the heart",
+    tag: "Anger is heart murder",
     text: "“You have heard that the ancients were told, ‘You shall not commit murder’ and ‘Whoever commits murder shall be liable to the court.’ But I say to you that everyone who is angry with his brother shall be guilty before the court; and whoever says to his brother, ‘You good-for-nothing,’ shall be guilty before the supreme court; and whoever says, ‘You fool,’ shall be guilty enough to go into the fiery hell.",
     topics: ["The Law", "Sin"],
     note: "Jesus takes the Law to the heart: “but I say to you.”",
@@ -4091,7 +4091,7 @@ DATA.verses = [
   },
   {
     ref: "Exodus 23:28-30",
-    tag: "Drive them out little by little",
+    tag: "Little by little",
     text: "I will send hornets ahead of you so that they will drive out the Hivites, the Canaanites, and the Hittites before you. I will not drive them out before you in a single year, that the land may not become desolate and the beasts of the field become too numerous for you. I will drive them out before you little by little, until you become fruitful and take possession of the land.",
     topics: ["Judgment"],
     note: "The Law's main language for the Canaanites is driving them out of the land.",
@@ -4175,7 +4175,7 @@ DATA.verses = [
   },
   {
     ref: "Acts 5:3-4",
-    tag: "Lied to the Spirit, to God",
+    tag: "Lying to the Spirit",
     text: "But Peter said, “Ananias, why has Satan filled your heart to lie to the Holy Spirit and to keep back some of the price of the land? While it remained unsold, did it not remain your own? And after it was sold, was it not under your control? Why is it that you have conceived this deed in your heart? You have not lied to men but to God.”",
     topics: ["Deity of Christ"],
     note: "The Holy Spirit is called God, and He is a Person who can be lied to.",
@@ -4197,7 +4197,7 @@ DATA.verses = [
   },
   {
     ref: "Hebrews 10:19-22",
-    tag: "Enter by the blood of Jesus",
+    tag: "Enter by Jesus' blood",
     text: "Therefore, brethren, since we have confidence to enter the holy place by the blood of Jesus, by a new and living way which He inaugurated for us through the veil, that is, His flesh, and since we have a great priest over the house of God, let us draw near with a sincere heart in full assurance of faith, having our hearts sprinkled clean from an evil conscience and our bodies washed with pure water.",
     topics: ["Assurance", "The Cross"],
     verified: true,
@@ -4274,7 +4274,7 @@ DATA.verses = [
   },
   {
     ref: "2 Timothy 1:12",
-    tag: "I know whom I have believed",
+    tag: "I know whom I believed",
     text: "For this reason I also suffer these things, but I am not ashamed; for I know whom I have believed and I am convinced that He is able to guard what I have entrusted to Him until that day.",
     topics: ["Assurance", "Repentance & Faith"],
     verified: true,
@@ -4421,7 +4421,7 @@ DATA.verses = [
   },
   {
     ref: "Acts 26:28",
-    tag: "Persuade me to be a Christian",
+    tag: "Almost persuaded",
     text: "Agrippa replied to Paul, “In a short time you will persuade me to become a Christian.”",
     topics: ["Christian Living"],
     verified: true,
@@ -4442,7 +4442,7 @@ DATA.verses = [
   },
   {
     ref: "Acts 24:14",
-    tag: "The Way they call a sect",
+    tag: "The Way called a sect",
     text: "But this I admit to you, that according to the Way which they call a sect I do serve the God of our fathers, believing everything that is in accordance with the Law and that is written in the Prophets;",
     topics: ["Christian Living"],
     verified: true,

@@ -1,7 +1,9 @@
 // PEOPLE: Background tab (what each group believes)
 //
-// Same format as paths: title, sources, summary, and parts
-// (heading, say, ask, body, verses, branches).
+// Reference format, like data/evidence.js: title, sources, summary (list row),
+// lead, facts [{label, text}] (fact box), parts [{heading, body, verses}]
+// (Background: reference only), and tips (shown on the Conversation tab, sections
+// starting with a bold heading ending in a colon).
 // Describe each group's beliefs accurately and charitably.
 
 window.DATA = window.DATA || {};
@@ -1040,7 +1042,7 @@ Folk Buddhism in much of Asia also includes prayers to Buddhas, bodhisattvas, sp
   },
   {
     id: "adventist",
-    title: "Seventh-Day Adventists",
+    title: "Seventh-day Adventists",
     sources: ["Ray Comfort", "Greg Koukl"],
     summary: `Many Adventists love Jesus, believe the Trinity, and speak of grace. Start there, then focus on assurance: is Christ's finished work enough on its own?`,
     lead: "The Seventh-day Adventist Church is a Protestant denomination that grew out of the 1840s Millerite movement in the United States. It is known for worship on Saturday, the seventh day, for its emphasis on Christ's soon return, and for its health teaching.",

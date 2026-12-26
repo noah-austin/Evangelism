@@ -928,7 +928,7 @@ In those cases, the innocent spouse is free to remarry. Otherwise, believers sho
 - **89. Roman Catholicism.** Catholic teaching on salvation, Mary, and tradition, compared with Scripture, and how to share grace.
 - **90. Oneness Pentecostals.** They deny the Trinity, teaching Father, Son, and Spirit are modes of one person, and often require baptism in Jesus' name and tongues.
 - **91. International Church of Christ.** A group that teaches baptism is required for salvation and has controlling discipleship.
-- **92. Seventh-Day Adventists.** Ellen G. White, Sabbath-keeping, and teachings that differ from Scripture.
+- **92. Seventh-day Adventists.** Ellen G. White, Sabbath-keeping, and teachings that differ from Scripture.
 - **93. New Age Movement.** God as energy, self as divine, and many paths, compared with the God of the Bible.`,
       },
       {

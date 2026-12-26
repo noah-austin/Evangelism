@@ -405,6 +405,7 @@ DATA.talking = [
       },
       {
         heading: "Go to the Law",
+        ask: "Have you ever told a lie?",
         body: `Move into Way of the Master. When they see their own guilt, the cross offers full forgiveness, including for abortion ([[1 John 1:9]]).`,
         verses: ["1 John 1:9"],
         branches: [

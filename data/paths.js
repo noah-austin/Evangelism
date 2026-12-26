@@ -199,7 +199,7 @@ DATA.paths = [
   {
     id: "romans-road",
     title: "Romans Road",
-    sources: ["Classic"],
+    sources: [],
     summary: `A backup path: five verses, all from Romans. Easy to memorize and to walk through with an open Bible.`,
     numbered: true,
     parts: [

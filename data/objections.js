@@ -83,7 +83,7 @@ Let's try it. Have you ever told a lie? Stolen anything, even something small? U
 
 **Bridge to the gospel:** Once they admit guilt, move to judgment and the cross ({{Way of the Master|paths/way-of-the-master/3}}).`,
     verses: ["Proverbs 20:6", "Romans 3:23", "Isaiah 64:6", "Romans 3:20"],
-    related: ["paths/way-of-the-master"],
+    related: ["objections/nobody-perfect", "objections/god-knows-heart", "objections/just-be-decent", "objections/what-is-sin", "paths/way-of-the-master"],
   },
   {
     id: "what-is-sin",
@@ -130,7 +130,7 @@ Sin is serious because it's against a holy God, and it separates us from Him. Th
 
 **Bridge to the gospel:** After they admit guilt, share the cross: Jesus, who knew no sin, became sin for us ([[2 Corinthians 5:21]]).`,
     verses: ["1 John 3:4", "Romans 3:23", "James 4:17", "Isaiah 59:2", "Romans 6:23"],
-    related: ["objections/good-person", "paths/way-of-the-master"],
+    related: ["objections/good-person", "objections/judged-by", "objections/adams-sin", "paths/way-of-the-master"],
   },
   {
     id: "trust-christ",
@@ -238,7 +238,7 @@ The Ten Commandments are the clearest summary of that standard, like a mirror th
 
 **Bridge to the gospel:** Go to the Law questions ({{Way of the Master|paths/way-of-the-master/3}}).`,
     verses: ["Revelation 20:12", "Matthew 12:36", "1 Corinthians 4:5", "Romans 2:15", "John 3:18"],
-    related: ["objections/what-is-sin", "paths/way-of-the-master"],
+    related: ["objections/what-is-sin", "objections/sheep-goats", "paths/way-of-the-master"],
   },
 
   {
@@ -288,7 +288,7 @@ And saying “all religions lead to God” takes a side too. It says every relig
 
 **Bridge to the gospel:** Set other religions aside: “Let's talk about you. Do you think you're a good person?” ({{Way of the Master|paths/way-of-the-master/2}})`,
     verses: ["John 14:6", "Acts 4:12", "Ephesians 2:8-9"],
-    related: ["skills/columbo", "skills/suicide", "evidence/trilemma"],
+    related: ["objections/sincere-religions", "objections/western-religion", "skills/columbo", "skills/suicide", "evidence/trilemma"],
   },
 
   // --- The Gospel & Salvation ---
@@ -377,7 +377,7 @@ Paul persecuted Christians and called himself the worst of sinners, yet God save
 
 **Bridge to the gospel:** Lead them to repent and trust ({{Way of the Master|paths/way-of-the-master/7}}).`,
     verses: ["1 Timothy 1:15", "Isaiah 1:18", "Luke 23:42-43", "John 6:37", "1 John 1:9"],
-    related: ["paths/way-of-the-master"],
+    related: ["objections/murderer-repents", "paths/way-of-the-master"],
   },
 
   {
@@ -424,7 +424,7 @@ Hell isn't unfair. It's justice. What's “unfair” is grace: Jesus took the pu
 
 **Bridge to the gospel:** “No one has to go. God has provided a way out.” ({{Way of the Master|paths/way-of-the-master/2}})`,
     verses: ["Revelation 20:12", "Hebrews 4:13", "Matthew 10:28", "Psalm 7:11", "Ezekiel 33:11", "John 3:16"],
-    related: ["paths/way-of-the-master", "objections/god-will-forgive"],
+    related: ["paths/way-of-the-master", "objections/god-will-forgive", "objections/no-hell", "objections/same-as-murderer", "objections/death-pays"],
   },
   {
     id: "same-as-murderer",
@@ -470,7 +470,7 @@ But breaking one law still makes you a lawbreaker. A shoplifter isn't a murderer
 
 **Bridge to the gospel:** “None of us are innocent. That's why we need a Savior who paid our fine.” ({{Way of the Master|paths/way-of-the-master/6}})`,
     verses: ["Luke 12:47-48", "James 2:10", "Ezekiel 18:4", "Revelation 20:12"],
-    related: ["objections/hell-unfair", "objections/good-person"],
+    related: ["objections/hell-unfair", "objections/good-person", "objections/murderer-repents"],
   },
   {
     id: "ot-vs-nt-god",
@@ -662,7 +662,7 @@ Many people die every day who planned to get right with God later.
 
 **Wrapping up:** See {{Wrapping up|openers/wrapping-up}}, and point them back to repent and trust ({{Way of the Master|paths/way-of-the-master/7}}).`,
     verses: ["Proverbs 27:1", "James 4:14", "Luke 12:20", "2 Corinthians 6:2", "2 Peter 3:9"],
-    related: ["paths/way-of-the-master", "openers/wrapping-up"],
+    related: ["objections/take-my-chances", "paths/way-of-the-master", "openers/wrapping-up"],
   },
   {
     id: "happy-as-i-am",
@@ -698,7 +698,7 @@ Jesus asked what it profits a man to gain the whole world and lose his soul. Eve
 
 **Bridge to the gospel:** “Can I ask you a few questions to see if you'd pass God's standard?” ({{Way of the Master|paths/way-of-the-master/2}})`,
     verses: ["Mark 8:36", "Luke 12:20", "Hebrews 9:27", "Ecclesiastes 3:11"],
-    related: ["objections/think-later", "paths/way-of-the-master"],
+    related: ["objections/think-later", "objections/spiritual-not-religious", "objections/jesus-wants-me-happy", "objections/good-life", "paths/way-of-the-master"],
   },
   {
     id: "jesus-wants-me-happy",
@@ -841,7 +841,7 @@ But God gives real rewards: His presence, peace that doesn't depend on circumsta
 
 **Bridge to the gospel:** “The real question isn't an easy life. It's whether you're ready to face God.” ({{Way of the Master|paths/way-of-the-master/2}})`,
     verses: ["John 16:33", "2 Timothy 3:12", "Romans 8:28", "2 Corinthians 4:17", "Matthew 6:19-20"],
-    related: ["objections/happy-as-i-am", "objections/suffering"],
+    related: ["objections/happy-as-i-am", "objections/suffering", "objections/jesus-wants-me-happy"],
   },
   {
     id: "living-in-sin",
@@ -885,7 +885,7 @@ A believer can stumble, even often, but hates the sin, fights it, and confesses 
 
 **Bridge to the gospel:** “Repentance and faith go together. Have you ever turned from your sin and trusted Jesus?” ({{Way of the Master|paths/way-of-the-master/2}})`,
     verses: ["Mark 1:15", "Galatians 5:19-21", "1 John 3:9", "1 John 1:8", "2 Corinthians 13:5"],
-    related: ["convictions/eternal-security", "convictions/homosexuality"],
+    related: ["objections/faith-and-works", "convictions/eternal-security", "convictions/homosexuality"],
   },
 
   {
@@ -941,7 +941,7 @@ Jesus' “Lord, Lord” warning is the same point. Those people talked about Jes
 
 **Bridge to the gospel:** “If works could save us, Jesus didn't need to die. Can I show you why He did?” ({{Way of the Master|paths/way-of-the-master/2}})`,
     verses: ["Romans 3:28", "James 2:24", "Ephesians 2:8-9", "Ephesians 2:10", "Romans 4:4-5", "James 2:17", "James 2:19", "Matthew 7:21-23"],
-    related: ["objections/living-in-sin", "objections/good-person", "objections/paul-vs-jesus", "objections/sheep-goats"],
+    related: ["objections/living-in-sin", "objections/good-person", "objections/paul-vs-jesus", "objections/sheep-goats", "objections/trust-christ"],
   },
   {
     id: "spiritual-not-religious",
@@ -982,7 +982,7 @@ But “spiritual” can mean a lot of things. If there's a God who made us, the 
 
 **Bridge to the gospel:** “Spiritual or not, we'll all stand before God. Can I ask you a few questions about that?” ({{Way of the Master|paths/way-of-the-master/2}})`,
     verses: ["Ecclesiastes 3:11", "Ephesians 2:8-9", "Hebrews 9:27", "John 14:6"],
-    related: ["skills/columbo", "paths/way-of-the-master"],
+    related: ["objections/need-church", "objections/christian-label", "objections/happy-as-i-am", "skills/columbo", "paths/way-of-the-master"],
   },
 
   {
@@ -1023,7 +1023,7 @@ The problem isn't whether God exists. It's that we've broken His Law and we're g
 
 **Bridge to the gospel:** Walk through the Law, then the cross. ({{Way of the Master|paths/way-of-the-master/2}})`,
     verses: ["John 17:3", "James 2:19", "Matthew 7:22-23", "John 5:23", "1 John 2:23", "John 14:6"],
-    related: ["paths/way-of-the-master", "objections/good-person", "objections/all-religions"],
+    related: ["paths/way-of-the-master", "objections/good-person", "objections/all-religions", "objections/trust-christ"],
   },
   {
     id: "just-be-decent",
@@ -1155,7 +1155,7 @@ But God hasn't stayed distant. He came and suffered Himself on the cross. And He
 
 **Bridge to the gospel:** Jesus said tragedies are a reminder to be ready ([[Luke 13:4-5]]). “Life is short. If you died today, would you be ready to face God?” ({{Way of the Master|paths/way-of-the-master/2}})`,
     verses: ["Romans 5:12", "Genesis 50:20", "Romans 8:18", "Revelation 21:4", "Luke 13:4-5"],
-    related: ["evidence/moral-law", "paths/way-of-the-master"],
+    related: ["objections/natural-evil", "evidence/moral-law", "paths/way-of-the-master"],
   },
 
   {
@@ -1246,7 +1246,7 @@ The Bible says people actually know God exists but push that knowledge down. You
 
 **Bridge to the gospel:** {{Way of the Master|paths/way-of-the-master/2}}. The issue is usually sin, not evidence.`,
     verses: ["Hebrews 3:4", "Psalm 19:1", "Romans 1:20", "Romans 1:18", "Psalm 14:1"],
-    related: ["worldviews/atheist", "evidence/moral-law", "paths/way-of-the-master"],
+    related: ["objections/science-disproves-god", "objections/who-made-god", "worldviews/atheist", "evidence/moral-law", "paths/way-of-the-master"],
   },
 
   {
@@ -1377,7 +1377,7 @@ But a hypocrite doesn't make Christianity false. If someone uses a counterfeit $
 
 **Bridge to the gospel:** Gently turn it back. Hypocrisy is lying, and lying breaks God's Law. “God won't ask about their sins. He'll ask about yours. Have you ever lied?” ({{Way of the Master|paths/way-of-the-master/2}})`,
     verses: ["Matthew 23:28", "Matthew 7:21", "Romans 3:23"],
-    related: ["paths/way-of-the-master", "objections/hurt-by-church"],
+    related: ["paths/way-of-the-master", "objections/hurt-by-church", "objections/religion-evil"],
   },
   {
     id: "hate-gay",
@@ -1564,7 +1564,7 @@ But Jesus isn't the one who hurt you. He invites the hurting and the worn out to
 
 **Offer a next step:** A healthy church, or reading the Gospel of John on their own.`,
     verses: ["Matthew 11:28", "Psalm 34:18", "John 6:37"],
-    related: ["objections/hypocrites"],
+    related: ["objections/hypocrites", "objections/religion-evil", "objections/need-church"],
   },
 
   {
@@ -1601,8 +1601,9 @@ I'm not saying I'm better than you. I've broken God's Law too. I'm telling you w
 
 **Bridge to the gospel:** “I'm telling you what God says so you can be forgiven, the same way I was.” ({{Way of the Master|paths/way-of-the-master/2}})`,
     verses: ["Matthew 7:1", "Matthew 7:5", "John 7:24"],
-    related: ["skills/suicide", "objections/morality-relative", "paths/way-of-the-master"],
-  },  {
+    related: ["skills/suicide", "objections/morality-relative", "objections/affirming-sin", "paths/way-of-the-master"],
+  },
+  {
     id: "religion-evil",
     category: "Church & Christians",
     title: "Religion is man-made and evil",
@@ -1645,7 +1646,7 @@ But every man-made religion says “do this to earn God's favor.” The gospel s
 
 **Bridge to the gospel:** “Since we both agree people do evil, can I ask about you? Have you ever lied?” ({{Way of the Master|paths/way-of-the-master/3}})`,
     verses: ["Matthew 23:27-28", "Mark 7:6-7", "Jeremiah 17:9", "James 1:27", "Ephesians 2:8-9"],
-    related: ["objections/hypocrites", "objections/hurt-by-church", "evidence/moral-law", "paths/way-of-the-master"],
+    related: ["objections/hypocrites", "objections/hurt-by-church", "objections/church-man-made", "evidence/moral-law", "paths/way-of-the-master"],
   },
 
 
@@ -1660,7 +1661,7 @@ But every man-made religion says “do this to earn God's favor.” The gospel s
     inBrief: "Thousands of early, widespread manuscripts let scholars reconstruct the original text with great confidence, and no core teaching depends on a disputed passage.",
     tip: "ask who changed it and when. Most can't name an example.",
     otherViews: [
-      { name: "Islam", text: "The Torah and Gospel were revealed by God but later corrupted, and the Quran is the final, preserved revelation." },
+      { name: "Islam", text: "The Torah and Gospel were revealed by God but later corrupted, and the Qur'an is the final, preserved revelation." },
       { name: "Latter-day Saints", text: "The Bible is God's Word as far as it is translated correctly, but plain and precious parts were lost or removed." },
       { name: "Critical scholarship", text: "Some scholars stress the many variants among manuscripts, while still using those manuscripts to reconstruct the earliest text." },
       { name: "Christianity", text: "God has preserved His Word, and the wealth of manuscripts lets the original wording be recovered with confidence." },
@@ -1712,11 +1713,11 @@ Most people have heard the claim but can't name a single example ({{Columbo|skil
 
 **If they say “They edited it to look good”:** “Then why leave in Peter denying Jesus?”
 
-**If they're Muslim:** The Quran tells the people of the Gospel to judge by what God revealed in it (Surah 5:47). Ask when they think the change happened, before or after Muhammad. See {{Muslim|people/muslim}}.
+**If they're Muslim:** The Qur'an tells the people of the Gospel to judge by what God revealed in it (Surah 5:47). Ask when they think the change happened, before or after Muhammad. See {{Muslim|people/muslim}}.
 
 **Bridge to the gospel:** The bigger question isn't whether the Bible was changed. It's whether it's right about them. “‘You shall not lie’ reads the same in every copy. Have you ever lied?” ({{Way of the Master|paths/way-of-the-master/2}})`,
     verses: ["Isaiah 40:8", "Psalm 12:6-7", "Matthew 24:35", "Luke 1:3-4"],
-    related: ["evidence/canon", "objections/translations", "evidence/bible-reliability", "paths/way-of-the-master"],
+    related: ["evidence/canon", "objections/translations", "objections/who-decided-bible", "evidence/bible-reliability", "paths/way-of-the-master"],
   },
   {
     id: "translations",
@@ -1728,7 +1729,7 @@ Most people have heard the claim but can't name a single example ({{Columbo|skil
     inBrief: "Major translations work directly from the Hebrew and Greek; they differ in wording and style but agree on every core teaching.",
     tip: "find out if they've ever compared versions themselves.",
     otherViews: [
-      { name: "Islam", text: "The Quran is truly the Quran only in Arabic; translations are treated as interpretations of its meaning." },
+      { name: "Islam", text: "The Qur'an is truly the Qur'an only in Arabic; translations are treated as interpretations of its meaning." },
       { name: "Christianity", text: "Scripture was meant to be translated, and a faithful translation is still God's Word to its readers." },
     ],
     sources: ["Lee Strobel", "Greg Koukl", "Wes Huff"],
@@ -1863,7 +1864,7 @@ Most people have heard the claim but can't name a book ({{Be Precise|skills/be-p
 
 **Bridge to the gospel:** “Every list includes the Ten Commandments. How have you done with them?” ({{Way of the Master|paths/way-of-the-master/3}})`,
     verses: ["2 Peter 3:16", "1 Timothy 5:18", "Romans 3:2", "Luke 24:44"],
-    related: ["evidence/canon", "objections/bible-changed"],
+    related: ["evidence/canon", "objections/bible-changed", "objections/bible-men"],
   },
   {
     id: "pick-and-choose",
@@ -1907,7 +1908,7 @@ Full breakdown: {{The Law: What Still Applies|evidence/the-law}}.
 
 **Bridge to the gospel:** “You're right that some laws were for a specific time. But the moral law, like don't lie or steal, still applies to all of us. Can I ask how you've done with those?” ({{Way of the Master|paths/way-of-the-master/3}})`,
     verses: ["Matthew 5:17-19", "Colossians 2:16-17", "Mark 7:19", "Romans 13:8-10"],
-    related: ["evidence/the-law", "objections/ot-cruel"],
+    related: ["evidence/the-law", "objections/ot-cruel", "objections/bible-outdated"],
   },
   {
     id: "bible-men",
@@ -1919,7 +1920,7 @@ Full breakdown: {{The Law: What Still Applies|evidence/the-law}}.
     inBrief: "Men wrote the Bible, but God moved them to write what He intended, so it is fully human and fully God's Word.",
     tip: "agree first. Yes, men wrote it.",
     otherViews: [
-      { name: "Islam", text: "The Quran was revealed word for word to Muhammad through the angel Gabriel, without a human author's input." },
+      { name: "Islam", text: "The Qur'an was revealed word for word to Muhammad through the angel Gabriel, without a human author's input." },
       { name: "Secular view", text: "The Bible is a human anthology that reflects the beliefs and cultures of its authors." },
       { name: "Christianity", text: "God spoke through human authors in their own styles, so Scripture is both their words and His." },
     ],
@@ -1956,7 +1957,7 @@ The Bible was written by about 40 authors over roughly 1,500 years, yet it tells
 
 **Bridge to the gospel:** “Your conscience agrees with it. Can I ask you a few of the commandments?” ({{Way of the Master|paths/way-of-the-master/3}})`,
     verses: ["2 Peter 1:20-21", "2 Timothy 3:16", "Romans 2:15"],
-    related: ["evidence/prophecy", "evidence/bible-reliability", "paths/way-of-the-master"],
+    related: ["objections/who-decided-bible", "evidence/prophecy", "evidence/bible-reliability", "paths/way-of-the-master"],
   },
 
   {
@@ -2046,7 +2047,7 @@ And when you look closely, God was not quick to judge. He waited hundreds of yea
     otherViews: [
       { name: "Atheism", text: "The story shows the danger of obeying a supposed divine command against moral conscience." },
       { name: "Judaism", text: "The *Akedah* (binding) is a supreme test of faith, often read as God rejecting the child sacrifice of surrounding nations." },
-      { name: "Islam", text: "The Quran tells a similar story of Abraham's willingness to sacrifice his son, usually understood to be Ishmael; God ransomed him." },
+      { name: "Islam", text: "The Qur'an tells a similar story of Abraham's willingness to sacrifice his son, usually understood to be Ishmael; God ransomed him." },
       { name: "Christianity", text: "A test of faith in God's promise that previews the Father giving His Son, who went willingly." },
     ],
     sources: [],
@@ -2127,7 +2128,7 @@ Some parts of the Bible are hard to understand. But the main message is not: we'
 
 **Bridge to the gospel:** The commandments are clear enough to show us our guilt. “‘You shall not lie’ doesn't need much interpretation. Have you ever lied?” ({{Way of the Master|paths/way-of-the-master/3}})`,
     verses: ["2 Peter 3:16", "2 Timothy 3:16"],
-    related: ["skills/columbo", "paths/way-of-the-master"],
+    related: ["objections/denominations", "skills/columbo", "paths/way-of-the-master"],
   },
 
   // --- JESUS ---
@@ -2178,7 +2179,7 @@ Roman historian Tacitus and Jewish historian Josephus both mention Him. Even wel
 
 **Bridge to the gospel:** “So the real question isn't whether He lived. It's who He was.” ({{Liar, Lunatic, or Lord|evidence/trilemma}}, then {{Way of the Master|paths/way-of-the-master/2}})`,
     verses: ["1 Corinthians 15:3-4", "Luke 1:3-4", "2 Peter 1:16"],
-    related: ["evidence/trilemma", "evidence/resurrection"],
+    related: ["objections/pagan-myths", "evidence/trilemma", "evidence/resurrection"],
   },
 
   {
@@ -2392,7 +2393,7 @@ His enemies understood. At His trial, the high priest called His claim blasphemy
 
 **Bridge to the gospel:** “If He is God, He's the One who will judge us.” ({{Way of the Master|paths/way-of-the-master/2}})`,
     verses: ["Mark 2:5-7", "John 8:58", "John 10:30", "Mark 14:62", "John 20:28"],
-    related: ["evidence/trilemma", "objections/jesus-good-teacher"],
+    related: ["evidence/trilemma", "objections/jesus-good-teacher", "objections/trinity", "objections/yeshua"],
   },
 
   // --- SCIENCE ---
@@ -2414,7 +2415,7 @@ His enemies understood. At His trial, the high priest called His claim blasphemy
     ],
     sources: [],
     oneLiner: "The word isn't there, but the teaching is. One God, three Persons.",
-    askBack: "If the Bible teaches there's one God, and calls the Father, Jesus, and the Spirit God, what would you call that?",
+    askBack: "If there's one God, and the Father, Jesus, and the Spirit are each called God, what would you call that?",
     short: `The word “Trinity” isn't in the Bible, but neither is the word “Bible.” It's a one-word summary of what the Bible teaches.
 
 The Bible says there is only one God. It also calls the Father God, calls Jesus God, and calls the Holy Spirit God. And they talk to each other, so they aren't the same Person. One God, three Persons. That's all the word means.`,
@@ -2500,7 +2501,7 @@ Many of the founders of modern science, like Kepler, Boyle, Newton and Faraday, 
 
 **Bridge to the gospel:** “No experiment can erase a guilty conscience. Can I ask you about the Ten Commandments?” ({{Way of the Master|paths/way-of-the-master/2}})`,
     verses: ["Psalm 19:1", "Romans 1:20", "Genesis 1:1", "Romans 1:18"],
-    related: ["evidence/cosmological", "evidence/fine-tuning", "skills/suicide", "paths/way-of-the-master"],
+    related: ["objections/no-god", "evidence/cosmological", "evidence/fine-tuning", "skills/suicide", "paths/way-of-the-master"],
   },
 
   {
@@ -2551,7 +2552,7 @@ And no theory of biology changes the fact that we've all broken God's Law and wi
 
 **Bridge to the gospel:** Ray Comfort's pivot: “Can I ask you a different question? Do you think you're a good person?” ({{Way of the Master|paths/way-of-the-master/2}})`,
     verses: ["Genesis 1:1", "Romans 1:20", "John 3:19"],
-    related: ["objections/science-disproves-god", "evidence/moral-law", "paths/way-of-the-master"],
+    related: ["objections/science-disproves-god", "objections/dinosaurs-age", "evidence/moral-law", "paths/way-of-the-master"],
   },
   {
     id: "dinosaurs-age",
@@ -2645,7 +2646,7 @@ Saying miracles can't happen assumes there's no God, which is the very question 
 
 **Bridge to the gospel:** The resurrection means a day of judgment is coming ([[Acts 17:30-31]]). “Are you ready for that day?” ({{Way of the Master|paths/way-of-the-master/2}})`,
     verses: ["Genesis 1:1", "1 Corinthians 15:17", "Acts 17:30-31"],
-    related: ["evidence/resurrection", "evidence/cosmological"],
+    related: ["objections/bible-myths", "evidence/resurrection", "evidence/cosmological"],
   },
 
   // --- OTHER RELIGIONS ---
@@ -2916,7 +2917,7 @@ Every answer besides fertilization is an arbitrary line ({{Columbo|skills/columb
 
 **Bridge to the gospel:** If every human being bears God's image, then everyone, including you, will answer to Him. “Can I ask how you'd do by God's standard?” ({{Way of the Master|paths/way-of-the-master/2}})`,
     verses: ["Psalm 139:13", "Jeremiah 1:5", "Luke 1:44", "Genesis 1:27"],
-    related: ["objections/abortion", "skills/columbo"],
+    related: ["objections/abortion", "objections/my-body", "skills/columbo"],
   },
 
   {
@@ -3011,7 +3012,7 @@ If yes, the hard case isn't really their reason ({{Columbo|skills/columbo}}).
 
 **Bridge to the gospel:** God will judge the rapist perfectly. That justice reaches all of us, so we all need mercy. ({{Way of the Master|paths/way-of-the-master/2}})`,
     verses: ["Deuteronomy 24:16", "Genesis 9:6", "Psalm 139:13", "Exodus 23:7"],
-    related: ["objections/abortion", "objections/had-abortion"],
+    related: ["objections/abortion", "objections/had-abortion", "objections/mothers-life"],
   },
 
   {
@@ -3265,7 +3266,7 @@ You're free to disagree, and I'll respect that. I'd just rather tell you and be 
 
 **Bridge to the gospel:** “You're free to disagree. Can I ask you one question? Do you think you're a good person?” ({{Way of the Master|paths/way-of-the-master/2}})`,
     verses: ["Mark 16:15", "Acts 4:19-20", "2 Corinthians 5:14"],
-    related: ["objections/forcing-beliefs", "skills/why-evangelize"],
+    related: ["objections/forcing-beliefs", "objections/not-your-place", "skills/why-evangelize"],
   },
 
   {
@@ -3863,7 +3864,7 @@ The question is: have you truly repented, turned from your sin, and trusted Jesu
 
 **Bridge to the gospel:** If they're unsure, call them to repent and trust today ({{Way of the Master|paths/way-of-the-master/7}}). If they have, give next steps ({{Way of the Master|paths/way-of-the-master/8}}).`,
     verses: ["1 John 5:13", "1 John 5:11-12", "2 Corinthians 13:5", "Matthew 7:21-23", "2 Corinthians 5:17"],
-    related: ["convictions/eternal-security", "people/nominal", "paths/way-of-the-master"],
+    related: ["objections/doubting-salvation", "objections/trust-christ", "convictions/eternal-security", "people/nominal", "paths/way-of-the-master"],
   },
   {
     id: "natural-evil",
@@ -4197,7 +4198,7 @@ Inspiration is the conclusion of this case, not its starting assumption.
 
 **If they say “Show me evidence outside the Bible”:** “Tacitus and Josephus mention Jesus. Archaeology has found Pilate's name in stone.” See {{Has the Bible Been Changed?|evidence/bible-reliability}}.
 
-**If they say “Everyone believes their book”:** “Fair. So let's test this one. Most holy books can't be checked like this.” See {{Why trust the Bible over the Quran or the Book of Mormon?|objections/bible-vs-other-books}}.
+**If they say “Everyone believes their book”:** “Fair. So let's test this one. Most holy books can't be checked like this.” See {{Why trust the Bible over the Qur'an or the Book of Mormon?|objections/bible-vs-other-books}}.
 
 **Bridge to the gospel:** There is a witness that doesn't need a book at all. The conscience already knows lying and stealing are wrong ([[Romans 2:15]]). “Forget the Bible for a second. Have you ever lied?” ({{Way of the Master|paths/way-of-the-master/2}})`,
     verses: ["Luke 1:3-4", "2 Peter 1:16", "1 Corinthians 15:6", "Acts 17:11", "Romans 2:15"],
@@ -4390,7 +4391,7 @@ Often they mean one verse they've heard quoted. Read it in context together ({{C
     tip: "ask what part feels outdated. Lying and greed never go out of date.",
     otherViews: [
       { name: "Secular progressivism", text: "Moral understanding improves over time, so ancient texts should give way to modern values." },
-      { name: "Islam", text: "Earlier Scriptures were real revelations but have been superseded by the Quran as God's final word." },
+      { name: "Islam", text: "Earlier Scriptures were real revelations but have been superseded by the Qur'an as God's final word." },
       { name: "Christianity", text: "God and human nature do not change, so His Word speaks to every generation." },
     ],
     sources: ["Ray Comfort", "Mark Spence", "Living Waters"],
@@ -4430,14 +4431,14 @@ The Bible's main message is about two things that never change: who God is and w
   {
     id: "bible-vs-other-books",
     category: "The Bible",
-    title: "Why trust the Bible over the Quran or the Book of Mormon?",
+    title: "Why trust the Bible over the Qur'an or the Book of Mormon?",
     topic: "The Bible and Other Scriptures",
-    lead: "Many religions have sacred books that claim divine authority. The question is whether there are good reasons to trust the Bible's claims over those of other scriptures such as the Quran and the Book of Mormon.",
+    lead: "Many religions have sacred books that claim divine authority. The question is whether there are good reasons to trust the Bible's claims over those of other scriptures such as the Qur'an and the Book of Mormon.",
     alsoAsked: ["Every religion has a holy book", "Why is your book better than theirs?", "How do you know the Bible is the right one?"],
     inBrief: "The Bible's central claim, the resurrection, was made publicly before many eyewitnesses, and its history, prophecy, and manuscripts can be tested.",
     tip: "be respectful of the other books. Compare evidence, not insults.",
     otherViews: [
-      { name: "Islam", text: "The Quran was revealed to Muhammad through the angel Gabriel and is God's final, perfectly preserved word, confirmed by its unmatched beauty." },
+      { name: "Islam", text: "The Qur'an was revealed to Muhammad through the angel Gabriel and is God's final, perfectly preserved word, confirmed by its unmatched beauty." },
       { name: "Latter-day Saints", text: "The Book of Mormon is another testament of Jesus Christ, translated by Joseph Smith, and confirmed by the witness of the Holy Spirit in prayer." },
       { name: "Skeptics", text: "All holy books are human products, and none has better claim to divine authority than the others." },
       { name: "Christianity", text: "God revealed Himself publicly in history, through many witnesses, culminating in the risen Jesus." },
@@ -4450,7 +4451,7 @@ The Bible's main message is about two things that never change: who God is and w
 The Bible is different. It's many authors over many centuries, and its central claim happened in public: Jesus was crucified and rose again in Jerusalem, and hundreds of people saw Him alive. The authorities could have shown His body. They didn't. That's something you can investigate.`,
     deep: `**The question:** Many sacred texts claim divine authority. Comparing them involves asking what each claims and whether those claims can be tested.
 
-**The Quran:** Muslims believe the Quran was revealed to Muhammad through the angel Gabriel over about 23 years (AD 610 to 632) and compiled into a standard text in the decades after his death. Muslims often point to its literary excellence as a sign of its divine origin. It was given about six centuries after Jesus, and it denies that Jesus was crucified (Surah 4:157), while first-century sources, including non-Christian ones such as Tacitus and Josephus, report His crucifixion. The Quran also affirms the earlier Scriptures (Surah 5:47). See {{Muslim|people/muslim}}.
+**The Qur'an:** Muslims believe the Qur'an was revealed to Muhammad through the angel Gabriel over about 23 years (AD 610 to 632) and compiled into a standard text in the decades after his death. Muslims often point to its literary excellence as a sign of its divine origin. It was given about six centuries after Jesus, and it denies that Jesus was crucified (Surah 4:157), while first-century sources, including non-Christian ones such as Tacitus and Josephus, report His crucifixion. The Qur'an also affirms the earlier Scriptures (Surah 5:47). See {{Muslim|people/muslim}}.
 
 **The Book of Mormon:** Latter-day Saints believe Joseph Smith translated it from golden plates shown to him by the angel Moroni, publishing it in 1830. Two groups of witnesses (the Three and the Eight) signed statements that they saw the plates; the plates themselves are said to have been returned to the angel. The book describes nations, cities, and wars in the ancient Americas, but no Book of Mormon city or people has been identified by mainstream archaeology. Latter-day Saints are invited to confirm it by prayer (Moroni 10:4). See {{Mormon|people/mormon}}.
 
@@ -4472,7 +4473,7 @@ The Bible is different. It's many authors over many centuries, and its central c
 - “Can anyone check what happened to Muhammad in the cave?”
 - “Could the authorities in Jerusalem have stopped Christianity by showing the body?”
 
-**If they're Muslim:** Don't insult Muhammad or the Quran. Ask: “The Quran says the Gospel came from God. When was it changed?” See {{Muslim|people/muslim}}.
+**If they're Muslim:** Don't insult Muhammad or the Qur'an. Ask: “The Qur'an says the Gospel came from God. When was it changed?” See {{Muslim|people/muslim}}.
 
 **If they're LDS:** Be kind and define terms. If they mention a burning in the bosom: “Feelings can mislead. How do we test them?” See {{Mormon|people/mormon}}.
 
@@ -4700,7 +4701,7 @@ There is “one Lord, one faith, one baptism” ([[Ephesians 4:4-6]]).
 
 **Bridge to the gospel:** “The real question isn't which denomination, but whether you know Jesus. Can I ask what you're trusting in?” ({{Way of the Master|paths/way-of-the-master/2}})`,
     verses: ["1 Corinthians 1:10", "John 17:21", "Ephesians 4:4-6", "Romans 14:5"],
-    related: ["objections/need-church", "objections/bible-interpretation", "objections/hypocrites"],
+    related: ["objections/need-church", "objections/bible-interpretation", "objections/hypocrites", "objections/church-middleman"],
   },
 
   {
@@ -4803,7 +4804,7 @@ But Jesus started the church Himself, and the Bible tells believers not to stop 
 
 **Bridge to the gospel:** The deeper question is whether they know Jesus at all. “What are you trusting in to get to heaven?” ({{Way of the Master|paths/way-of-the-master/2}})`,
     verses: ["1 Timothy 2:5", "Matthew 16:18", "Hebrews 10:24-25", "Ephesians 4:11-12", "Ephesians 5:25"],
-    related: ["objections/church-man-made", "objections/church-middleman", "objections/hurt-by-church", "objections/hypocrites", "objections/denominations", "people/jesus-not-religion"],
+    related: ["objections/church-man-made", "objections/church-middleman", "objections/hurt-by-church", "objections/hypocrites", "objections/denominations", "objections/spiritual-not-religious", "people/jesus-not-religion"],
   },
 
   {
@@ -4937,7 +4938,7 @@ But church wasn't man's idea. Jesus said, “I will build My church”. He bough
 
 **Bridge to the gospel:** “The church is people Jesus saved. Do you know how He saves someone?” ({{Way of the Master|paths/way-of-the-master/2}})`,
     verses: ["Matthew 16:18", "Acts 20:28", "Ephesians 5:25", "Acts 2:42", "Hebrews 10:24-25", "1 Corinthians 12:7", "John 13:35", "Luke 4:16", "Acts 14:23", "Luke 23:43"],
-    related: ["objections/need-church", "objections/church-middleman", "objections/hurt-by-church", "objections/christian-label", "people/jesus-not-religion", "convictions/church"],
+    related: ["objections/need-church", "objections/church-middleman", "objections/hurt-by-church", "objections/christian-label", "objections/religion-evil", "people/jesus-not-religion", "convictions/church"],
   },
   {
     id: "christian-label",
@@ -4999,7 +5000,7 @@ But the name comes from the Bible. The disciples were first called Christians in
 
 **Bridge to the gospel:** “The real question isn't what we call ourselves. It's whether we belong to Him. How would you know?” ({{What does it mean to trust Christ?|objections/trust-christ}})`,
     verses: ["Acts 11:26", "Acts 26:28", "1 Peter 4:16", "Acts 9:2", "Acts 24:14", "Matthew 7:21", "Mark 8:38"],
-    related: ["objections/church-man-made", "objections/trust-christ", "people/jesus-not-religion", "people/nominal"],
+    related: ["objections/church-man-made", "objections/trust-christ", "objections/spiritual-not-religious", "people/jesus-not-religion", "people/nominal"],
   },
   {
     id: "sheep-goats",
@@ -5053,6 +5054,6 @@ Their works show who they already were. Elsewhere Jesus says whoever hears His w
 
 **Bridge to the gospel:** “None of us has kept that list perfectly. That's why we need Someone who did.” ({{Way of the Master|paths/way-of-the-master/2}})`,
     verses: ["Matthew 25:34-40", "John 5:24", "Ephesians 2:8-9", "James 2:24", "Acts 11:14"],
-    related: ["objections/good-person", "objections/just-be-decent", "objections/judged-by"],
+    related: ["objections/good-person", "objections/just-be-decent", "objections/judged-by", "objections/faith-and-works"],
   },
 ];

@@ -241,7 +241,7 @@ Assurance comes from a changed life and trust in Christ, not from having said ce
   {
     id: "family",
     title: "Family",
-    sources: ["Personal"],
+    sources: [],
     summary: `Often the hardest people to talk to, because they know you best. Your life speaks first.`,
     parts: [
       {
