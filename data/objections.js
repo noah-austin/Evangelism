@@ -701,6 +701,56 @@ Jesus asked what it profits a man to gain the whole world and lose his soul. Eve
     related: ["objections/think-later", "paths/way-of-the-master"],
   },
   {
+    id: "jesus-wants-me-happy",
+    category: "The Gospel & Salvation",
+    title: "Jesus just wants me to be happy",
+    topic: "Happiness and God's Purpose",
+    lead: "Many people believe God's main goal for their life is their happiness, so anything that makes them happy must have His approval. The Bible describes a God who gives real joy but whose purpose is to make people holy, like His Son.",
+    alsoAsked: ["God wants me to be happy", "A loving God wouldn't want me to be miserable", "If it makes me happy, how can it be wrong?", "God just wants us to love each other and be happy"],
+    inBrief: "God gives joy, but His goal is holiness, not our happiness on our terms. What makes us happy can still be sin, and happiness now doesn't settle Judgment Day.",
+    tip: "agree that God is good and gives joy. Then ask where Jesus said this.",
+    otherViews: [
+      { name: "Popular spirituality", text: "God, or the universe, wants each person to be happy and fulfilled; whatever brings fulfillment is good." },
+      { name: "Prosperity teaching", text: "God wants believers healthy, wealthy, and happy, and faith unlocks those blessings." },
+      { name: "Historic Christianity", text: "God's purpose is to make His people holy, conformed to Christ. Joy is real and lasting, but it is found in Him, often through hardship." },
+    ],
+    sources: [],
+    oneLiner: "God does give joy. But His goal is to make us holy, not just happy.",
+    askBack: "Where does Jesus say that?",
+    short: `God is good, and He does give joy. But Jesus never said His goal was our happiness. He said, “deny yourself, take up your cross, and follow Me.”
+
+God's goal is to make us like His Son. Sometimes that means telling us no, like a good father. And what makes us happy can still be wrong. The real question isn't “Am I happy?” It's “Am I right with God?”`,
+    deep: `**The claim:** God's highest goal is personal happiness, so anything that makes a person happy has His approval. The claim is often used to justify a relationship or choice the Bible calls sin.
+
+**What's true in it:** God is good and gives real joy. “In Your presence is fullness of joy; In Your right hand there are pleasures forever” ([[Psalm 16:11]]). Jesus spoke “so that My joy may be in you, and that your joy may be made full” ([[John 15:11]]). He gives the desires of the heart to those who first “Delight yourself in the LORD” ([[Psalm 37:4]]). The joy comes from Him, not apart from Him.
+
+**God's stated purpose:** Scripture says God works all things together for good so that His people would be “conformed to the image of His Son” ([[Romans 8:28-29]]). He commands, “You shall be holy, for I am holy” ([[1 Peter 1:15-16]]). He disciplines His children “for our good, so that we may share His holiness,” even though discipline “for the moment seems not to be joyful, but sorrowful” ([[Hebrews 12:10-11]]).
+
+**What Jesus actually said:** “If anyone wishes to come after Me, he must deny himself, and take up his cross and follow Me” ([[Matthew 16:24-25]]). “In the world you have tribulation, but take courage; I have overcome the world” ([[John 16:33]]). Trials are part of growth: “Consider it all joy... when you encounter various trials” ([[James 1:2-4]]).
+
+**Happiness and joy:** Happiness rises and falls with circumstances. Biblical joy and contentment rest on God. Paul had “learned to be content in whatever circumstances I am,” in plenty or in need ([[Philippians 4:11-12]]).
+
+**Feelings as a guide:** The heart “is more deceitful than all else” ([[Jeremiah 17:9]]), and “There is a way which seems right to a man, But its end is the way of death” ([[Proverbs 14:12]]). Paul warned of a time when people would gather teachers “in accordance to their own desires” ([[2 Timothy 4:3-4]]).
+
+**The eternal question:** Happiness in this life cannot settle what happens after it. “For what does it profit a man to gain the whole world, and forfeit his soul?” ([[Mark 8:36]]). See {{I'm happy as I am|objections/happy-as-i-am}}.`,
+    talk: `**How to say it:** Agree first: “God is good, and He does give joy.” Then ask where the idea comes from.
+
+**Questions to ask:**
+- “Where does Jesus say that?”
+- “What if something that makes you happy is something God calls wrong?”
+- “Would a good father give his kids whatever makes them happy?”
+
+**If they say “A loving God wouldn't want me miserable”:** “He doesn't. But love sometimes says no. A good parent doesn't let a kid eat candy for dinner every night.”
+
+**If they say “If it makes me happy, how can it be wrong?”:** “Lots of things make people happy for a while and still hurt them. Our feelings aren't a safe guide.” ([[Jeremiah 17:9]])
+
+**If it's about a relationship or lifestyle:** Stay calm and don't single out their sin. “The question isn't whether it makes me happy. It's whether God says it's right. That goes for me too.”
+
+**Bridge to the gospel:** “Happiness now won't help on Judgment Day. Can I ask you a few questions to see if you'd be innocent or guilty?” ({{Way of the Master|paths/way-of-the-master/2}})`,
+    verses: ["Romans 8:28-29", "1 Peter 1:15-16", "Matthew 16:24-25", "Hebrews 12:10-11", "Psalm 16:11", "Mark 8:36"],
+    related: ["objections/happy-as-i-am", "objections/good-life", "paths/way-of-the-master"],
+  },
+  {
     id: "meaning-of-life",
     category: "The Gospel & Salvation",
     title: "What is the meaning of life?",
@@ -2185,6 +2235,61 @@ The only other option is that He was telling the truth. And then we have to do w
     related: ["evidence/trilemma", "objections/jesus-not-god", "paths/way-of-the-master"],
   },
 
+  {
+    id: "jesus-immigrant",
+    category: "Jesus",
+    title: "Jesus was an immigrant",
+    topic: "Jesus, Refugees, and Immigration",
+    lead: "The claim that Jesus was an immigrant or refugee is usually raised in debates about immigration policy. It draws on the account of Jesus' family fleeing to Egypt when He was a child.",
+    alsoAsked: ["Jesus was a refugee", "Jesus would welcome everyone at the border", "Mary and Joseph were undocumented", "Christians should support open borders"],
+    inBrief: "As a child Jesus was briefly a refugee in Egypt, and the Bible commands love for foreigners. But that alone doesn't settle a government's immigration policy, and the greater story is that He came from heaven to save sinners.",
+    tip: "ask what they mean and what they think follows from it. Don't let it become a political fight.",
+    otherViews: [
+      { name: "Progressive view", text: "Jesus' time in Egypt identifies Him with migrants and refugees, so Christians should support generous or open immigration policies." },
+      { name: "Conservative view", text: "Scripture commands kindness to foreigners but also affirms nations, borders, and the rule of law, so Christians can support enforced immigration laws." },
+      { name: "Historic Christianity", text: "Christians are called to love the stranger personally and to honor governing authorities. Specific immigration policy is a matter where faithful Christians can disagree." },
+    ],
+    sources: [],
+    oneLiner: "He was a refugee as a child, briefly. But the bigger story is He came from heaven.",
+    askBack: "What do you mean by immigrant, and what do you think follows from that?",
+    short: `There's some truth in it. When Jesus was a baby, His family fled to Egypt to escape King Herod, then came back after Herod died. That's a refugee story, and the Bible does tell us to love foreigners.
+
+But Jesus spent His life among His own people in Israel. And the bigger story is that He left heaven to come here. He came to save sinners, including you and me.`,
+    deep: `**The claim:** Jesus was an immigrant or refugee, so Christians should support a particular immigration policy, usually more open borders.
+
+**What happened:** Jesus was born in Bethlehem to Jewish parents from Nazareth, who traveled there for the Roman census ([[Luke 2:4]]). When Herod sought to kill the child, an angel told Joseph to flee to Egypt, and the family stayed until Herod died ([[Matthew 2:13-15]]). Then they returned to the land of Israel ([[Matthew 2:19-21]]). Calling the family refugees during that time is fair.
+
+**Important context:**
+- The stay was temporary, with a plan to return.
+- Both Judea and Egypt were under Roman rule, so no modern national border was crossed. Egypt also had a large Jewish community.
+- For the rest of His life Jesus lived as a Jew among His own people: “He came to His own” ([[John 1:11]]).
+
+**What the Bible commands about foreigners:** Israel was told, “The stranger who resides with you shall be to you as the native among you, and you shall love him as yourself, for you were aliens in the land of Egypt” ([[Leviticus 19:33-34]]). God “shows His love for the alien by giving him food and clothing. So show your love for the alien” ([[Deuteronomy 10:18-19]]). These are real commands to treat foreigners with justice and kindness.
+
+**Law and order also matter:** The same law said, “There is to be one law and one ordinance for you and for the alien who sojourns with you” ([[Numbers 15:15-16]]). Foreigners living in Israel lived under its law. The New Testament teaches that governing authorities are established by God ([[Romans 13:1]]).
+
+**Matthew 25:** Jesus said, “I was a stranger, and you invited Me in” ([[Matthew 25:35]]), and that what is done “to one of these brothers of Mine” is done to Him ([[Matthew 25:40]]). Many interpreters read “brothers of Mine” as Jesus' followers; others read it as anyone in need. Either way, it is a call to personal compassion, not a statement about government border policy.
+
+**Personal duty and public policy:** Scripture clearly commands individuals to love the stranger. How a nation should write and enforce immigration law is a question of wisdom, and Christians who take the Bible seriously reach different conclusions.
+
+**The greater journey:** Jesus, “although He existed in the form of God... emptied Himself, taking the form of a bond-servant, and being made in the likeness of men” ([[Philippians 2:6-7]]). “Though He was rich, yet for your sake He became poor” ([[2 Corinthians 8:9]]). He came “to seek and to save that which was lost” ([[Luke 19:10]]). His followers are now “aliens and strangers” in this world ([[1 Peter 2:11]]), whose “citizenship is in heaven” ([[Philippians 3:20]]).`,
+    talk: `**How to say it:** Agree with what's true: “He was a refugee as a child, and the Bible says to love foreigners.” Then clarify. ({{Be Precise|skills/be-precise}})
+
+**Questions to ask:**
+- “What do you mean by immigrant?”
+- “What do you think follows from that?”
+- “Does the Bible say anything about how governments should handle it?”
+
+**If they say “So Christians should support open borders”:** “The Bible tells me to love foreigners personally. It also says governments have a role. Christians disagree on the best policy.”
+
+**If they quote Matthew 25:35:** “I agree we should help strangers in need. That's personal compassion. It doesn't spell out a nation's border law.”
+
+**Don't take the political bait:** You don't need to win an immigration debate. Steer to what matters most.
+
+**Bridge to the gospel:** “The bigger story is that Jesus left heaven and came here. Do you know why He came?” Then: “He came to save sinners. Can I ask you a few questions?” ({{Way of the Master|paths/way-of-the-master/2}})`,
+    verses: ["Matthew 2:13-15", "John 1:11", "Leviticus 19:33-34", "Numbers 15:15-16", "Romans 13:1", "Philippians 2:6-7", "Luke 19:10"],
+    related: ["skills/be-precise", "objections/jesus-good-teacher", "paths/way-of-the-master"],
+  },
   {
     id: "resurrection-myth",
     category: "Jesus",
