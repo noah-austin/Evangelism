@@ -190,7 +190,7 @@ main { max-width: 720px; margin: 0 auto; padding: 14px 16px calc(48px + env(safe
   flex: none; width: 28px; height: 28px; border-radius: 50%; background: var(--accent); color: var(--card);
   display: inline-flex; align-items: center; justify-content: center; font-size: 0.85rem; font-weight: 800;
 }
-.part.flash { animation: flash 1.8s ease-out; }
+.part.flash, .claim-card.flash { animation: flash 1.8s ease-out; }
 @keyframes flash { 0% { box-shadow: 0 0 0 3px var(--accent); } 100% { box-shadow: 0 0 0 3px transparent; } }
 
 .branches { display: flex; flex-direction: column; gap: 6px; margin: 8px 0 10px; }
@@ -266,9 +266,12 @@ body.live-mode main { padding-bottom: calc(110px + env(safe-area-inset-bottom));
 .live-top { display: flex; flex-direction: column; gap: 8px; margin: 2px 0 6px; }
 .live-count { font-size: 0.8rem; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em; }
 .dots { display: flex; gap: 6px; }
-.dot { flex: 1; height: 6px; border-radius: 3px; background: var(--line); }
-.dot.done { background: var(--accent); opacity: 0.45; }
-.dot.on { background: var(--accent); }
+.dots { margin: -9px 0; }
+/* Thin bar, tall tap target */
+.dot { flex: 1; height: 28px; display: flex; align-items: center; }
+.dot::before { content: ""; flex: 1; height: 6px; border-radius: 3px; background: var(--line); }
+.dot.done::before { background: var(--accent); opacity: 0.45; }
+.dot.on::before { background: var(--accent); }
 .live-title { font-size: 1.7rem; line-height: 1.2; margin: 10px 0 6px; letter-spacing: -0.01em; }
 .live .say.big, .live .ask.big { font-size: 1.3rem; line-height: 1.4; }
 .responses { display: flex; flex-direction: column; gap: 8px; }
@@ -443,7 +446,8 @@ a.seg { display: block; text-align: center; text-decoration: none; color: inheri
 .item-head + .segs, .sources + .segs { margin: 4px 0 16px; }
 .claim-card { margin-bottom: 10px; padding-bottom: 12px; }
 .claim-card .row-title { margin: 0 0 8px; }
-.claim-card .row-sub { margin: 6px 0 0; }
+.claim-card .claim-why { margin: 6px 0 0; font-size: 0.88rem; color: var(--muted); line-height: 1.4; }
+.claim-card .claim-more { display: inline-block; margin-top: 6px; padding: 6px 0; font-size: 0.9rem; }
 .nav-row.resume { background: var(--card); border: 1px solid var(--line); border-radius: 14px; margin: 0 0 14px; }
 .nav-row.resume .row-sub { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.04em; }
 .row[hidden] { display: none; }
@@ -545,3 +549,16 @@ a.seg { display: flex; align-items: center; justify-content: center; gap: 7px; }
 .bo-tile.wrong { border-color: var(--accent); background: var(--accent-bg); animation: bo-shake 0.3s; }
 @keyframes bo-shake { 25% { transform: translateX(-4px); } 75% { transform: translateX(4px); } }
 @media (prefers-reduced-motion: reduce) { .bo-tile.wrong { animation: none; } }
+
+/* Keep the page still while a verse sheet is open */
+body.sheet-lock { overflow: hidden; }
+
+/* Home: field tools right under search */
+.field-strip { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin: 0 0 14px; }
+.field-tile {
+  display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 10px 4px; min-height: 76px;
+  background: var(--card); border: 1px solid var(--line); border-radius: 14px; box-shadow: var(--shadow);
+  color: var(--text); text-decoration: none; font-size: 0.78rem; font-weight: 650; text-align: center; line-height: 1.2;
+}
+.field-tile:active { background: var(--chip); }
+.field-tile .tile-icon { width: 36px; height: 36px; }

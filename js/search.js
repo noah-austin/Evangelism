@@ -1,7 +1,7 @@
 // Forgiving search for the whole site.
 // - Ignores filler words ("why does God allow suffering" searches god, allow, suffering).
 // - Matches word endings loosely (suffering = suffer = suffers), word starts while typing,
-//   one-letter typos, and common synonyms (gay = homosexuality, LDS = Mormon).
+//   one-letter typos (words of 5+ letters), and common synonyms (gay = homosexuality, LDS = Mormon).
 // - Ranks by where the words appear: title, then other phrasings, then summaries, then body.
 // - Reads Bible references like "jn 3 16" or "1 cor 15".
 (function () {
@@ -13,7 +13,9 @@
       "there here what whats why how who whom which when where whos can could would should will shall may might must " +
       "just really very also any some all say says said tell told show explain mean means meaning " +
       "know think thing things get got let lets want anything something someone people person " +
-      "verse verses bible says passage").split(" ")
+      "verse verses bible says passage " +
+      // contractions typed without the apostrophe
+      "dont doesnt didnt isnt arent wasnt werent cant couldnt wont wouldnt shouldnt aint ive youre theyre").split(" ")
   );
   // Words that stay even though they look like filler, because they carry meaning in this site.
   const KEEP = new Set(["no", "not", "never", "god", "who", "all", "only", "one", "good", "bad", "evil", "bible", "people", "person"]);
@@ -61,6 +63,9 @@
     "christian christians christianity",
     "jesus christ messiah",
     "spirit ghost",
+    "predestination predestine predestined election elect calvinism calvinist sovereignty",
+    "porn pornography lust",
+    "die dies died death dead dying afterlife",
     "ot old",
     "nt new",
   ];
@@ -138,7 +143,8 @@
           }
         }
       }
-      if (term.length >= 4 && !vocab.has(term)) {
+      // Typo matching only for longer words: short ones ("weed") hit too many real words
+      if (term.length >= 5 && !vocab.has(term)) {
         for (const v of vlist) {
           if (!m.has(v) && v[0] === term[0] && near(term, v)) {
             m.set(v, 0.6);

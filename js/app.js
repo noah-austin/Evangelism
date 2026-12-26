@@ -7,6 +7,7 @@
   const backLabel = document.getElementById("back-label");
   const navTitle = document.getElementById("nav-title");
   const homeBtn = document.getElementById("home-btn");
+  const searchBtn = document.getElementById("search-btn");
   const sheet = document.getElementById("sheet");
   const sheetBackdrop = document.getElementById("sheet-backdrop");
 
@@ -293,8 +294,22 @@
       renderHomeBody();
     });
     renderHomeBody();
+    if (focusSearch) { focusSearch = false; input.focus(); }
     return { title: "Home" };
   }
+  // Top-bar search and Home start fresh, with an empty search box
+  let focusSearch = false;
+  function clearSearch() {
+    lastQuery = "";
+    sessionStorage.removeItem("q");
+  }
+  searchBtn.addEventListener("click", () => {
+    clearSearch();
+    focusSearch = true;
+    if (location.hash === "#/" || !location.hash) pageHome();
+    else location.hash = "#/";
+  });
+  homeBtn.addEventListener("click", clearSearch);
   function countLabel(s) {
     if (s.id === "verses") return String(D.verses.length);
     if (s.id === "answers") return String(D.objections.length + (D.claims || []).length);
@@ -316,7 +331,15 @@
     const last = store.get("lastItem", null);
     const mix = deckCards("mix", "Today");
     const today = store.get("todayDone", {})[new Date().toDateString()] || 0;
+    const fieldTile = (href, icon, label) => `<a class="field-tile" href="${href}"><span class="tile-icon">${svg(icon, 22)}</span><span>${esc(label)}</span></a>`;
     body.innerHTML = `
+      <h2 class="section-label">In the field</h2>
+      <div class="field-strip">
+        ${fieldTile("#/live/way-of-the-master/1", ICON.live, "Conversation")}
+        ${fieldTile("#/cheat", ICON.cheat, "Cheat Sheet")}
+        ${fieldTile("#/favorites", ICON.star, "Favorites")}
+        ${fieldTile(`#/openers/${(D.openers[0] || {}).id || ""}`, ICON.openers, "Openers")}
+      </div>
       <a class="hero" href="#/practice/mix/Today">
         <span class="hero-icon">${svg(ICON.practice, 26, 2)}</span>
         <span class="row-main"><span class="hero-title">Today's practice</span>
@@ -407,7 +430,9 @@
         entries.push({
           sec: s.id, item,
           title: item.title,
-          alt: [...L(item.alsoAsked), item.topic, item.category, ...(isBook ? [item.author, ...L(item.keyPeople), item.testament + " Testament"] : [])].join(" | "),
+          alt: [...L(item.alsoAsked), item.topic, item.category, ...(isBook ? [item.author, ...L(item.keyPeople), item.testament + " Testament"] : []),
+            // A gospel path's opening line ("What do you think happens after someone dies?")
+            ...(s.id === "paths" && item.parts && item.parts[0] ? [...asList(item.parts[0].say), ...asList(item.parts[0].ask)] : [])].join(" | "),
           key: [item.summary, item.oneLiner, item.inBrief, item.askBack, item.lead, ...(isBook ? [item.theme, item.christ, item.setting] : [])].join("\n"),
           body: [item.short, item.deep, item.talk, item.tip, factsText(item.facts), ...L(item.tips), ...(item.otherViews || []).map((o) => o.name + ": " + o.text),
             partsText(item.parts), ...(item.verses || []), ...(item.sources || []), isBook ? item.keyVerse + " " + item.written : "",
@@ -425,7 +450,7 @@
     return { entries, engine: SiteSearch.create(entries) };
   }
   function claimRow(c) {
-    return row({ href: c.next ? `#/${c.next}` : "#/answers", kicker: c.selfDefeating ? "Claim (self-defeating)" : "Claim",
+    return row({ href: c.next ? `#/${c.next}` : `#/answers/claim/${c.id}`, kicker: c.selfDefeating ? "Claim (self-defeating)" : "Claim",
       title: `“${esc(c.claim)}”`, sub: `Ask: ${plain(asList(c.ask)[0] || "")} ${plain(c.why)}` });
   }
   function gatewayUrl(ref) {
@@ -451,12 +476,13 @@
     // A plain reference shows just the reference matches
     const { results, terms } = ref ? { results: [], terms: [] } : engine.query(q);
     const seen = new Set();
+    const shown = new Set(results.slice(0, 60).filter(({ e }) => e.item).map(({ e }) => `${e.sec}/${e.item.id}`));
     const rows = results.slice(0, 60).map(({ e, bodyOnly }) => {
       if (e.verse) {
         if (ref && SiteSearch.refMatches(e.verse.ref, ref)) return "";
         return verseRow(e.verse, "Verse");
       }
-      if (e.claim) return claimRow(e.claim);
+      if (e.claim) return e.claim.next && shown.has(e.claim.next) ? "" : claimRow(e.claim);
       if (ref && e.sec === "books" && e.item.title === ref.book) return "";
       const item = e.item;
       const sub = bodyOnly ? engine.snippet(plain(e.body), terms) || item.oneLiner || plain(item.summary) : item.oneLiner || plain(item.summary);
@@ -472,7 +498,7 @@
   // Sections whose pages are grouped by their `category` field, in this order
   const CATEGORY_ORDER = {
     objections: D.objectionCategories || [],
-    talking: ["Doubting God", "Other Faiths", "Christians", "Issues"],
+    talking: ["Doubting God", "Other Faiths", "Christians", "Topics"],
     skills: ["Mindset", "Asking Questions", "Sharing the Gospel", "Hard Moments"],
     books: ["Law", "History", "Poetry and Wisdom", "Major Prophets", "Minor Prophets", "Gospels", "Church History", "Paul's Letters", "General Letters", "Prophecy"],
     convictions: ["Scripture & Creation", "Salvation", "Church & Christian Living", "Ethics & Society", "Last Things", "Book Notes"],
@@ -514,10 +540,10 @@
     return { title: s.title };
   }
 
-  function pageAnswers(s) {
+  function pageAnswers(s, claimId) {
     const cats = D.objectionCategories;
-    const claimCard = (c) => `<div class="card claim-card"><p class="row-title">“${esc(c.claim)}”</p>${boxes("ask", "Ask", c.ask)}
-      <p class="row-sub">${inline(c.why)}${c.next ? ` <a class="ilink" href="#/${c.next}">Full answer</a>` : ""}</p></div>`;
+    const claimCard = (c) => `<div class="card claim-card" id="claim-${esc(c.id)}"><p class="row-title">“${esc(c.claim)}”</p>${boxes("ask", "Ask", c.ask)}
+      <p class="claim-why">${inline(c.why)}</p>${c.next ? `<a class="ilink claim-more" href="#/${c.next}">Full answer</a>` : ""}</div>`;
     const groups = [
       ...cats.map((c) => ({ c, html: `<div class="list">${D.objections.filter((o) => o.category === c).map((o) => itemRow("objections", o)).join("")}</div>` })),
       { c: "Self-defeating claims", html: D.claims.filter((c) => c.selfDefeating).map(claimCard).join("") },
@@ -526,7 +552,9 @@
     app.innerHTML = `<h1 class="page-title">${esc(s.title)}</h1><p class="intro">${esc(s.intro)}</p>
       <div class="filters">${groups.map((g, i) => `<button class="filter" data-jump="cat-${i}">${esc(g.c)}</button>`).join("")}</div>
       ${groups.map((g, i) => `<h2 class="section-label" id="cat-${i}">${esc(g.c)}</h2>${g.html}`).join("")}`;
-    return { title: s.title };
+    const scrollTo = claimId ? document.getElementById(`claim-${claimId}`) : null;
+    if (scrollTo) scrollTo.classList.add("flash");
+    return { title: s.title, scrollTo, replaceKey: claimId ? "#/answers" : null };
   }
 
   // One page per group of people, with Background and Conversation tabs
@@ -565,12 +593,16 @@
       }
     } else {
       const tips = splitNotes(w.tips).filter((x) => x.body && x.body.trim());
-      let path = "";
+      let path = "", start = "";
       if (t) {
         pageItem("talking", t.id);
         path = strip(app.innerHTML);
+        // Conversation mode goes first, above the tips
+        const m = path.match(/<a class="wide-card live-start" href="#\/live\/[^]*?<\/a>/);
+        if (m) { start = m[0]; path = path.replace(m[0], ""); }
       }
       body = `
+        ${start}
         ${tips.length ? `<div class="tips-box"><span class="label">Before you start</span>${tips
           .map((x) => `<section class="tip-sec"><h3>${inline(x.h)}</h3><div class="prose">${md(x.body)}</div></section>`)
           .join("")}</div>` : ""}
@@ -661,6 +693,14 @@
     }
     return secs;
   }
+  // Answers open on Talk, so the Say and Ask Back lines are right there in a
+  // conversation. The last tab picked is kept only when browsing from the lists
+  // or between answer pages (studying at home).
+  function answerTab() {
+    const from = (currentHash || "").replace(/^#\/?/, "").split("/");
+    const browsing = ["answers", "objections", "evidence"].includes(from[0]) || currentHash === location.hash;
+    return browsing && store.get("answerTab", "talk") === "study" ? "study" : "talk";
+  }
   function pageItem(sec, id, step) {
     const item = getItem(sec, id);
     if (!item || !sectionById[sec]) return pageNotFound();
@@ -668,7 +708,7 @@
     let body;
     if (sec === "objections") {
       // Two views of one answer: Talk (what to say, fast) and Study (the full article)
-      const tab = store.get("answerTab", "study") === "talk" ? "talk" : "study";
+      const tab = answerTab();
       const views = (item.otherViews || []).length
         ? `<div class="views">${item.otherViews.map((v) => `<div class="view"><strong>${esc(v.name)}</strong>${inline(v.text)}</div>`).join("")}</div>`
         : "";
@@ -755,7 +795,7 @@
         <div class="list">${nav(all[k - 1], "Previous book")}${nav(all[k + 1], "Next book")}</div>`;
     } else if (sec === "evidence" && (item.lead || item.facts)) {
       // Reasons to Believe: Study (reference) and Talk (how to use it)
-      const tab = store.get("answerTab", "study") === "talk" ? "talk" : "study";
+      const tab = answerTab();
       const parts = (item.parts || []).filter((p) => p.body || (p.verses && p.verses.length));
       const tips = splitNotes(item.tips).filter((x) => x.body && x.body.trim());
       const study = `
@@ -903,7 +943,7 @@
     app.innerHTML = `
       <div class="live${p.detour ? " is-detour" : ""}">
         <div class="live-top">
-          <span class="live-count">${esc(plain(item.title))} · ${counter}</span>
+          <span class="live-count">${esc(plain(item.title))}, ${counter}</span>
           <div class="dots">${dots}</div>
         </div>
         <h1 class="live-title">${inline(p.heading || "")}</h1>
@@ -1146,7 +1186,7 @@
     if (c0.verse) kind_ = "verses"; else if (c0.obj) kind_ = "objections"; else if (c0.claim) kind_ = "claims"; else kind_ = "rehearse";
     if (kind_ === "rehearse") {
       const st = c0.step || c0.reply;
-      const ctx = `<p class="card-hint">${esc(plain(st.path.title))} · Step ${st.n}: ${esc(plain(st.part.heading || ""))}</p>`;
+      const ctx = `<p class="card-hint">${esc(plain(st.path.title))}, Step ${st.n}: ${esc(plain(st.part.heading || ""))}</p>`;
       if (c0.step) {
         front = ctx + `<p class="card-ref">What do you say here?</p>`;
         back = `${boxes("say", "Say", st.part.say)}${boxes("ask", "Ask", st.part.ask)}`;
@@ -1238,7 +1278,7 @@
       const row = (x) => {
         const b = best[x.id];
         return `<div class="card bo-set">
-          <div class="bo-set-head"><span class="row-title">${esc(x.title)}</span><span class="row-sub">${x.list.length} books${b ? ` · Best: ${b.misses} ${b.misses === 1 ? "miss" : "misses"}, ${mmss(b.ms)}` : ""}</span></div>
+          <div class="bo-set-head"><span class="row-title">${esc(x.title)}</span><span class="row-sub">${x.list.length} books${b ? `, Best: ${b.misses} ${b.misses === 1 ? "miss" : "misses"}, ${mmss(b.ms)}` : ""}</span></div>
           <div class="bo-set-actions"><a class="btn" href="#/practice/books/${x.id}/learn">Learn</a><a class="btn primary" href="#/practice/books/${x.id}/game">Play</a></div>
         </div>`;
       };
@@ -1246,7 +1286,7 @@
         <p class="kicker">Practice</p>
         <h1 class="page-title">Books in Order</h1>
         <p class="summary">Start with one section. Learn it, then play until you get it with no misses. Then try a whole testament.</p>
-        <div class="notice"><b>Memory aid.</b> Old Testament: <b>5 · 12 · 5 · 5 · 12</b> (Law, History, Poetry, Major Prophets, Minor Prophets). New Testament: <b>4 · 1 · 13 · 8 · 1</b> (Gospels, Acts, Paul, General Letters, Revelation).</div>
+        <div class="notice"><b>Memory aid.</b> Old Testament: <b>5, 12, 5, 5, 12</b> (Law, History, Poetry, Major Prophets, Minor Prophets). New Testament: <b>4, 1, 13, 8, 1</b> (Gospels, Acts, Paul, General Letters, Revelation).</div>
         <h2 class="section-label">By section</h2>
         ${sets.filter((x) => x.section).map(row).join("")}
         <h2 class="section-label">Bigger challenges</h2>
@@ -1269,7 +1309,7 @@
     const n = set.list.length;
     const shown = set.list.slice(0, bo.shown);
     app.innerHTML = `
-      <p class="kicker">Books in Order · Learn</p>
+      <p class="kicker">Books in Order: Learn</p>
       <h1 class="page-title">${esc(set.title)}</h1>
       <p class="summary">Say the next book out loud, then tap to check.</p>
       <div class="practice-progress"><span>${bo.shown} of ${n}</span><span></span></div>
@@ -1307,7 +1347,7 @@
     }
     const placed = set.list.slice(0, bo.placed);
     app.innerHTML = `
-      <p class="kicker">Books in Order · Play</p>
+      <p class="kicker">Books in Order: Play</p>
       <h1 class="page-title">${esc(set.title)}</h1>
       <div class="practice-progress"><span>${bo.placed} of ${n}</span><span class="status">${bo.misses} ${bo.misses === 1 ? "miss" : "misses"}</span></div>
       <div class="bar"><span style="width:${((bo.placed / n) * 100).toFixed(1)}%"></span></div>
@@ -1677,18 +1717,34 @@
       : `<div class="sheet-handle"></div><h2 class="sheet-ref">${esc(ref)}</h2>
         <p class="sheet-note">This verse isn't in the verse list yet.</p>
         <div class="sheet-actions"><a class="btn" href="${gatewayUrl(ref)}" target="_blank" rel="noopener">Read on Bible Gateway</a><button class="btn primary" data-close>Close</button></div>`;
+    // The phone's Back button closes the sheet instead of leaving the page
+    if (!sheetPushed) {
+      history.pushState({ sheet: true }, "");
+      sheetPushed = true;
+    }
+    document.body.classList.add("sheet-lock");
     sheet.hidden = sheetBackdrop.hidden = false;
     requestAnimationFrame(() => {
       sheet.classList.add("open");
       sheetBackdrop.classList.add("open");
     });
   }
-  function closeSheet() {
+  let sheetPushed = false;
+  function closeSheet(e, fromHistory) {
+    document.body.classList.remove("sheet-lock");
+    if (sheetPushed) {
+      sheetPushed = false;
+      if (!fromHistory && history.state && history.state.sheet) history.back();
+    }
     sheet.classList.remove("open");
     sheetBackdrop.classList.remove("open");
     setTimeout(() => (sheet.hidden = sheetBackdrop.hidden = true), 200);
   }
   sheetBackdrop.addEventListener("click", closeSheet);
+  window.addEventListener("popstate", () => {
+    if (sheetPushed && !sheet.hidden) closeSheet(null, true);
+    else sheetPushed = false;
+  });
   document.addEventListener("keydown", (e) => {
     if (e.key === "Escape" && !sheet.hidden) closeSheet();
   });
@@ -1853,9 +1909,26 @@
   let currentHash = null;
   history.scrollRestoration = "manual";
 
+  // Mirror of this tab's history (index kept in history.state), so the Back
+  // button can step back through real history when the previous entry is the
+  // page it names. Then the phone's Back and this button agree.
+  let hist = JSON.parse(sessionStorage.getItem("hist") || "[]");
+  let histAt = -1;
+  function trackHistory(hash) {
+    const st = history.state;
+    if (st && typeof st.i === "number" && hist[st.i] === hash) histAt = st.i;
+    else {
+      histAt += 1;
+      hist = hist.slice(0, histAt);
+      hist[histAt] = hash;
+      history.replaceState({ i: histAt }, "");
+    }
+    sessionStorage.setItem("hist", JSON.stringify(hist));
+  }
   backBtn.addEventListener("click", () => {
     const prev = trail[trail.length - 2];
-    location.hash = prev ? prev.hash : "#/";
+    if (prev && histAt > 0 && hist[histAt - 1] === prev.hash) history.back();
+    else location.hash = prev ? prev.hash : "#/";
   });
 
   function currentRoute() {
@@ -1873,6 +1946,7 @@
     if (parts[0] === "practice") return pagePractice(parts[1], parts[2]);
     if (parts[0] === "quiz") return parts[1] ? pageQuiz(parts[1]) : pageQuizMenu();
     if (parts[0] === "people" && parts[1]) return pagePerson(parts[1], parts[2]);
+    if (parts[0] === "answers" && parts[1] === "claim") return pageAnswers(sectionById.answers, parts[2]);
     // Old links: Worldview Notes and Talking Paths now live on People pages
     if (parts.length === 1 && (parts[0] === "talking" || parts[0] === "worldviews")) return pageSection("people");
     if (parts.length === 1 && parts[0] === "openers") return pageSection("skills");
@@ -1893,7 +1967,7 @@
   function route() {
     const { hash } = currentRoute();
     if (currentHash) scrollPos[currentHash] = window.scrollY;
-    if (!sheet.hidden) closeSheet();
+    if (!sheet.hidden) closeSheet(null, true);
     const info = render();
     const isHome = hash === "#/";
 
@@ -1925,8 +1999,9 @@
     backBtn.hidden = isHome;
     backLabel.textContent = prev ? shorten(prev.title) : "Home";
     homeBtn.hidden = isHome || (prev && prev.hash === "#/");
+    searchBtn.hidden = isHome || !!info.liveKey;
     navTitle.textContent = isHome ? "Field Guide" : "";
-    document.title = isHome ? "Gospel Field Guide" : `${info.title} · Field Guide`;
+    document.title = isHome ? "Gospel Field Guide" : `${info.title} | Field Guide`;
 
     // Scroll
     if (info.scrollTo) {
@@ -1936,6 +2011,7 @@
     } else {
       window.scrollTo(0, 0);
     }
+    trackHistory(hash);
     currentHash = hash;
   }
   function shorten(t) {
