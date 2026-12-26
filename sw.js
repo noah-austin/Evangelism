@@ -1,8 +1,9 @@
 // Offline support.
-// With signal: always load the latest files from the site (and save a copy).
-// Without signal (or if the site takes too long): use the saved copy.
-// Bump VERSION when adding or renaming files.
-const VERSION = "v89";
+// Opens instantly from the saved copy (even on one bar of signal), then quietly
+// fetches the latest files in the background for next time.
+// Bump VERSION when adding or renaming files, or to push changes right away:
+// a new version re-downloads everything and the page reloads once.
+const VERSION = "v90";
 const CACHE = "field-guide-" + VERSION;
 const FILES = [
   "./",
@@ -28,7 +29,6 @@ const FILES = [
   "icons/icon-192.png",
   "icons/icon-512.png",
 ];
-const TIMEOUT_MS = 4000;
 
 self.addEventListener("install", (e) => {
   e.waitUntil(
@@ -49,25 +49,22 @@ self.addEventListener("activate", (e) => {
 self.addEventListener("fetch", (e) => {
   const req = e.request;
   if (req.method !== "GET" || new URL(req.url).origin !== location.origin) return;
-  e.respondWith(networkFirst(req));
+  e.respondWith(cacheFirst(req, e));
 });
 
-async function networkFirst(req) {
+// Saved copy first; refresh it in the background. With no saved copy, use the network.
+async function cacheFirst(req, e) {
   const cache = await caches.open(CACHE);
-  try {
-    const res = await Promise.race([
-      fetch(req, { cache: "no-cache" }),
-      new Promise((_, reject) => setTimeout(() => reject(new Error("timeout")), TIMEOUT_MS)),
-    ]);
-    if (res.ok) cache.put(req, res.clone());
-    return res;
-  } catch (err) {
-    const cached = await cache.match(req, { ignoreSearch: true });
-    if (cached) return cached;
-    if (req.mode === "navigate") {
-      const home = await cache.match("index.html");
-      if (home) return home;
-    }
-    throw err;
+  const cached = (await cache.match(req, { ignoreSearch: true })) ||
+    (req.mode === "navigate" ? await cache.match("index.html") : undefined);
+  const refresh = fetch(req, { cache: "no-cache" })
+    .then((res) => {
+      if (res.ok) cache.put(req, res.clone());
+      return res;
+    });
+  if (cached) {
+    e.waitUntil(refresh.catch(() => {}));
+    return cached;
   }
+  return refresh;
 }
